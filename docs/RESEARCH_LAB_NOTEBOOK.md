@@ -1338,3 +1338,15 @@ allowlist, with final staged checks and Draft CI required before handoff.
 **Observed results, tests and limits.** No Python training, plotting, test suite or CI execution claimed in this documentation task. Existing historical reports and code inspected read-only through the GitHub connector. Markdown/append-only consistency and PR checks to be reviewed separately after publication. New adaptive acquisition remains a proposed research milestone, not a demonstrated result.
 
 **Next scientific decision.** Decide and record the primary representation and whether to begin with a screening-informed/conditional-surrogate experiment-selection benchmark, along with its acquisition information, costs and clean evaluation boundary. Discuss and approve before implementation.
+
+## Entry 039 — 2026-12-01 — First model-adaptive selector: information-regime proposal
+
+**Question.** How can a selection policy use the classifier's current knowledge to prioritize a new experimental condition without accessing the actual unmeasured spectrum?
+
+**Evidence.** The frozen Exp3→Exp5 pilot has Random and nominal-coverage comparators only; the measured A/C learning curves are nonmonotonic, B/D have zero sensitivity, Exp5 is historically exposed, and Exp8 remains locked. The researcher resumed the project and requested that the issue/notebook/handoff workflow continue. Earlier baseline methodology and limitations were reviewed against the existing public reports.
+
+**Alternatives and proposed rationale.** Actual-spectrum uncertainty sampling would require measurement or paid prescreening before selection. For the first no-prescreening benchmark, propose a simple source-condition-prototype surrogate predicting plausible candidate spectra under controlled synthetic batch shifts, with a model-aware score such as negative log probability of the known nominal class. This is a difficulty heuristic, not EIG, calibrated uncertainty or proof of improvement. A Raw/Full is proposed as a transparent initial control, not an approved sole representation. The exact surrogate, score, shift update, synthetic scenario generator and evaluation protocol remain open for review.
+
+**Status / authorization.** Researcher authorized continuing the research discussion and its documentation, not a new fit, algorithm implementation or methodological freeze. Issue [#39](https://github.com/batuzunoglu/scientific-experiment-selection/issues/39) records the proposed scope and stop gate. No private files accessed, no measurements, simulations, code changes or tests run for this entry. Preserve all historical results and keep evaluator outcomes unavailable to selection.
+
+**Next decision.** Confirm the proposed no-prescreening information regime and initial Raw/Full synthetic benchmark; define exact protocol and assign Codex only after approval. Bayesian EIG, RL and agent arms remain later research commitments.
