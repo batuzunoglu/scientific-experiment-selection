@@ -1,7 +1,8 @@
 """Synthetic-only sequential experiment selection. No data readers or real models.
 
-Selectors receive immutable prospective designs and acquisition metadata only.
-Oracle outcomes and fixed holdout scores never enter the selector interface.
+Design-only selectors receive prospective designs and acquisition metadata.
+The separate adaptive runner can also expose whole groups after revelation.
+Unacquired outcomes and holdout scores never enter either selector interface.
 """
 from dataclasses import dataclass
 import copy
@@ -249,12 +250,15 @@ class _Evaluator:
         return condition_binary_metrics(self.__holdout, predictions)
 
 
+DESIGN_INFORMATION = ('prospective_designs', 'acquisition_history', 'remaining_budget')
+
+
 @dataclass(frozen=True)
 class Action:
     group_id: str
     cost: int
     spent: int
-    information: tuple[str, ...] = ('prospective_designs', 'acquisition_history', 'remaining_budget')
+    information: tuple[str, ...] = DESIGN_INFORMATION
 
 
 @dataclass(frozen=True)
@@ -279,6 +283,14 @@ class RunResult:
 
 
 def run_selection(scenario, selector: Selector, budget, model: ModelAdapter, *, evaluation='accuracy'):
+    def choose(affordable, history, state, training):
+        return selector.choose(affordable, history, state)
+
+    return _run_selection(scenario, selector, budget, model, evaluation, choose)
+
+
+def _run_selection(scenario, selector, budget, model, evaluation, choose, information=DESIGN_INFORMATION):
+    """Shared engine. The internal decision adapter defines what a policy receives."""
     if type(scenario) is not SyntheticScenario:
         raise ValueError('Only a validated synthetic scenario is supported')
     if evaluation not in ('accuracy', 'condition_balanced'):
@@ -306,7 +318,7 @@ def run_selection(scenario, selector: Selector, budget, model: ModelAdapter, *, 
         if not affordable:
             reason = 'budget_exhausted' if state.remaining == 0 else 'no_affordable_design'
             break
-        chosen = selector.choose(affordable, history, state)
+        chosen = choose(affordable, history, state, training)
         if type(chosen) is not str or chosen not in {d.group_id for d in affordable}:
             raise ValueError('Selector must choose one unselected affordable condition')
         design = available[chosen]
@@ -318,7 +330,7 @@ def run_selection(scenario, selector: Selector, budget, model: ModelAdapter, *, 
         state = next_budget
         del available[chosen]
         history = history + (design,)
-        actions.append(Action(chosen, design.cost, state.spent))
+        actions.append(Action(chosen, design.cost, state.spent, information))
         model.fit(_training_view(training))
         curve.append(checkpoint(len(actions), state.spent))
     else:

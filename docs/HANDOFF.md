@@ -1,8 +1,8 @@
 # Cross-LLM Research Handoff
 
-**Checkpoint date:** 2026-11-08
-**Phase:** Phase B evaluation plan: Draft PR #20 review fixes for redundant sample metadata and evaluation-readiness integrity.
-**Status:** Dedicated feature branch `feature/phase-b-logo-plan` on Draft [PR #20](https://github.com/batuzunoglu/scientific-experiment-selection/pull/20). 46 software tests (32 baseline + 14 LOGO plan/leakage/hardening tests) and doctor passed. No raw experimental data accessed, no models trained, no merge performed. Stopped for final ChatGPT review.
+- **Checkpoint date** 2026-12-01
+- **Phase** Issue #39, synthetic Adaptive Selection V1
+**Status:** Implementation and synthetic benchmark complete on `feature/adaptive-selector-v1`. Draft PR review is the stop gate. See Checkpoint 043.
 
 The dated checkpoints below are historical records; their earlier pending-source
 and publication-hold statements describe the state at those checkpoints.
@@ -741,3 +741,26 @@ Researcher approved A Raw/Full + fixed LR + no-prescreening surrogate, synthetic
 ## Checkpoint 042 — 2026-12-01 — Mathematical manuscript record
 
 Added Entry 041 with paper-ready notation and equations for the already proposed V1: source prototypes, acquired-condition residuals, shared additive shift and update, hypothetical spectra, group-weighted LR probability, known-class negative log score, budget-constrained selection and condition-level evaluation metrics. This is a documentation-only expansion, not implementation or measured evidence. README now distinguishes D-022's scoped first benchmark approval from the still-pending global representation choice and exact implementation delegation. Preserve historical entries. Next action: researcher reviews Draft #38, then delegates the bounded synthetic task in Issue #39 to Codex; no direct main push or merge without approval. No new tests, fits, simulations or real-data access performed.
+
+## Checkpoint 043 — 2026-12-01 — Issue #39 synthetic Adaptive Selection V1
+
+- **Owner and gate.** Codex implemented the researcher's bounded V1 task on
+  `feature/adaptive-selector-v1`, based on `a99cf5f` (merged PR #38). The
+  Researcher and ChatGPT review the Issue #39 draft PR. Stop at draft creation.
+- **Implementation.** The synthetic runner shares the existing one-shot
+  reveal, budget, and evaluation loop. The adaptive view contains immutable
+  source and acquired observations with a copy of the fitted binary probability
+  operation. Random and Coverage still use their existing design-only calls.
+- **Observed synthetic outcome.** Five trajectories, 65 converged fits, 60
+  acquisitions. Every trajectory scored 1.000 for balanced accuracy, sensitivity
+  and specificity at every budget from 0 to 12. The fixture had a ceiling at zero
+  budget and a single positive evaluator condition, so it could not distinguish
+  policy performance.
+- **Verification and files.** 149 tests passed. [Entry 042](RESEARCH_LAB_NOTEBOOK.md#entry-042--2026-12-01--synthetic-adaptive-selection-v1-implementation-and-benchmark)
+  records scope, tests, and changed paths.
+  [Run record](EXPERIMENT_TEMPLATE.md#run-record--synthetic-adaptive-selection-v1-2026-12-01),
+  [full results](results/adaptive-v1-synthetic.json), and
+  [figure](figures/adaptive_v1/performance-versus-budget.png) are in the branch.
+- **Next owner and action.** Researcher and ChatGPT review the draft and its
+  checks against Issue #39. The authorization covers this synthetic task and
+  its draft PR. No measured datasets or Exp8 were accessed.

@@ -1476,3 +1476,82 @@ The evaluator's data, scores and unacquired true target spectra must never enter
 **Reproducibility and paper record.** Preserve notation, exact feature definition, data roles, fixed parameters, seeds, acquisition order, all budget-wise metrics, negative findings, test outputs, software versions and limitations. Distinguish illustrative calculations, simulation results and measured laboratory results in all future records. No new training, simulation, measured access, or code execution was performed for this documentation entry.
 
 **Next action.** Review Draft PR #38 and integrate only with researcher approval. Then the researcher delegates the bounded synthetic implementation in Issue #39 to Codex; implementation and tests will receive a separate dated notebook entry and draft PR.
+
+## Entry 042 — 2026-12-01 | Synthetic Adaptive Selection V1 implementation and benchmark
+
+**Question and authority.** Can a classifier guide acquisition using only
+nominal design, source spectra, and acquired target spectra? The researcher
+authorized Codex to carry out the exact V1 implementation and synthetic
+comparison in [Issue #39](https://github.com/batuzunoglu/scientific-experiment-selection/issues/39#issuecomment-7334148712),
+with the Researcher and ChatGPT as reviewers at a draft PR. D-022 and Entries
+039–041 supply the scientific rationale and equations. Work started from
+`a99cf5f`, which already included PR #38. Review and any later phase require
+separate authorization.
+
+**Alternatives and implementation decisions.** Random and nominal factor
+coverage remain comparators on the same fixture and budget. Ranking by actual
+unacquired spectra would require prescreening. V1 uses the approved prototype
+plus shared shift and scores the resulting hypothetical spectrum. Source keys
+come from the existing `batch:analyte_concentration` IDs and match the candidate
+design fields at the approved concentrations. The runner checks all matches
+before fitting. At each step the policy recomputes fixed arithmetic source means
+and the equal-condition mean of the residuals from revealed groups, with a
+176-vector of zeros before any acquisition. This directly implements the
+batch mean form of Entry 041. No clipping or spectral normalization is applied.
+
+The adaptive view passes immutable source and acquired data with a read-only
+probability operation. That operation uses copied numeric tuples for the
+training-only scaler and binary Logistic Regression parameters and applies the
+same affine transforms and sigmoid as the fitted pipeline. A snapshot test
+compares its outputs with the existing scikit-learn pipeline and mutates the
+live estimator afterwards to verify isolation. Nominal TFA uses probability
+`p`, non-TFA uses `1 - p`, the floor is `1e-12`, and exact ties use ascending
+group ID. The shared runner filters for affordability before choosing, charges
+once per whole condition, and refits a fresh scaler and classifier on observed
+groups only. Evaluation uses a separate scorer and cloned model. The restricted
+view is an application-level separation within Python.
+
+**Observed runs.** Executed the commands in the
+[run record](EXPERIMENT_TEMPLATE.md#run-record--synthetic-adaptive-selection-v1-2026-12-01).
+The new acceptance tests first failed at import with the implementation absent.
+All 12 new tests and all 149 tests in the full suite then passed, including exact
+surrogate and score calculations, equal group weighting, affordable one-shot
+acquisition, fresh fits without hypothetical rows, and counterfactual changes
+to hidden outcomes and evaluator data at matched visible histories. The
+benchmark completed 65 converged fits/checkpoints and 60 acquisitions across
+the five paired runs. The [JSON](results/adaptive-v1-synthetic.json) records
+every acquisition and checkpoint. All trajectories attained balanced accuracy,
+TFA sensitivity and specificity of 1.000 at budget zero and every subsequent
+budget through 12. The adaptive policy acquired TFA_5 and TFA_20 first.
+The policies differed in acquisition order, with zero observed performance
+gain relative to either baseline and zero gain from additional acquisitions
+on this toy evaluator. These values are observed program outputs for fabricated
+spectra. A separate CLI run wrote the JSON and PNG to `/tmp`; both matched the
+tracked artifacts byte for byte with `cmp`.
+
+**Changed files.** `scientific_experiment_selection/adaptive_selection.py`
+implements the surrogate and scoped view. `scientific_experiment_selection/selection.py`
+shares the synthetic execution loop. `scientific_experiment_selection/adaptive_benchmark.py`
+runs all comparators and generates the report and figure.
+`tests/test_adaptive_selection.py` adds acceptance coverage. Tracked outputs
+are `docs/results/adaptive-v1-synthetic.json` and
+`docs/figures/adaptive_v1/performance-versus-budget.png`. The README,
+Decision Register, Experiment Template, this notebook and HANDOFF record the
+implementation, provenance and review gate.
+
+**Assumptions and limitations.** The fixture is deterministic and combines a
+target baseline shift with a TFA-specific peak-strength shift. A common additive
+residual can average over such differences without modeling analyte-dependent,
+concentration-dependent, or multiplicative shifts. Outlying acquired groups
+can influence the mean. A point prediction does not quantify predictive
+uncertainty, and class probability and its negative logarithm have no
+independent calibration or established relationship to improvement from a
+new measurement. Technical replicates do not supply independent preparations.
+The single positive evaluation condition and the ceiling at budget zero make
+this run inadequate for claims of policy superiority or external-batch
+generalization. Proxy units have no physical cost calibration. No measured
+dataset, Exp8, alternative protocol, or wet-lab experiment was used.
+
+**Next decision.** The Researcher and ChatGPT review the draft PR, acceptance
+evidence and scientific interpretation. The implementation session stops at
+draft creation.

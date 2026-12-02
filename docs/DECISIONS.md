@@ -225,3 +225,12 @@ Physical labels, eligibility/grouping, CV and training approval remain unresolve
 - Researcher approved starting with A Raw/Full (176 channels) and the existing Logistic Regression family, a no-prescreening surrogate-based selector, and a synthetic-only first benchmark. This is scoped to the first adaptive benchmark; it is not a claim that A is the universally best representation or independently validated on Exp5.
 - Preserve all previous A/B/C/D results and measured-data restrictions. No actual unacquired spectrum, evaluator feedback or Exp8 access. No new real-data fit or wet-lab experiment.
 - Proposed exact V1 recipe (source condition means, acquired target-minus-source residual mean, nominal-class negative log probability) is documented in Issue #39 for researcher review/explicit Codex implementation instruction. Do not treat the direction approval as blanket authorization for unrelated methodological changes or merge.
+
+### D-022 implementation authorization — 2026-12-01
+
+The researcher explicitly authorized Codex to implement the fixed V1 recipe and
+synthetic comparison from [Issue #39's protocol comment](https://github.com/batuzunoglu/scientific-experiment-selection/issues/39#issuecomment-7334148712).
+This includes committing and pushing the feature branch and opening a draft PR
+for the Researcher and ChatGPT. Entry 042 records the implementation and results.
+Scientific review, merging, and any later benchmark or measured-data work require
+separate authorization.

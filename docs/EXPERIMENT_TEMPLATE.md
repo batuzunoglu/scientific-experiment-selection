@@ -48,3 +48,48 @@
   unchanged. Exp8 excluded from run entirely.
 - Artifacts: `data/private/phase-a-smoke-exp3-exp5-2026-11-08/` (ignored, local only).
 - Next: scientific review; no method-policy changes or scientific sign-off inferred.
+
+## Run record — synthetic-adaptive-selection-v1-2026-12-01
+
+- **Question.** Can a model-aware policy choose the next condition using only
+  source and already acquired data, and do its fixed-evaluator scores differ
+  from Random or Coverage at matched proxy budgets?
+- **Authority and provenance.** Researcher-approved Issue #39 implementation,
+  executed by Codex on `feature/adaptive-selector-v1` from base `a99cf5f`.
+  The unchanged `make_synthetic_scenario()` fabricates Gaussian-like spectra
+  with no data reads. SHA-256 of the UTF-8 serialized scenario (dataclass
+  fields, sorted JSON keys, compact separators) is
+  `6430cdb5c9ccb8a0b136c1dae10fc968b3a4da600ce6a9d7f5fad048ddf7a777`.
+  Run kind is synthetic simulation.
+- **Data roles and costs.** 18 source, 12 target acquisition, and 6 held-out
+  target groups (one positive and five negative). Technical replicates stay
+  with each preparation. Budget 0–12, one proxy unit per acquisition.
+- **Configuration.** Raw/Full A, 176 channels at 350–700 nm in 2 nm steps,
+  group-weighted StandardScaler plus L2 Logistic Regression (`C=1`, `lbfgs`,
+  `max_iter=5000`, `tol=1e-4`, `random_state=0`, intercept, no class
+  balancing, cold starts). Random seeds 7, 11, 19. Coverage and Adaptive V1
+  are deterministic. Python 3.12.14, NumPy 2.2.6, SciPy 1.15.3,
+  scikit-learn 1.7.2, joblib 1.5.2, threadpoolctl 3.6.0, Matplotlib 3.10.7.
+  Exact dependencies are in `requirements/logistic.txt` and
+  `requirements/figures.txt`.
+- **Runnable record.** From the repository root with the pinned dependencies
+  installed in `.venv`:
+
+  ```bash
+  MPLCONFIGDIR=/tmp/nes-v1-matplotlib PYTHONDONTWRITEBYTECODE=1 .venv/bin/python -m scientific_experiment_selection.adaptive_benchmark --plot docs/figures/adaptive_v1/performance-versus-budget.png > docs/results/adaptive-v1-synthetic.json
+  MPLCONFIGDIR=/tmp/nes-v1-tests-matplotlib PYTHONDONTWRITEBYTECODE=1 .venv/bin/python -m unittest discover -s tests -v
+  ```
+
+- **Output.** [JSON](results/adaptive-v1-synthetic.json) records all condition
+  IDs in acquisition order, cumulative cost, budget-wise metrics and fit
+  traces without spectral arrays. [Figure](figures/adaptive_v1/performance-versus-budget.png)
+  shows balanced accuracy, TFA sensitivity and specificity on a 0–1 scale.
+  All 65 checkpoints returned 1.000 on all three metrics. The discrete mean
+  balanced accuracy over budgets 0–12 was 1.000 for each trajectory. All 65
+  fits converged (16–25 solver iterations). The adaptive strategy acquired
+  TFA_5 and TFA_20 in its first two actions.
+- **Interpretation and next action.** The unchanged fixture is an integration
+  test with a ceiling at budget zero. It provides no discriminating evidence
+  about which acquisitions would improve performance in another fixture or
+  laboratory batch. See Notebook Entries 041–042 for the mathematics and
+  limitations. Researcher and ChatGPT review the draft PR.
