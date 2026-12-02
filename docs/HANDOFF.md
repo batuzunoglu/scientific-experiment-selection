@@ -768,3 +768,7 @@ Added Entry 041 with paper-ready notation and equations for the already proposed
 ## Checkpoint 044 — 2026-12-01 — Adaptive V1 merged; proposed multi-scenario design
 
 PR #40 was reviewed and squash-merged with explicit researcher authorization at 156402ec093ac806d31c557e079e59c6c146b4a2. Issue #39 closed. Existing all-perfect toy benchmark is retained, not a policy-superiority result. New Issue #41 and Notebook Entry 043 propose 19 synthetic regimes, five paired scenario seeds, 18 source/12 acquisition/36 independent evaluator preparations, and fixed V1/LR/Raw/Full with identical budgets and comparators. Parameter ranges are illustrative and not approved/fitted. Owner: researcher + ChatGPT design; next action: review protocol before explicit Codex delegation. This docs-only proposal changes no code, data, tests or methods; no new runs or Exp8 access.
+
+## Checkpoint 045 — 2026-12-01 — Multi-scenario design approved
+
+Researcher approved Entry 043/Issue #41; D-023 and Entry 044 record approval and explicit manuscript-ready documentation requirement. Owner researcher + ChatGPT for scientific review, Codex for bounded implementation after researcher task instruction. Preserve V1, fixed LR/Raw/Full, legacy fixtures and all prior results. Documentation-only; no new runs, code, data access, or observed results. Next: integrate approved documentation and delegate Issue #41, record exact RNG and generator details before evaluation, then stop at implementation draft PR.
