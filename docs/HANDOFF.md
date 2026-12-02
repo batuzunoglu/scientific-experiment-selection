@@ -723,3 +723,21 @@ regression assertion and no numeric changes. Regenerated figures/tables/manifest
 remain byte-reproducible. Final full suite **136 passed** (20.800s); stdlib **136 /
 18 expected skips passed** (1.539s); unstaged whitespace check passes. Await final
 staged audit, commit and Draft CI; scientific scope/results remain frozen.
+
+## Checkpoint 039 — 2026-11-10 README/current-decision documentation update
+
+Owner: ChatGPT. Reviewer/next owner: researcher. Documentation branch `docs/readme-nes-current-direction-2026-11-10` based on main `97631dc8cf001a4a4b8a5624616a74fee8f85132`. README now distinguishes retrospective measured evidence from the unimplemented adaptive selector; D-021 and Notebook Entry 038 record researcher direction to retain Logistic Regression and defer Issue #36's Compact8 1-NN comparison. Original measured results, spectra, label flags, model code, selector code, splits and earlier notebook entries unchanged. Exp8 still locked; Exp5 historical exposure/one positive evaluator condition explicitly noted.
+
+No new fitting, data access, model-selection algorithm, synthetic benchmark run or wet-lab execution in this documentation task. No new CI or test outcome claimed. README's old 'zero empirical results' statement corrected. A Raw/Full **not** frozen as sole primary; next adaptive policy/information regime awaiting discussion and approval. Issue #36 gets a historical-preserving priority notice. Draft PR for scientific/documentation review; do not merge before researcher review.
+
+## Checkpoint 040 — 2026-12-01 model-adaptive selection design resumed
+
+Owner: researcher + ChatGPT (scientific discussion); next implementation owner not yet assigned. Issue #39 records the proposed first no-prescreening surrogate-based model-aware difficulty heuristic and synthetic-only benchmark. Entry 039 records rationale, alternatives and pending approvals. Draft PR #38 remains the documentation integration point; main has not changed. Exact candidate information, shift model, score, primary representation and validation protocol require researcher review. No new fit, synthetic run, code implementation, Exp8 access, raw data publication or merge. Next action: agree on information regime and first benchmark before delegating a bounded Codex task.
+
+## Checkpoint 041 — 2026-12-01 first adaptive benchmark direction approved
+
+Researcher approved A Raw/Full + fixed LR + no-prescreening surrogate, synthetic first. D-022 and Entry 040 record approval and proposed V1 method. Issue #39 comment 7334148712 contains exact proposed recipe and acceptance tests. Owner currently researcher + ChatGPT for scientific design; Codex implementation requires explicit researcher task instruction. First benchmark uses existing synthetic toy scenario only; no robustness or measured-data claim. Review and integrate draft #38 before implementation or coordinate sequential branches to avoid notebook conflicts. No new training, tests, raw data access, Exp8 access, code changes or merge performed.
+
+## Checkpoint 042 — 2026-12-01 — Mathematical manuscript record
+
+Added Entry 041 with paper-ready notation and equations for the already proposed V1: source prototypes, acquired-condition residuals, shared additive shift and update, hypothetical spectra, group-weighted LR probability, known-class negative log score, budget-constrained selection and condition-level evaluation metrics. This is a documentation-only expansion, not implementation or measured evidence. README now distinguishes D-022's scoped first benchmark approval from the still-pending global representation choice and exact implementation delegation. Preserve historical entries. Next action: researcher reviews Draft #38, then delegates the bounded synthetic task in Issue #39 to Codex; no direct main push or merge without approval. No new tests, fits, simulations or real-data access performed.

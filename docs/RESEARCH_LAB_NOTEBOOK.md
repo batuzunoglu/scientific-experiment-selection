@@ -1322,3 +1322,157 @@ Final full suite: **136 tests in 20.800s, OK**; clean stdlib: **136 in 1.539s,
 OK (skipped=18)**. `git diff --check` now exits 0. Original public JSON/private
 inputs remain unchanged. Publication remains limited to the 19-file reporting
 allowlist, with final staged checks and Draft CI required before handoff.
+
+## Entry 038 — 2026-11-10 — Current NES direction and README status correction
+
+**Question.** How should the project-facing README and prior Issue #36 reflect the latest researcher-directed change after merged PR #37, without pretending a new algorithm or independent validation exists?
+
+**Existing evidence reviewed.** The main branch at `97631dc8cf001a4a4b8a5624616a74fee8f85132` includes merged PRs #33/#35/#37. Current `selection.py` has Random, nominal-coverage and a rejecting UncertaintySelector stub. `measured_pilot.py` permits only frozen Random/coverage. Public `MEASURED_PILOT_RESULTS.md` and `MEASURED_PILOT_FIGURE_NOTES.md` report 16 trajectories, 208 fit checkpoints, 624 metric values, and B/D zero sensitivity. Exp5 has one positive evaluation condition; prior exposure and provisional labels remain limitations.
+
+**Researcher direction / decision.** Continue with Logistic Regression as primary model family; defer the proposed Compact8 1-NN comparison. Preserve historical unfavorable results. Explain Random/coverage, budgets, leakage and possible adaptive algorithms before making another modeling decision. Correct outdated README's 'zero empirical results' claim. **Not approved:** fixing Raw/Full A as sole representation; starting uncertainty/EIG/RL/surrogate implementation; real-data refitting, new physical experiments, Exp5 test-driven tuning, or Exp8 access.
+
+**Alternatives considered.** (1) Execute old Issue #36's LOGO 1-NN comparison (declined/deferred for the immediate phase); (2) directly implement adaptive acquisition (premature until inputs, information costs and evaluation protocol are approved); (3) document current capability and hold method choices for discussion (selected).
+
+**Actions / exact scope.** Documentation-only README replacement and append-only decision/notebook/handoff updates on a separate branch for review. Issue #36 receives a current-priority update with original historical task text preserved. No new model calculation or dataset read. The previous aggregate results and private run artifacts remain unchanged.
+
+**Observed results, tests and limits.** No Python training, plotting, test suite or CI execution claimed in this documentation task. Existing historical reports and code inspected read-only through the GitHub connector. Markdown/append-only consistency and PR checks to be reviewed separately after publication. New adaptive acquisition remains a proposed research milestone, not a demonstrated result.
+
+**Next scientific decision.** Decide and record the primary representation and whether to begin with a screening-informed/conditional-surrogate experiment-selection benchmark, along with its acquisition information, costs and clean evaluation boundary. Discuss and approve before implementation.
+
+## Entry 039 — 2026-12-01 — First model-adaptive selector: information-regime proposal
+
+**Question.** How can a selection policy use the classifier's current knowledge to prioritize a new experimental condition without accessing the actual unmeasured spectrum?
+
+**Evidence.** The frozen Exp3→Exp5 pilot has Random and nominal-coverage comparators only; the measured A/C learning curves are nonmonotonic, B/D have zero sensitivity, Exp5 is historically exposed, and Exp8 remains locked. The researcher resumed the project and requested that the issue/notebook/handoff workflow continue. Earlier baseline methodology and limitations were reviewed against the existing public reports.
+
+**Alternatives and proposed rationale.** Actual-spectrum uncertainty sampling would require measurement or paid prescreening before selection. For the first no-prescreening benchmark, propose a simple source-condition-prototype surrogate predicting plausible candidate spectra under controlled synthetic batch shifts, with a model-aware score such as negative log probability of the known nominal class. This is a difficulty heuristic, not EIG, calibrated uncertainty or proof of improvement. A Raw/Full is proposed as a transparent initial control, not an approved sole representation. The exact surrogate, score, shift update, synthetic scenario generator and evaluation protocol remain open for review.
+
+**Status / authorization.** Researcher authorized continuing the research discussion and its documentation, not a new fit, algorithm implementation or methodological freeze. Issue [#39](https://github.com/batuzunoglu/scientific-experiment-selection/issues/39) records the proposed scope and stop gate. No private files accessed, no measurements, simulations, code changes or tests run for this entry. Preserve all historical results and keep evaluator outcomes unavailable to selection.
+
+**Next decision.** Confirm the proposed no-prescreening information regime and initial Raw/Full synthetic benchmark; define exact protocol and assign Codex only after approval. Bayesian EIG, RL and agent arms remain later research commitments.
+
+## Entry 040 — 2026-12-01 — Approved first adaptive direction; proposed V1 protocol
+
+**Question.** Can the learner prioritize experiments using only source and acquired observations, without actual unacquired spectra?
+**Approval.** Researcher agreed to start with Raw/Full A, fixed Logistic Regression, a no-prescreening surrogate-based policy and synthetic-only initial benchmark. This approval is restricted to the first adaptive phase. D-022 records scope.
+**Proposed exact method.** Source condition arithmetic-mean spectrum mu_c; at k=0 Delta=0, otherwise equal mean of acquired target-minus-source condition mean residuals; xhat_c=mu_c+Delta. Score candidate using negative log of current LR probability assigned to its nominal class (floor 1e-12); select largest score, exact ties by ascending group ID. Surrogate predictions are hypothetical inputs for scoring only, never added to training. Shared additive shift is an intentionally simple assumption, not a calibrated model.
+**Alternatives and rationale.** Unlike actual-spectrum uncertainty sampling, no screening cost or unavailable spectrum is needed. More complex probabilistic surrogate/EIG/RL and multi-scenario independent positive-condition validation are later work. Reuse the existing synthetic fixture unchanged for integration verification; its single positive evaluator and simple shift cannot establish robust superiority.
+**Evidence/limitations.** Reviewed existing selection engine, synthetic scenario, fixed LR adapter and measured reports. Existing selector interface exposes designs only; a separate restricted adaptive view and probability method are needed. Random/Coverage and rejecting UncertaintySelector remain unchanged. Exact protocol, acceptance tests and delegation gate recorded in Issue #39 comment 7334148712. No new fit, simulation, measurement, tests or code run in this session. 
+**Next action.** Researcher reviews exact recipe and sends bounded Codex task; coordinate draft PR #38 before a new implementation branch to avoid notebook conflicts. Stop at draft PR with tests and complete synthetic results; no merge or measured access.
+
+## Entry 041 — 2026-12-01 — Paper-ready mathematical specification of the proposed V1 adaptive selector
+
+**Purpose and status.** Preserve the mathematical rationale, definitions, assumptions, and evaluation plan for eventual manuscript preparation. The researcher requested retention of important formulas and research notes. D-022 approves the first synthetic-only Raw/Full Logistic Regression surrogate direction; the precise V1 protocol below was proposed in Entry 040 and Issue #39. This entry is a mathematical expansion of that protocol, not a new experimental result, independent scientific validation, or authorization for real-data access.
+
+### 1. Experimental conditions and spectral representation
+
+A nominal condition is \(c=(a,m)\), with analyte identity \(a\) and concentration \(m\). The known nominal class is \(y_c=1\) for TFA and \(y_c=0\) otherwise. Let \(d=176\) and \(\lambda_j=350+2(j-1)\) nm for \(j=1,\ldots,176\). A raw absorbance spectrum is \(\mathbf{x}\in\mathbb{R}^{d}\). Raw/Full A retains the full wavelength vector without blank subtraction, spectral baseline correction, area normalization, or smoothing. This choice is limited to the first adaptive benchmark, not a claim of global optimality.
+
+Let \(\mathbf{x}^{S}_{c,i}\) be source-batch technical replicate \(i\) of condition \(c\), and \(n_c^S\) its replicate count. Define the source-condition prototype:
+
+$$
+\boldsymbol{\mu}^{S}_{c}=\frac{1}{n_c^S}\sum_{i=1}^{n_c^S}\mathbf{x}^{S}_{c,i}.
+$$
+
+Require one source condition group matching each candidate's nominal analyte and concentration; fail on missing or ambiguous matches.
+
+### 2. Sequential estimation of batch shift
+
+Let \(\mathcal{A}_k\) be the set of \(k\) already acquired target conditions. For \(c\in\mathcal{A}_k\), the revealed target-condition mean and source-to-target residual are:
+
+$$
+\boldsymbol{\mu}^{T}_{c}=\frac{1}{n_c^T}\sum_{i=1}^{n_c^T}\mathbf{x}^{T}_{c,i},
+\qquad
+\boldsymbol{\delta}_c=\boldsymbol{\mu}^{T}_{c}-\boldsymbol{\mu}^{S}_{c}.
+$$
+
+Estimate the shared additive, wavelength-dependent shift using equal condition weights:
+
+$$
+\widehat{\boldsymbol{\Delta}}_0=\mathbf{0},
+\qquad
+\widehat{\boldsymbol{\Delta}}_k
+=\frac{1}{k}\sum_{c\in\mathcal{A}_k}\boldsymbol{\delta}_c
+\quad (k\geq 1).
+$$
+
+Equivalently, after acquiring \(c_{k+1}\),
+
+$$
+\widehat{\boldsymbol{\Delta}}_{k+1}
+=\frac{k\widehat{\boldsymbol{\Delta}}_k+\boldsymbol{\delta}_{c_{k+1}}}{k+1}.
+$$
+
+This identity is recorded for reproducibility; it is not a new method. For an unacquired candidate \(c\), its hypothetical response is:
+
+$$
+\widehat{\mathbf{x}}_{c,k}
+=\boldsymbol{\mu}^{S}_{c}+\widehat{\boldsymbol{\Delta}}_k.
+$$
+
+Only revealed source and acquired target observations may contribute. A surrogate prediction is not an observed spectrum and must never be added as an actual training sample. This is a deterministic empirical point predictor, not a calibrated probabilistic surrogate.
+
+### 3. Fixed Logistic Regression and known-label difficulty
+
+Use the existing fixed group-weighted StandardScaler and L2 Logistic Regression. For a training dataset with \(N_k\) wells and \(G_k\) preparation groups, each well in group \(g\) receives weight \(w_{g,i}=N_k/(G_k n_g)\). Thus every group has equal total weight. Fit both the scaler and classifier using source and acquired target training groups only. The standardized hypothetical spectrum is:
+
+$$
+\mathbf{z}_{c,k}=\operatorname{StandardScaler}_k(\widehat{\mathbf{x}}_{c,k}).
+$$
+
+With the fitted coefficient vector \(\boldsymbol{\beta}_k\) and intercept \(b_k\), the estimated TFA probability is:
+
+$$
+p_{c,k}=\sigma(\boldsymbol{\beta}_k^\top\mathbf{z}_{c,k}+b_k),
+\qquad
+\sigma(t)=\frac{1}{1+e^{-t}}.
+$$
+
+The probability assigned to the known nominal class is:
+
+$$
+q_{c,k}=
+\begin{cases}
+p_{c,k},&y_c=1,\\
+1-p_{c,k},&y_c=0.
+\end{cases}
+$$
+
+Define the acquisition score:
+
+$$
+s_{c,k}=-\ln\big(\max(q_{c,k},10^{-12})\big).
+$$
+
+Choose the candidate that maximizes this score:
+
+$$
+c_{k+1}=\arg\max_{c\in\mathcal{U}_k:\ \operatorname{cost}(c)\leq B_k}s_{c,k},
+$$
+
+where \(\mathcal{U}_k\) is the unacquired candidate pool and \(B_k\) is remaining budget. Break exact ties by ascending group ID. Unit proxy cost applies per acquired condition in V1. After one complete condition is revealed, deduct its cost, update the shift and refit a fresh scaler/classifier on the expanded observed training set.
+
+**Interpretation.** Higher scores indicate greater predicted difficulty for the known nominal class. For example, correct-class probabilities 0.55 and 0.96 yield scores approximately 0.598 and 0.041, respectively. These are illustrative calculations, not benchmark observations. The score is a negative log-likelihood heuristic; it is neither label-entropy uncertainty sampling, expected information gain, expected model change, nor guaranteed expected improvement. Logistic Regression probabilities have not been independently calibrated for the shifted batch.
+
+### 4. Evaluation and safeguards
+
+Compare Random (seeds 7, 11, 19), nominal Coverage, and deterministic adaptive V1 on the unchanged synthetic toy fixture at each budget \(k=0,\ldots,12\). The existing split has 18 source groups, 12 acquisition groups and six evaluation groups; technical replicates remain grouped. For fixed evaluator group \(g\) with \(n_g\) replicates, its correctness is \(r_g=n_g^{-1}\sum_{i=1}^{n_g}\mathbf{1}[\widehat y_{g,i}=y_g]\). Let \(\mathcal{E}_+\) and \(\mathcal{E}_-\) denote positive and negative evaluator groups. Define:
+
+$$
+\mathrm{Sensitivity}_k=\frac{1}{|\mathcal{E}_+|}\sum_{g\in\mathcal{E}_+}r_g,\qquad
+\mathrm{Specificity}_k=\frac{1}{|\mathcal{E}_-|}\sum_{g\in\mathcal{E}_-}r_g,
+$$
+
+$$
+\mathrm{BA}_k=\frac{\mathrm{Sensitivity}_k+\mathrm{Specificity}_k}{2}.
+$$
+
+Optional descriptive budget-averaged BA is \(\overline{\mathrm{BA}}=\frac{1}{13}\sum_{k=0}^{12}\mathrm{BA}_k\). This is a discrete mean over the fixed checkpoints, not a trapezoidal area-under-curve statistic.
+
+The evaluator's data, scores and unacquired true target spectra must never enter the selector. Preserve all existing measured results and restrictions. Exp5 is historically exposed, Exp8 remains locked. The toy fixture's single positive evaluator group is inadequate for general superiority claims; later validation should include multiple independently simulated positive preparations and varied shift regimes.
+
+**Scientific assumptions and limitations.** A common additive wavelength-dependent shift can be inaccurate for analyte-specific, concentration-dependent or multiplicative changes. Technical replicates are not independent preparations. A deterministic mean does not represent predictive uncertainty. High nominal-class difficulty need not correspond to useful model improvement. No claim of novelty or validated superiority is made; manuscript literature review and method comparisons are still needed.
+
+**Reproducibility and paper record.** Preserve notation, exact feature definition, data roles, fixed parameters, seeds, acquisition order, all budget-wise metrics, negative findings, test outputs, software versions and limitations. Distinguish illustrative calculations, simulation results and measured laboratory results in all future records. No new training, simulation, measured access, or code execution was performed for this documentation entry.
+
+**Next action.** Review Draft PR #38 and integrate only with researcher approval. Then the researcher delegates the bounded synthetic implementation in Issue #39 to Codex; implementation and tests will receive a separate dated notebook entry and draft PR.

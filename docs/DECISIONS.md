@@ -211,3 +211,17 @@ Physical labels, eligibility/grouping, CV and training approval remain unresolve
 - **Next bounded action:** Private/local Exp3 metadata-only candidate eligibility audit using existing Phase A candidate manifest, aggregate/non-sensitive reporting to researcher and code reviewers, fail-closed on count/claim/group/QC uncertainty. No raw spectra or Exp5/Exp8 access is needed or approved for this audit.
 - **Remaining approval gates:** Review actual 70-well eligibility audit and unresolved warnings; freeze primary/secondary metrics, estimator variants, group weighting and numerical settings; obtain a **separate explicit authorization before real supervised model fitting**. Exp5 historically exposed/reconstructed and Exp8 locked.
 - **Evidence:** [Issue #21 researcher-approval comment](https://github.com/batuzunoglu/scientific-experiment-selection/issues/21#issuecomment-6730714986) and [Notebook Entry 025](RESEARCH_LAB_NOTEBOOK.md).
+
+## D-021 — 2026-11-10 Logistic Regression retained; 1-NN comparison deferred
+
+- **Researcher direction:** Continue the next-experiment-selection research with Logistic Regression as the primary model family. Defer the proposed Compact8 condition-median 1-NN reference comparison from Issue #36 for now; do not silently execute it as the next work item. This is a priority change, not a claim that prior 1-NN research was invalid.
+- **Keep prior results intact:** The merged retrospective Exp3→Exp5 pilot and its unfavorable Compact8 B/D outcomes remain fixed historical observations. Do not tune the same exposed Exp5 evaluator to improve them or rewrite results, labels, features or experimental roles.
+- **Pending, explicitly NOT frozen:** Selection of A Raw/Full as the sole primary representation was suggested later but has not been approved; A/B/C/D are recorded measured comparisons, not a new model-selection decision. The next adaptive acquisition policy, reward, uncertainty/surrogate information regime and validation plan remain to be discussed and approved. No new real-data model fit, policy experiment or laboratory work is authorized by this documentation update.
+- **Boundaries:** Keep Exp8 locked, acknowledge historical Exp5 exposure and the sole TFA-positive evaluator condition, retain group-aware/no-leakage and privacy rules. Update Issue #36 as deferred/superseded rather than treating its earlier implementation specification as current.
+- **Evidence:** researcher follow-up on 2026-11-10 (Logistic Regression without 1-NN comparison for now); this documentation-only update. Original Issue #36 rationale remains available for historical traceability.
+
+## D-022 — 2026-12-01 First synthetic surrogate-based NES direction approved
+
+- Researcher approved starting with A Raw/Full (176 channels) and the existing Logistic Regression family, a no-prescreening surrogate-based selector, and a synthetic-only first benchmark. This is scoped to the first adaptive benchmark; it is not a claim that A is the universally best representation or independently validated on Exp5.
+- Preserve all previous A/B/C/D results and measured-data restrictions. No actual unacquired spectrum, evaluator feedback or Exp8 access. No new real-data fit or wet-lab experiment.
+- Proposed exact V1 recipe (source condition means, acquired target-minus-source residual mean, nominal-class negative log probability) is documented in Issue #39 for researcher review/explicit Codex implementation instruction. Do not treat the direction approval as blanket authorization for unrelated methodological changes or merge.
