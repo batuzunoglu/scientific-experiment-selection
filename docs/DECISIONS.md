@@ -234,3 +234,10 @@ This includes committing and pushing the feature branch and opening a draft PR
 for the Researcher and ChatGPT. Entry 042 records the implementation and results.
 Scientific review, merging, and any later benchmark or measured-data work require
 separate authorization.
+
+## D-023 — 2026-12-01 Multi-scenario synthetic benchmark design approved
+
+- Researcher approved the exact design in Issue #41 and Notebook Entry 043: 19 synthetic regimes (control plus six families at three severities), five paired scenario seeds 101–105, 18 source / 12 acquisition / 36 evaluator preparations (six positive), three technical wells per preparation, unit costs, budgets 0–12, fixed Raw/Full and Logistic Regression and Adaptive V1.
+- Preserve original synthetic/retrospective measured results; stress magnitudes are deliberately illustrative and not measured calibration. Report all cases, including ceiling/failure cases. Use independent preparation draws for evaluation within the shared target batch. The proposed 475 trajectories and 6175 checkpoints are planned counts, not observed results.
+- Researcher requires complete manuscript-ready documentation of equations, choices and rationale, exact generator parameters and seed derivation, experimental roles, software versions, commands, tests, positive and negative findings, and limitations. Keep the append-only notebook and distinguish proposal, approval, implementation and evidence.
+- Bounded Codex delegation follows documentation integration. No access to measured data or Exp8, no changes to frozen policies/features/model, no RL/EIG/SLM work or merge of unreviewed implementation.
