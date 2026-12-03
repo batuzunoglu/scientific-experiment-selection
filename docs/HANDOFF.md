@@ -807,3 +807,7 @@ Researcher approved Issue #45 and Entry 049, recorded in D-025 and Entry 050. Do
 ## Checkpoint 052 — 2026-12-03 — Ablation integrated; broader synthetic proposal
 
 PR #47 merged at 770dd123 after researcher approval and read-only scientific review; Entry 053 records review evidence and limits. Entry 054 and Issue #48 propose a new broader synthetic generator with 39 regimes, development seeds 201–205, 195 scenarios / 1,560 trajectories / 20,280 checkpoints planned, reserved seeds 301–310 for later separate approval, and unchanged six policies. Source-linked design follows ADEMP. Owner ChatGPT + researcher for scientific design; Codex only after explicit protocol approval and bounded delegation. No new simulations, measurements or code. Review the proposed documentation PR before proceeding.
+
+## Checkpoint 053 — 2026-12-03 — Feasibility-first direction
+
+Researcher agreed to assess existing datasets before further synthetic work. D-026 and Entry 055 record continuity with original charter, alternative explanations of spectral difficulty, and rationale for deferring Issue #48. Issue #50 scopes local metadata-only audit Exp3–Exp7, aggregate coverage and source/QC uncertainties, no model fitting or raw spectra/Exp8 access. PR #49 is documentation only and retains the earlier broader simulation proposal as deferred. Codex audit owner after explicit task instruction; researcher + ChatGPT review before spectrum QC or modeling. No new audit execution or data access by ChatGPT; historical documentation reviewed only.
