@@ -4,7 +4,7 @@ Updated 2026-12-03. Compact navigation aid, not an independent approval record. 
 
 ## Current milestone
 - PR #43 (merged at 179316be) completed Issue #41, D-023, multi-scenario synthetic benchmark; Notebook Entries 045–046, HANDOFF 046–048.
-- Issue #45 / D-025 ablation integrated in PR #47 (770dd123); see Entries 049–053. Issue #48 / Entry 054 proposes a broader synthetic stress grid with three separation levels, six shift families, development seeds 201–205 and reserved seeds 301–310. Proposal only; await approval before implementation or execution.
+- Issue #45 / D-025 ablation integrated in PR #47 (770dd123); see Entries 049–053. Issue #48 / Entry 054 broader synthetic proposal is deferred, not authorized for execution. D-026 / Entry 055 / Issue #50: researcher approved a feasibility-first direction; local metadata-only audit of Exp3–Exp7 for six-class, concentration, mixture and blank use. No training, raw-spectrum QC, relabeling or role changes; Exp8 locked. Codex after bounded task instruction.
 - Researcher approved progressive context loading and source-linked decision records (D-024, Entries 047–048); no scientific method change.
 
 ## Fixed scientific context
