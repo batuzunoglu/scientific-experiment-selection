@@ -4,7 +4,7 @@ Updated 2026-12-02. Compact navigation aid, not an independent approval record. 
 
 ## Current milestone
 - PR #43 (merged at 179316be) completed Issue #41, D-023, multi-scenario synthetic benchmark; Notebook Entries 045–046, HANDOFF 046–048.
-- Next scientific question (proposal only): Issue #45 / Notebook Entry 049 compare TFA-first + Coverage, frozen source difficulty, updated LR / zero shift, and unchanged V1 on the exposed Issue #41 grid (760 trajectories, 9,880 planned checkpoints). Distinguish class priority, dynamic ranking and residual estimation. No implementation or runs until researcher approves the exact protocol. Fresh scenarios/seeds reserved for later evaluation.
+- Next scientific question (approved D-025): Issue #45 / Notebook Entries 049–050 compare TFA-first + Coverage, frozen source difficulty, updated LR / zero shift, and unchanged V1 on the exposed Issue #41 grid (760 trajectories, 9,880 planned checkpoints). Distinguish class priority, dynamic ranking and residual estimation. Researcher approved protocol and documentation integration; Codex implementation awaits the bounded task instruction. Fresh scenarios/seeds reserved for later evaluation.
 - Researcher approved progressive context loading and source-linked decision records (D-024, Entries 047–048); no scientific method change.
 
 ## Fixed scientific context
