@@ -1,6 +1,5 @@
 """Execute the frozen Issue #45 synthetic ablation and verify Issue #41 reproduction."""
 import argparse
-from collections import Counter
 import csv
 from dataclasses import asdict
 from hashlib import sha256
@@ -298,6 +297,7 @@ def benchmark(reference):
         report['regimes'][regime] = summarize_scenarios(regime_entries)
     report['grid'] = summarize_scenarios(entries)
     report['scenarios'] = [entry[0] for entry in entries]
+    defined_pairs = sum(len(pairs) for _, _, _, pairs in entries)
     report['counts'] = {
         **{f'{name}_planned': value for name, value in settings['planned'].items()},
         'trajectories_complete': sum(run.error is None for run in all_runs),
@@ -315,7 +315,8 @@ def benchmark(reference):
         'ba_ceiling_checkpoints': sum(row[-3] is True for row in tables['checkpoints']),
         'zero_sensitivity_checkpoints': sum(row[-2] is True for row in tables['checkpoints']),
         'zero_specificity_checkpoints': sum(row[-1] is True for row in tables['checkpoints']),
-        'paired_window_status': dict(Counter(row[5] for row in tables['paired_windows'])),
+        'paired_window_status': {'defined': defined_pairs,
+                                 'undefined': len(tables['paired_windows']) - defined_pairs},
     }
     return report, tables
 

@@ -135,3 +135,71 @@ MPLCONFIGDIR=/tmp/nes-41-mpl .venv/bin/python -m scientific_experiment_selection
 diff -qr docs/results/multi_scenario /tmp/nes-41-reproduction/results
 diff -qr docs/figures/multi_scenario /tmp/nes-41-reproduction/figures
 ```
+
+## Run record — Adaptive V1 ablation (Issue #45, 2026-12-02)
+
+- **Authority and gate.** Codex owns the bounded implementation and synthetic execution approved in D-025 and [Issue #45](https://github.com/batuzunoglu/scientific-experiment-selection/issues/45#issuecomment-7367942558). Scientific review belongs to the Researcher and ChatGPT at the draft PR.
+- **Question and data kind.** Explore what contributes to V1's synthetic budget efficiency by comparing nominal positive priority, frozen source difficulty, current LR with zero shift and full V1. The spectra are generated. The grid was previously exposed in Issue #41. See Notebook Entries [049](RESEARCH_LAB_NOTEBOOK.md#entry-049--2026-12-02--proposed-mechanism-focused-ablation-of-adaptive-v1), [051](RESEARCH_LAB_NOTEBOOK.md#entry-051--2026-12-02--issue-45-pre-evaluation-implementation-and-reporting-freeze) and [052](RESEARCH_LAB_NOTEBOOK.md#entry-052--2026-12-02--issue-45-full-ablation-results-and-review-handoff).
+- **Freeze and environment.** Implementation base `f927a38`; protocol and initial implementation committed before the full matrix in `e91decc`. Canonical protocol SHA-256 `e25f09dae0c7bd40170cd5816636158408bcd1945780f632c187bc138f62afe2`. Python 3.12.14 on Linux x86_64, with the exact optional pins below. The protocol and summary contain the original generator settings, dependency versions, and historical file fingerprints. Source, acquisition and evaluator preparation fingerprints are recorded per scenario.
+- **Files.** `scientific_experiment_selection/adaptive_ablation.py` implements the selection rules. `ablation_benchmark.py` runs the matrix and writes exports. `ablation_plots.py` renders the vector figures from the summary JSON. `tests/test_adaptive_ablation.py` and `tests/test_ablation_benchmark.py` cover selectors, training information isolation, reports, failure handling and archived evidence. README, CURRENT_STATE, NOTEBOOK_INDEX, DECISIONS, HANDOFF, this run record and the append-only notebook document authority, methods and evidence.
+
+Commands from the repository root:
+
+```bash
+uv sync --locked
+uv pip install --python .venv/bin/python -r requirements/logistic.txt -r requirements/figures.txt
+.venv/bin/python -m scientific_experiment_selection.ablation_benchmark --protocol > /tmp/nes-45-protocol.json
+cmp docs/results/adaptive_ablation/protocol.json /tmp/nes-45-protocol.json
+.venv/bin/python -m scientific_experiment_selection.ablation_benchmark --output-dir docs/results/adaptive_ablation
+MPLCONFIGDIR=/tmp/nes-45-mpl .venv/bin/python -m scientific_experiment_selection.ablation_plots \
+  --results docs/results/adaptive_ablation --output-dir docs/figures/adaptive_ablation
+MPLCONFIGDIR=/tmp/nes-45-mpl .venv/bin/python -m unittest discover -s tests -v
+python3 -m unittest discover -s tests -v
+GITHUB_BASE_SHA=f927a38 python3 scripts/check_research_notebook.py
+```
+
+**Numerical exports** in [`docs/results/adaptive_ablation`](results/adaptive_ablation/).
+
+| File | Grain and fields |
+| --- | --- |
+| `protocol.json` | Pre-run settings and fixed hashes |
+| `summary.json` | Role fingerprints and transforms, execution counts, policy means and paired mean/sample SD/valid \(n\) by regime and over the grid. BA win/tie/loss arrays use that order. |
+| `trajectories.csv` | One row per planned trajectory, including fitted/scored counts, failures and all three early/full window means |
+| `checkpoints.csv` | One row per planned checkpoint, including acquisition ID/cost, cumulative TFA, all three metrics, convergence and ceiling/zero-rate flags |
+| `paired_differences.csv` | One row per scenario, contrast and budget, with all three signed differences and both cumulative TFA counts |
+| `paired_windows.csv` | One row per scenario and contrast, with early/full signed means, order status and first differing acquisition budget |
+| `reproduction.csv` | One row per historical trajectory, with matching checkpoint counts, role check, and discrepancy fields if present |
+
+The Random aggregate is the mean of all three complete Random orders within a scenario. Difference columns follow the listed left-minus-right direction. Blank unavailable outcomes are accompanied by status fields. An identical complete ordered pair has a blank first divergence field. An aggregate Random comparison has `random_mean` as its order status. A failed constituent leaves all paired scores undefined. Under the unchanged selection runner, exceptions preserve the successful fit count but return no partial score curve.
+
+The [figures](figures/adaptive_ablation/) use means across valid scenario seeds. The paired figure displays BA window differences in percentage points with sample SD. The regime PDF displays BA, sensitivity, specificity and TFA counts through budget 12 on one page per regime. Overlapping curves reflect equal displayed values.
+
+```bash
+.venv/bin/python -m scientific_experiment_selection.ablation_benchmark --output-dir /tmp/nes-45-reproduction-final/results
+MPLCONFIGDIR=/tmp/nes-45-mpl .venv/bin/python -m scientific_experiment_selection.ablation_plots \
+  --results /tmp/nes-45-reproduction-final/results --output-dir /tmp/nes-45-reproduction-final/figures
+for f in summary.json checkpoints.csv trajectories.csv paired_differences.csv paired_windows.csv reproduction.csv; do
+  cmp "docs/results/adaptive_ablation/$f" "/tmp/nes-45-reproduction-final/results/$f" || exit 1
+done
+diff -qr docs/figures/adaptive_ablation /tmp/nes-45-reproduction-final/figures
+```
+
+**Observed verification.** The pinned suite passed 175 tests. The base suite passed the 137 available tests and skipped 38 optional-ML tests. Two runs with the final summary tally matched byte for byte for all generated numerical files and both PDF figures. Poppler rendered the single contrast page and all 19 regime pages for visual inspection. See Entry 052 for the corrected initial summary tally and the correction to the historical always-ceiling prose count.
+
+```bash
+mkdir -p /tmp/nes-45-pdf-qa
+pdftoppm -r 105 -png docs/figures/adaptive_ablation/primary-paired-contrasts.pdf /tmp/nes-45-pdf-qa/contrasts
+pdftoppm -r 82 -png docs/figures/adaptive_ablation/metrics-and-tfa-by-regime.pdf /tmp/nes-45-pdf-qa/regime
+```
+
+| Artifact | SHA-256 |
+| --- | --- |
+| [checkpoints.csv](results/adaptive_ablation/checkpoints.csv) | `d5bbe271f98e089a09ec2263435f51d3e085980d5eb0eebb2b9d603ada8f7fe7` |
+| [paired_differences.csv](results/adaptive_ablation/paired_differences.csv) | `69984eb91e04398a8d8d109f594bdcdb16b9db61adb6f0642d3d4df269ee43b0` |
+| [paired_windows.csv](results/adaptive_ablation/paired_windows.csv) | `0a913e6f6e6f3c52db80d79065b261845f725fcc41e87c5b0d37a058cbcc2d37` |
+| [protocol.json](results/adaptive_ablation/protocol.json) | `8774b9b775e18701521c209a46b62436b6288665f7381de655ef5a95d25cce4d` |
+| [reproduction.csv](results/adaptive_ablation/reproduction.csv) | `957487a2ede39c9427f7451e5c48db39f666278037f0bfcf075f017eccaa9ba5` |
+| [summary.json](results/adaptive_ablation/summary.json) | `c62870e050e9d17ec1a6f9dfb8700d3d609096bb589e2eb30527bf12fee267ae` |
+| [trajectories.csv](results/adaptive_ablation/trajectories.csv) | `eaff94055ba9d17c053dc762aba1b91dd72c8f4051732f68221773a003020b03` |
+| [metrics-and-tfa-by-regime.pdf](figures/adaptive_ablation/metrics-and-tfa-by-regime.pdf) | `3cb11e7c6400cabf31e196a015fa6b4ba904706eaf7c6ff42ddd6d2704064889` |
+| [primary-paired-contrasts.pdf](figures/adaptive_ablation/primary-paired-contrasts.pdf) | `81767a4d05484a5e1dabacf2839ce9703775b71bbdcdc183654d5975e4f105d2` |

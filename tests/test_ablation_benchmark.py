@@ -1,5 +1,9 @@
 import unittest
+import csv
 from dataclasses import replace
+from importlib.util import find_spec
+from itertools import product
+import json
 from pathlib import Path
 from tempfile import TemporaryDirectory
 from unittest.mock import patch
@@ -9,7 +13,7 @@ from scientific_experiment_selection.ablation_benchmark import (
     TABLE_FIELDS, load_reference, protocol, record_scenario, run_scenario, summarize_curves,
     window_means, write_report,
 )
-from scientific_experiment_selection.multi_scenario_generator import make_scenario
+from scientific_experiment_selection.multi_scenario_generator import REGIMES, SCENARIO_SEEDS, make_scenario
 from scientific_experiment_selection.selection import Action
 
 
@@ -56,6 +60,7 @@ class AnalysisTests(unittest.TestCase):
                          'acquisition_id,sensitivity')
         self.assertEqual(compare_checkpoint(None, row), 'checkpoint_unavailable')
 
+    @unittest.skipUnless(find_spec('sklearn'), 'install optional requirements/logistic.txt')
     def test_run_continues_and_records_failing_policy(self):
         scenario = make_scenario('control', 101)
         with patch('scientific_experiment_selection.ablation_benchmark.run_difficulty_control',
@@ -83,3 +88,83 @@ class AnalysisTests(unittest.TestCase):
             write_report({}, REFERENCE)
         with self.assertRaisesRegex(ValueError, 'historical'):
             write_report({}, REFERENCE / 'subfolder')
+
+
+class ExportTests(unittest.TestCase):
+    directory = REFERENCE.with_name('adaptive_ablation')
+
+    def read_table(self, name):
+        with (self.directory / f'{name}.csv').open(encoding='utf-8', newline='') as stream:
+            return list(csv.DictReader(stream))
+
+    def test_every_checkpoint_is_present_and_historical_values_are_exact(self):
+        rows = self.read_table('checkpoints')
+        history, _ = load_reference(REFERENCE)
+        expected = list(product(REGIMES, SCENARIO_SEEDS, RUN_NAMES, BUDGETS))
+        actual = [(row['regime'], int(row['scenario_seed']), row['policy'], int(row['budget'])) for row in rows]
+        self.assertEqual(actual, expected)
+        preceding_tfa = 0
+        acquired = set()
+        for key, row in zip(actual, rows, strict=True):
+            budget = key[-1]
+            self.assertEqual(row['status'], 'scored')
+            self.assertEqual(int(row['training_wells']), 54 + 3 * budget)
+            self.assertEqual(int(row['cost']), int(budget > 0))
+            self.assertEqual(row['fit_converged'], 'True')
+            if budget == 0:
+                acquired.clear()
+                preceding_tfa = 0
+            else:
+                acquired.add(row['acquisition_id'])
+                preceding_tfa += row['acquisition_id'].split(':')[-1].startswith('TFA_')
+            self.assertEqual(len(acquired), budget)
+            self.assertEqual(int(row['cumulative_tfa']), preceding_tfa)
+            if key in history:
+                published = {k: type(v)(row[k]) for k, v in history[key].items()}
+                self.assertEqual(published, history[key])
+
+    def test_every_pair_is_signed_and_uses_the_declared_windows_and_order(self):
+        checkpoint_rows = self.read_table('checkpoints')
+        points = {(r['regime'], r['scenario_seed'], r['policy'], r['budget']): r for r in checkpoint_rows}
+        windows = self.read_table('paired_windows')
+        deltas = self.read_table('paired_differences')
+        self.assertEqual(len(windows), 95 * 7)
+        self.assertEqual(len(deltas), len(windows) * len(BUDGETS))
+
+        for i, pair in enumerate(windows):
+            self.assertEqual(pair['status'], 'defined')
+            self.assertEqual(pair['primary'], str(int(pair['contrast']) <= 4))
+            left, right = CONTRASTS[int(pair['contrast']) - 1]
+            scenario = pair['regime'], pair['scenario_seed']
+            self.assertEqual((pair['left'], pair['right']), (left, right))
+            right_members = RUN_NAMES[:3] if right == 'random' else (right,)
+            first = ''
+            differences = []
+            for k, delta in enumerate(deltas[i * len(BUDGETS):(i + 1) * len(BUDGETS)]):
+                step = str(k)
+                self.assertEqual((delta['regime'], delta['scenario_seed'], delta['contrast'], delta['budget']),
+                                 (*scenario, pair['contrast'], step))
+                one = points[(*scenario, left, step)]
+                others = [points[(*scenario, policy, step)] for policy in right_members]
+                for metric in ('balanced_accuracy', 'sensitivity', 'specificity', 'cumulative_tfa'):
+                    lhs = float(one[metric])
+                    rhs = sum(float(row[metric]) for row in others) / len(others)
+                    if metric == 'cumulative_tfa':
+                        self.assertEqual(float(delta['left_cumulative_tfa']), lhs)
+                        self.assertAlmostEqual(float(delta['right_cumulative_tfa']), rhs)
+                    else:
+                        self.assertAlmostEqual(float(delta[metric]), lhs - rhs)
+                if k and len(others) == 1 and not first and one['acquisition_id'] != others[0]['acquisition_id']:
+                    first = step
+                differences.append(delta)
+            self.assertEqual(pair['first_divergence_budget'], first)
+            for window, count in (('early', 4), ('full', 13)):
+                for metric in ('balanced_accuracy', 'sensitivity', 'specificity'):
+                    self.assertAlmostEqual(float(pair[f'{window}_{metric}']),
+                                           sum(float(d[metric]) for d in differences[:count]) / count)
+        report = json.loads((self.directory / 'summary.json').read_text(encoding='utf-8'))
+        self.assertEqual(report['counts']['checkpoints_reported'], len(points))
+        self.assertEqual(report['counts']['original_trajectories_reproduced'], 475)
+        statuses = {status: sum(row['status'] == status for row in windows)
+                    for status in ('defined', 'undefined')}
+        self.assertEqual(report['counts']['paired_window_status'], statuses)

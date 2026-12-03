@@ -1,4 +1,6 @@
 import unittest
+from dataclasses import replace
+from importlib.util import find_spec
 from unittest.mock import patch
 
 from scientific_experiment_selection.adaptive_ablation import (
@@ -10,7 +12,9 @@ from scientific_experiment_selection.adaptive_selection import (
 )
 from scientific_experiment_selection.logistic import LogisticAdapter
 from scientific_experiment_selection.multi_scenario_generator import make_scenario
-from scientific_experiment_selection.selection import BudgetState, CandidateExperiment, CoverageSelector, run_selection
+from scientific_experiment_selection.selection import (
+    BudgetState, CandidateExperiment, CoverageSelector, Replicate, run_selection,
+)
 
 
 def design(analyte, concentration, cost=1):
@@ -76,6 +80,7 @@ class SelectionTests(unittest.TestCase):
         self.assertEqual(second.seen, list(prototypes.values()))
 
 
+@unittest.skipUnless(find_spec('sklearn'), 'install optional requirements/logistic.txt')
 class RunnerTests(unittest.TestCase):
     def test_rank_fits_are_observed_only_and_snapshot_use_matches_control(self):
         scenario = make_scenario('control', 101)
@@ -102,3 +107,30 @@ class RunnerTests(unittest.TestCase):
         self.assertEqual([a.group_id for a in result.actions[:2]],
                          ['synthetic-target:TFA_20', 'synthetic-target:TFA_5'])
         self.assertEqual([(a.cost, a.spent) for a in result.actions], [(1, 1), (1, 2), (1, 3)])
+
+    def test_changed_hidden_spectra_and_evaluator_cannot_change_next_action(self):
+        scenario = make_scenario('control', 101)
+
+        def perturb(group, flip_label=False):
+            return replace(group, replicates=tuple(
+                Replicate(tuple(value + 100 for value in r.spectrum), r.label ^ flip_label)
+                for r in group.replicates
+            ))
+
+        for selector in (TFAFirstCoverage(), FrozenSourceDifficulty(), UpdatedLRZeroShift()):
+            with self.subTest(policy=selector.name):
+                run = run_difficulty_control
+                if isinstance(selector, TFAFirstCoverage):
+                    def run(case, policy, budget, model):
+                        return run_selection(case, policy, budget, model, evaluation='condition_balanced')
+
+                original = run(scenario, selector, 2, LogisticAdapter('A'))
+                visible = original.actions[0].group_id
+                altered = replace(
+                    scenario,
+                    outcomes=tuple(g if g.group_id == visible else perturb(g) for g in scenario.outcomes),
+                    holdout=tuple(perturb(g, flip_label=True) for g in scenario.holdout),
+                )
+                result = run(altered, selector, 2, LogisticAdapter('A'))
+                self.assertNotEqual(result.curve[0].balanced_accuracy, original.curve[0].balanced_accuracy)
+                self.assertEqual(result.actions, original.actions)
