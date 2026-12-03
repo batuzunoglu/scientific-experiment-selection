@@ -2,7 +2,7 @@
 
 The full [Research Lab Notebook](RESEARCH_LAB_NOTEBOOK.md) remains the append-only source of truth. This navigation guide is intentionally short and is not a replacement for exact methods, approvals or findings.
 
-## Topic map (historical through Entry 049)
+## Topic map (historical through Entry 050)
 | Topic | Notebook entries | Decision / other source |
 | --- | --- | --- |
 | Research goals, two analytical tasks, raw controls, documentation rules | 001–006 | D-008, D-010–013; PROJECT_CHARTER.md |
@@ -18,7 +18,7 @@ The full [Research Lab Notebook](RESEARCH_LAB_NOTEBOOK.md) remains the append-on
 | V1 implementation, original synthetic ceiling | 042 | PR #40; results/adaptive-v1-synthetic.json |
 | Multi-scenario generator, approval, pre-fit freeze and results | 043–046 | D-023; Issue #41; PR #43 |
 | Context-loading workflow and source provenance | 047–048 | D-024; AGENTS.md; AGENT_WORKFLOW.md |
-| Mechanism-focused ablation proposal | 049 | Issue #45; Entries 041, 045–046 |
+| Mechanism-focused ablation design and approval | 049–050 | D-025; Issue #45; Entries 041, 045–046 |
 
 The topic map need not duplicate every later entry. Use the live heading index below to locate newer entries, including any correction or superseding decision. Task owners may add a compact topic row when a new research milestone begins.
 
