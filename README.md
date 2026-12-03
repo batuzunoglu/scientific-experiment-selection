@@ -1,6 +1,6 @@
 # Scientific Experiment Selection
 
-**Project status (2026-12-01).** The retrospective measured pilot is complete. Adaptive Selection V1 has been implemented and benchmarked on the synthetic fixture.
+**Project status (2026-12-01).** The retrospective measured pilot is complete. Adaptive Selection V1 has completed the original synthetic fixture and the Issue #41 multi-scenario synthetic benchmark. The latter is at scientific review.
 
 ## Research objective
 
@@ -36,6 +36,8 @@ Details: [measured pilot results](docs/MEASURED_PILOT_RESULTS.md), [figure/metho
 
 **First adaptive benchmark (D-022, 2026-12-01).** Adaptive V1, Random (seeds 7, 11, 19), and DoE/Coverage all reached 1.000 balanced accuracy, TFA sensitivity, and specificity at every budget from 0 to 12. This synthetic fixture has one positive held-out condition, and the ceiling at budget zero leaves no room to distinguish policy performance. [Issue #39](https://github.com/batuzunoglu/scientific-experiment-selection/issues/39) · [Run record](docs/EXPERIMENT_TEMPLATE.md#run-record--synthetic-adaptive-selection-v1-2026-12-01) · [Full results](docs/results/adaptive-v1-synthetic.json) · [Performance-versus-budget plots](docs/figures/adaptive_v1/performance-versus-budget.png)
 
+**Multi-scenario synthetic benchmark (D-023, 2026-12-01).** The full run completed 475 trajectories and 6,175 model checkpoints across 19 regimes and five paired scenario seeds. Adaptive V1 improved mean budget-averaged balanced accuracy relative to Random and Coverage in the moderate and strong analyte-dependent and combined regimes. The policies tied in 15 regimes, including 14 with perfect scores at all budgets. Strong combined stress produced early specificity failures and a final mean balanced accuracy of 0.731 for all policies. The evaluator used independent preparations within each synthetic target batch. [Issue #41](https://github.com/batuzunoglu/scientific-experiment-selection/issues/41) · [Methods and results](docs/RESEARCH_LAB_NOTEBOOK.md#entry-045--2026-12-01--issue-41-implementation-and-pre-evaluation-freeze) · [Run record](docs/EXPERIMENT_TEMPLATE.md#run-record--multi-scenario-synthetic-benchmark-issue-41-2026-12-01) · [Results and plots](docs/figures/multi_scenario/) · [Numerical exports](docs/results/multi_scenario/)
+
 **Protected data:** Exp8 remains locked; neither outcomes nor spectra are available for method selection or tuning. Exp5 is historically exposed and cannot be made pristine by refitting. Any future validation must distinguish held-out group results, genuinely independent preparations and new batches.
 
 ## Run available synthetic checks / reproduce public figures
@@ -60,6 +62,15 @@ uv pip install --python .venv/bin/python -r requirements/logistic.txt -r require
 MPLCONFIGDIR=/tmp/nes-v1-matplotlib .venv/bin/python -m scientific_experiment_selection.adaptive_benchmark \
   --plot /tmp/adaptive-v1-performance-versus-budget.png > /tmp/adaptive-v1-synthetic.json
 .venv/bin/python -m unittest discover -s tests -p test_adaptive_selection.py -v
+```
+
+Reproduce Issue #41 with the same pinned dependencies. The protocol command prints the frozen settings without fitting. The plot command reads the aggregate results without rerunning the models.
+
+```bash
+.venv/bin/python -m scientific_experiment_selection.multi_scenario_benchmark --protocol
+.venv/bin/python -m scientific_experiment_selection.multi_scenario_benchmark --output-dir /tmp/nes-41/results
+MPLCONFIGDIR=/tmp/nes-41-mpl .venv/bin/python -m scientific_experiment_selection.multi_scenario_plots \
+  --results /tmp/nes-41/results --output-dir /tmp/nes-41/figures
 ```
 
 ## Project records

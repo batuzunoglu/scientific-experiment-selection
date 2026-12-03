@@ -93,3 +93,45 @@
   about which acquisitions would improve performance in another fixture or
   laboratory batch. See Notebook Entries 041–042 for the mathematics and
   limitations. Researcher and ChatGPT review the draft PR.
+
+## Run record — multi-scenario synthetic benchmark (Issue #41, 2026-12-01)
+
+- **Authority and owner.** [Issue #41](https://github.com/batuzunoglu/scientific-experiment-selection/issues/41) and D-023, implemented by Codex under the researcher's bounded implementation and publication authorization. Reviewers are the Researcher and ChatGPT.
+- **Question and kind.** Budget efficiency under predeclared batch shifts using simulated spectra and independent target preparations. Read Notebook Entries [045](RESEARCH_LAB_NOTEBOOK.md#entry-045--2026-12-01--issue-41-implementation-and-pre-evaluation-freeze) and [046](RESEARCH_LAB_NOTEBOOK.md#entry-046--2026-12-01--issue-41-full-synthetic-benchmark-and-interpretation) for equations, assumptions, counterfactual diagnostics, conclusions and limitations.
+- **Base, environment and provenance.** Base `2e332851f933aefcc7849ee4579b6104f0a2c58a`, Python 3.12.14 on Linux x86_64 and exact pins in `requirements/logistic.txt` and `requirements/figures.txt`. Canonical protocol SHA-256 `9fff7601c57b57497809505b25e233380f492af58dc9e101c2ef63ea760956fe`. Generator source SHA-256 `895e2d0fe9a6f2819a232e7e766e4077c297896c9329ae1d05087eae54edc858`. The summary records the acquisition, source and evaluation preparation fingerprints for each scenario. No field or laboratory measurements are inputs.
+- **Split and policy information.** 18 source, 12 candidate and 36 evaluator preparations, with three technical wells per preparation. Acquisition and evaluator roles use distinct draws and identifiers and a common target transformation. The fixed engine reveals only purchased preparation outcomes and evaluates on a copy of the current training model. Random seeds 7/11/19, Coverage and Adaptive V1 share the same unit-cost schedule and curves at budgets 0–12.
+- **Files.** `scientific_experiment_selection/multi_scenario_generator.py` generates fabricated inputs. `multi_scenario_benchmark.py` runs the complete matrix and writes the four files under `docs/results/multi_scenario/`. `multi_scenario_plots.py` generates five display files under `docs/figures/multi_scenario/`, including the 19-page individual curves PDF. `tests/test_multi_scenario_benchmark.py` checks the generator, policy integrity and published tables. Documentation changes are in README, HANDOFF, this run record and the append-only notebook.
+- **Observed outputs.** 95 scenarios, 475 complete trajectories, 6,175 converged fits and 2,470 paired rows. Zero execution failures. Four regimes had positive full-budget mean paired BA differences and 15 tied. The strong combined regime exposed near-chance results and an early specificity collapse. See [Notebook Entry 046](RESEARCH_LAB_NOTEBOOK.md#entry-046--2026-12-01--issue-41-full-synthetic-benchmark-and-interpretation).
+- **Tests.** The full suite passed 160 tests on the pinned environment. The new tests cover the complete regime matrix and signed magnitudes, independent keyed streams, scalar equation equivalence, unit-cost schedules, mutation-based information isolation, paired statistics, injected failure handling, CSV integrity and preservation of the historical V1 JSON checksum.
+- **Review gate.** Scientific review in the draft PR. The reported estimates are synthetic within-target-batch development evidence under five paired seeds.
+
+Exact commands from the repository root:
+
+```bash
+uv sync --locked
+uv pip install --python .venv/bin/python -r requirements/logistic.txt -r requirements/figures.txt
+.venv/bin/python -m scientific_experiment_selection.multi_scenario_benchmark --protocol > /tmp/nes-41-protocol.json
+.venv/bin/python -m scientific_experiment_selection.multi_scenario_benchmark --output-dir docs/results/multi_scenario
+MPLCONFIGDIR=/tmp/nes-41-mpl .venv/bin/python -m scientific_experiment_selection.multi_scenario_plots \
+  --results docs/results/multi_scenario --output-dir docs/figures/multi_scenario
+MPLCONFIGDIR=/tmp/nes-41-mpl .venv/bin/python -m unittest discover -s tests -v
+```
+
+Numerical artifact SHA-256 values:
+
+| File under `docs/results/multi_scenario/` | SHA-256 |
+| --- | --- |
+| `checkpoints.csv` | `aea24b1876f8282562adb4306d3737aeba954f21cbd5b872816c6523dc8de710` |
+| `paired_differences.csv` | `feba7883a82915a0f371c5bbe259c593ba938cb31f579aa9448163ae99acb83d` |
+| `summary.json` | `39eb2c4ef670b4e01ad57ca6d226e5ebb5f5d87eeee226c91a05e2fe2e3ba2ea` |
+| `trajectories.csv` | `65714b2b502890ccbd10e0e247a3c436014bac2f5ee4aaab4317b8e5910cf49e` |
+
+A second complete run and figure render reproduced all four numerical files and all five figures byte for byte on this environment. Both figure overviews and all 19 pages of the individual curves PDF were rendered for visual inspection.
+
+```bash
+.venv/bin/python -m scientific_experiment_selection.multi_scenario_benchmark --output-dir /tmp/nes-41-reproduction/results
+MPLCONFIGDIR=/tmp/nes-41-mpl .venv/bin/python -m scientific_experiment_selection.multi_scenario_plots \
+  --results /tmp/nes-41-reproduction/results --output-dir /tmp/nes-41-reproduction/figures
+diff -qr docs/results/multi_scenario /tmp/nes-41-reproduction/results
+diff -qr docs/figures/multi_scenario /tmp/nes-41-reproduction/figures
+```
