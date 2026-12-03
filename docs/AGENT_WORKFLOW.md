@@ -13,7 +13,7 @@ This project uses the existing **AGENTS.md** as the shared instruction file for 
 ## Progressive context loading
 
 - At task start, read the compact current state, README and assigned Issue as directed by AGENTS.md. Use NOTEBOOK_INDEX.md and heading searches for bounded reads of the authoritative historical records; retrieve more when needed. Do not dump whole large archives by default.
-- At task end, append full scientific records and update the compact current-state snapshot if the state changed. The owner records exact approvals, equations, assumptions, methodological rationale, parameters, reproducibility and all outcomes; reviewers verify completeness. An index is navigation, not evidence or permission. Preserve all old entries and existing CI gates.
+- At task end, append full scientific records and update the compact current-state snapshot if the state changed. The owner records exact approvals, equations, assumptions, methodological rationale, parameters, reproducibility and all outcomes; reviewers verify completeness. Identify sources and their specific contribution to substantive choices (literature/technical guidance and exact internal records), separating source-supported statements from original hypotheses and experimental evidence; never invent references. An index is navigation, not evidence or permission. Preserve all old entries and existing CI gates.
 
 ## Separate working spaces
 
