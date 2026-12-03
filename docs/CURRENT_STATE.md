@@ -3,9 +3,9 @@
 Updated 2026-12-02. Compact navigation aid, not an independent approval record. The applicable Issue, decision register, and notebook entries remain authoritative.
 
 ## Current milestone
-- PR #43 (merged at 179316be) completed Issue #41, D-023, multi-scenario synthetic benchmark; Notebook Entries 045–046, HANDOFF 046 (see later checkpoints for integration/workflow).
+- PR #43 (merged at 179316be) completed Issue #41, D-023, multi-scenario synthetic benchmark; Notebook Entries 045–046, HANDOFF 046–048.
 - Next scientific question (proposal only): distinguish the benefit of adaptive batch-shift estimation from simply acquiring TFA-positive preparations early. Consider TFA-first and frozen source-only difficulty/no-shift-update ablations. Do not implement or run until a researcher-approved Issue specifies the comparison and evaluation protocol.
-- Documentation workflow is being optimized; no scientific method change is included.
+- Researcher approved progressive context loading and source-linked decision records (D-024, Entries 047–048); no scientific method change.
 
 ## Fixed scientific context
 - Ce–ARS UV–Vis PFAS; binary TFA versus other nominal PFAS for current NES benchmark. Longer-term identity/concentration tasks and RL/SLM-agent comparisons remain in the [charter](PROJECT_CHARTER.md).
