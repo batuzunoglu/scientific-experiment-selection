@@ -7,8 +7,13 @@ This project uses the existing **AGENTS.md** as the shared instruction file for 
 - **Researcher + ChatGPT:** agree on scientific questions and review gates; discuss alternatives, risks and approvals in the relevant GitHub Issue; ChatGPT records approved scientific rationale in the research notebook through an authorized documentation PR.
 - **Codex:** default owner for core implementation and integration.
 - **Antigravity:** default owner for a small, independent test/review task or an explicitly assigned isolated implementation task.
-- Treat the **latest relevant Issue comment** as the current task agreement, but read the notebook and decision register for scientific constraints. An agent must not infer authorization from another agent's suggestion.
+- Treat the **latest relevant Issue comment** as the current task agreement, but retrieve the complete relevant notebook entries and decisions (including superseding amendments) for scientific constraints. An agent must not infer authorization from another agent's suggestion.
 - State `Owner: Codex` or `Owner: Antigravity`, exact scope, excluded work and stop condition in the Issue/prompt **before writing**. If ownership or evidence is ambiguous, stop and ask the researcher.
+
+## Progressive context loading
+
+- At task start, read the compact current state, README and assigned Issue as directed by AGENTS.md. Use NOTEBOOK_INDEX.md and heading searches for bounded reads of the authoritative historical records; retrieve more when needed. Do not dump whole large archives by default.
+- At task end, append full scientific records and update the compact current-state snapshot if the state changed. The owner records exact approvals, equations, assumptions, methodological rationale, parameters, reproducibility and all outcomes; reviewers verify completeness. An index is navigation, not evidence or permission. Preserve all old entries and existing CI gates.
 
 ## Separate working spaces
 
