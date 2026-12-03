@@ -1,6 +1,6 @@
 # Scientific Experiment Selection
 
-**Project status (2026-12-01).** The retrospective measured pilot is complete. Adaptive Selection V1 has completed the original synthetic fixture and the Issue #41 multi-scenario synthetic benchmark. The latter is at scientific review.
+**Project status (2026-12-01).** The retrospective measured pilot is complete. Adaptive Selection V1 has completed the original synthetic fixture and the Issue #41 multi-scenario synthetic benchmark. The latter was reviewed and merged in PR #43.
 
 ## Research objective
 
@@ -74,6 +74,8 @@ MPLCONFIGDIR=/tmp/nes-41-mpl .venv/bin/python -m scientific_experiment_selection
 ```
 
 ## Project records
+
+- [Current research state](docs/CURRENT_STATE.md) and [notebook navigation](docs/NOTEBOOK_INDEX.md): compact starting context and targeted retrieval for agents; the complete historical records remain authoritative.
 
 - [Research charter](docs/PROJECT_CHARTER.md), [decisions](docs/DECISIONS.md), and the append-only [research notebook](docs/RESEARCH_LAB_NOTEBOOK.md)
 - [Handoff checkpoints](docs/HANDOFF.md) and [agent workflow](docs/AGENT_WORKFLOW.md)
