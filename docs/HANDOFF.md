@@ -784,3 +784,7 @@ Researcher approved Entry 043/Issue #41; D-023 and Entry 044 record approval and
 ## Checkpoint 047 — 2026-12-02 — Progressive context loading
 
 PR #43 was reviewed and squash-merged at 179316be; Issue #41 completed. Researcher supplied session audit showing full-file read attempt, targeted notebook retrieval and appended entries. Documentation-only branch introduces CURRENT_STATE.md and NOTEBOOK_INDEX.md, clarifies bounded reads in AGENTS.md/AGENT_WORKFLOW.md and preserves mandatory manuscript-ready recording, all previous history and the existing notebook gate. Entry 047 records evidence and limitations. Owner: ChatGPT for documentation; researcher reviews before merge. Next: integrate workflow after review, then discuss exact TFA-first and frozen-score/no-shift-update ablations before implementation. No new scientific code, fit, evaluation, data access or token-savings claim.
+
+## Checkpoint 048 — 2026-12-02 — Researcher approval and source-linked records
+
+Researcher approved context optimization and PR #44 merge, conditioned on preserving recording behavior. D-024 and Entry 048 record decision, verified source links and limitations. AGENTS.md and AGENT_WORKFLOW.md now explicitly require source provenance for substantive scientific decisions. No new runs or scientific method changes. Next owner: researcher + ChatGPT to design ablations, subject to separate protocol approval.
