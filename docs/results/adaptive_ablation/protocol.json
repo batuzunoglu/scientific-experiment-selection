@@ -1,0 +1,542 @@
+{
+  "issue": 45,
+  "decision": "D-025",
+  "scope": "exploratory fabricated-synthetic-only, exposed Issue #41 grid",
+  "issue_41_protocol": {
+    "generator": {
+      "generator_version": "issue-41-v1",
+      "scenario_seeds": [
+        101,
+        102,
+        103,
+        104,
+        105
+      ],
+      "regimes": [
+        "control",
+        "baseline-mild",
+        "baseline-moderate",
+        "baseline-strong",
+        "intensity-mild",
+        "intensity-moderate",
+        "intensity-strong",
+        "wavelength-mild",
+        "wavelength-moderate",
+        "wavelength-strong",
+        "noise-mild",
+        "noise-moderate",
+        "noise-strong",
+        "analyte-dependent-mild",
+        "analyte-dependent-moderate",
+        "analyte-dependent-strong",
+        "combined-mild",
+        "combined-moderate",
+        "combined-strong"
+      ],
+      "magnitudes": {
+        "mild": {
+          "offset": 0.02,
+          "tilt": 0.01,
+          "gain": 0.1,
+          "displacement": 2,
+          "extra_noise": 0.005,
+          "tfa_shift": 0.2
+        },
+        "moderate": {
+          "offset": 0.08,
+          "tilt": 0.04,
+          "gain": 0.3,
+          "displacement": 6,
+          "extra_noise": 0.02,
+          "tfa_shift": 0.6
+        },
+        "strong": {
+          "offset": 0.16,
+          "tilt": 0.08,
+          "gain": 0.6,
+          "displacement": 12,
+          "extra_noise": 0.05,
+          "tfa_shift": 1.2
+        }
+      },
+      "active_fields": {
+        "baseline": [
+          "offset",
+          "tilt"
+        ],
+        "intensity": [
+          "gain"
+        ],
+        "wavelength": [
+          "displacement"
+        ],
+        "noise": [
+          "extra_noise"
+        ],
+        "analyte-dependent": [
+          "tfa_shift"
+        ],
+        "combined": [
+          "offset",
+          "tilt",
+          "gain",
+          "displacement",
+          "extra_noise",
+          "tfa_shift"
+        ]
+      },
+      "source_and_control": {
+        "offset": 0.0,
+        "tilt": 0.0,
+        "gain": 0.0,
+        "displacement": 0.0,
+        "extra_noise": 0.0,
+        "tfa_shift": 0.0
+      },
+      "species": [
+        "TFA",
+        "PFPA",
+        "PFBA",
+        "PFHxA",
+        "PFOA",
+        "PFNA"
+      ],
+      "conditions": [
+        "TFA_5",
+        "TFA_10",
+        "TFA_20",
+        "PFPA_5",
+        "PFPA_10",
+        "PFPA_20",
+        "PFBA_5",
+        "PFBA_10",
+        "PFBA_20",
+        "PFHxA_5",
+        "PFHxA_10",
+        "PFHxA_20",
+        "PFOA_5",
+        "PFOA_10",
+        "PFOA_20",
+        "PFNA_5",
+        "PFNA_10",
+        "PFNA_20"
+      ],
+      "acquisition_conditions": [
+        "TFA_5",
+        "PFBA_5",
+        "PFHxA_5",
+        "PFNA_5",
+        "PFPA_10",
+        "PFBA_10",
+        "PFOA_10",
+        "PFNA_10",
+        "TFA_20",
+        "PFPA_20",
+        "PFHxA_20",
+        "PFOA_20"
+      ],
+      "evaluation_preparations_per_condition": 2,
+      "wells_per_preparation": 3,
+      "acquisition_cost": 1,
+      "wavelength_grid_nm": [
+        350,
+        352,
+        354,
+        356,
+        358,
+        360,
+        362,
+        364,
+        366,
+        368,
+        370,
+        372,
+        374,
+        376,
+        378,
+        380,
+        382,
+        384,
+        386,
+        388,
+        390,
+        392,
+        394,
+        396,
+        398,
+        400,
+        402,
+        404,
+        406,
+        408,
+        410,
+        412,
+        414,
+        416,
+        418,
+        420,
+        422,
+        424,
+        426,
+        428,
+        430,
+        432,
+        434,
+        436,
+        438,
+        440,
+        442,
+        444,
+        446,
+        448,
+        450,
+        452,
+        454,
+        456,
+        458,
+        460,
+        462,
+        464,
+        466,
+        468,
+        470,
+        472,
+        474,
+        476,
+        478,
+        480,
+        482,
+        484,
+        486,
+        488,
+        490,
+        492,
+        494,
+        496,
+        498,
+        500,
+        502,
+        504,
+        506,
+        508,
+        510,
+        512,
+        514,
+        516,
+        518,
+        520,
+        522,
+        524,
+        526,
+        528,
+        530,
+        532,
+        534,
+        536,
+        538,
+        540,
+        542,
+        544,
+        546,
+        548,
+        550,
+        552,
+        554,
+        556,
+        558,
+        560,
+        562,
+        564,
+        566,
+        568,
+        570,
+        572,
+        574,
+        576,
+        578,
+        580,
+        582,
+        584,
+        586,
+        588,
+        590,
+        592,
+        594,
+        596,
+        598,
+        600,
+        602,
+        604,
+        606,
+        608,
+        610,
+        612,
+        614,
+        616,
+        618,
+        620,
+        622,
+        624,
+        626,
+        628,
+        630,
+        632,
+        634,
+        636,
+        638,
+        640,
+        642,
+        644,
+        646,
+        648,
+        650,
+        652,
+        654,
+        656,
+        658,
+        660,
+        662,
+        664,
+        666,
+        668,
+        670,
+        672,
+        674,
+        676,
+        678,
+        680,
+        682,
+        684,
+        686,
+        688,
+        690,
+        692,
+        694,
+        696,
+        698,
+        700
+      ],
+      "linear_baseline_intercept_and_per_ppm": [
+        0.12,
+        0.0005
+      ],
+      "baseline_slope_per_ppm": 2e-05,
+      "baseline_slope_origin_nm": 350,
+      "tilt_center_and_scale_nm": [
+        525,
+        175
+      ],
+      "peak_centers_nm": [
+        420,
+        518
+      ],
+      "peak_widths_nm": [
+        28,
+        34
+      ],
+      "tfa_peak_amplitudes": [
+        0.7,
+        0.22
+      ],
+      "other_first_peak_intercept_and_per_species_index_and_second_peak": [
+        0.15,
+        0.01,
+        0.62
+      ],
+      "tfa_log_peak_shift_signs": [
+        -1,
+        1
+      ],
+      "preparation_offset_sd_au": 0.005,
+      "preparation_log_gain_sd": 0.02,
+      "baseline_technical_noise_sd_au": 0.003,
+      "clipping": false,
+      "rng": {
+        "algorithm": "numpy.random.Generator with PCG64 and SeedSequence (default pool_size=4)",
+        "role_keys": [
+          "batch-signs",
+          "source",
+          "acquisition",
+          "evaluation"
+        ],
+        "sign_entropy": [
+          "scenario_seed",
+          0
+        ],
+        "sign_draw": "integers(0, 2, 4) mapped by 2*i-1",
+        "signed_fields_in_order": [
+          "offset",
+          "tilt",
+          "gain",
+          "displacement"
+        ],
+        "preparation_entropy": [
+          "scenario_seed",
+          "role_index",
+          "condition_index",
+          "preparation_index"
+        ],
+        "indexing": "zero-based in role_keys, conditions and within nominal condition/role",
+        "preparation_draws": "standard_normal(2) for offset then log gain; standard_normal((3, 176)) for well/channel noise"
+      }
+    },
+    "representation": "A / Raw/Full",
+    "feature_width": 176,
+    "model_config": {
+      "penalty": "l2",
+      "C": 1.0,
+      "class_weight": null,
+      "solver": "lbfgs",
+      "max_iter": 5000,
+      "random_state": 0,
+      "tol": 0.0001,
+      "fit_intercept": true,
+      "warm_start": false
+    },
+    "random_policy_seeds": [
+      7,
+      11,
+      19
+    ],
+    "budgets": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "early_budgets": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "metrics": [
+      "balanced_accuracy",
+      "sensitivity",
+      "specificity"
+    ],
+    "dispersion": "sample SD across scenario seeds, no inferential uncertainty",
+    "random_comparator": "mean of all three complete random trajectories within each scenario",
+    "failed_pair": "undefined if Adaptive V1 or any constituent comparator trajectory is missing"
+  },
+  "generator_source_sha256": "895e2d0fe9a6f2819a232e7e766e4077c297896c9329ae1d05087eae54edc858",
+  "reference": {
+    "merge_commit": "179316be",
+    "sha256": {
+      "checkpoints.csv": "aea24b1876f8282562adb4306d3737aeba954f21cbd5b872816c6523dc8de710",
+      "summary.json": "39eb2c4ef670b4e01ad57ca6d226e5ebb5f5d87eeee226c91a05e2fe2e3ba2ea"
+    },
+    "exact_checkpoint_fields": [
+      "acquisition_id",
+      "cost",
+      "balanced_accuracy",
+      "sensitivity",
+      "specificity"
+    ],
+    "role_fingerprints": [
+      "source_sha256",
+      "acquisition_sha256",
+      "evaluation_sha256"
+    ]
+  },
+  "policy_trajectories": [
+    "random-7",
+    "random-11",
+    "random-19",
+    "coverage",
+    "adaptive-v1",
+    "tfa-first-coverage",
+    "frozen-source-difficulty",
+    "updated-lr-zero-shift"
+  ],
+  "controls": {
+    "tfa-first-coverage": "lexical least affordable nominal TFA, then Coverage with full history",
+    "frozen-source-difficulty": "fixed descending source-only zero-shift difficulty rank, lexical ties",
+    "updated-lr-zero-shift": "current fitted LR/scaler difficulty at the source prototype, lexical ties"
+  },
+  "score": "-ln(max(probability of nominal class, 1e-12))",
+  "contrasts": [
+    {
+      "left": "tfa-first-coverage",
+      "right": "coverage",
+      "primary": true
+    },
+    {
+      "left": "updated-lr-zero-shift",
+      "right": "frozen-source-difficulty",
+      "primary": true
+    },
+    {
+      "left": "adaptive-v1",
+      "right": "updated-lr-zero-shift",
+      "primary": true
+    },
+    {
+      "left": "adaptive-v1",
+      "right": "tfa-first-coverage",
+      "primary": true
+    },
+    {
+      "left": "adaptive-v1",
+      "right": "frozen-source-difficulty",
+      "primary": false
+    },
+    {
+      "left": "adaptive-v1",
+      "right": "random",
+      "primary": false
+    },
+    {
+      "left": "adaptive-v1",
+      "right": "coverage",
+      "primary": false
+    }
+  ],
+  "window_budgets": {
+    "early": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "full": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ]
+  },
+  "window_reduction": "arithmetic mean of matched checkpoints for each metric",
+  "grid_reduction": "equally weighted valid scenarios",
+  "failed_pair": "undefined if any constituent trajectory is incomplete",
+  "ba_tie_tolerance": 1e-12,
+  "ceiling": "balanced accuracy exactly 1",
+  "diagnostics": [
+    "first different acquisition at positive budget for complete ordered pairs",
+    "cumulative nominal TFA acquisitions at all available checkpoints",
+    "zero sensitivity and zero specificity flags"
+  ],
+  "planned": {
+    "scenarios": 95,
+    "trajectories": 760,
+    "checkpoints": 9880
+  }
+}

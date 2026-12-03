@@ -4,7 +4,7 @@ Updated 2026-12-02. Compact navigation aid, not an independent approval record. 
 
 ## Current milestone
 - PR #43 (merged at 179316be) completed Issue #41, D-023, multi-scenario synthetic benchmark; Notebook Entries 045–046, HANDOFF 046–048.
-- Next scientific question (approved D-025): Issue #45 / Notebook Entries 049–050 compare TFA-first + Coverage, frozen source difficulty, updated LR / zero shift, and unchanged V1 on the exposed Issue #41 grid (760 trajectories, 9,880 planned checkpoints). Distinguish class priority, dynamic ranking and residual estimation. Researcher approved protocol and documentation integration; Codex implementation awaits the bounded task instruction. Fresh scenarios/seeds reserved for later evaluation.
+- Issue #45 / D-025 ablation is at the scientific review gate. Codex implemented TFA-first + Coverage, Frozen Source Difficulty and Updated LR / Zero Shift on the fixed Issue #41 grid. Read Notebook Entries 049–052 and HANDOFF 051. Reviewers are the Researcher and ChatGPT.
 - Researcher approved progressive context loading and source-linked decision records (D-024, Entries 047–048); no scientific method change.
 
 ## Fixed scientific context
@@ -16,7 +16,7 @@ Updated 2026-12-02. Compact navigation aid, not an independent approval record. 
 ## Latest evidence
 - Issue #39 toy fixture: every policy BA 1.000 at every budget; ceiling, not superiority.
 - Issue #41: 19 regimes × 5 scenario seeds × 5 trajectories = 475 complete runs / 6,175 checkpoints. V1 improved mean budget-averaged BA against both comparators in 4 regimes, tied in 15 (14 all-ceiling). Strong combined shift: V1 specificity 0 at budget 1; all-policy final mean BA 0.731. V1 chose TFA 20 ppm first in all 95 scenarios. Cannot isolate adaptation from class priority; within-target-batch fresh preparation generalization only. Codex reported 160 tests passed and byte-identical exports/plots; PR #43 checks passed.
-- See [results](results/multi_scenario/summary.json), [run record](EXPERIMENT_TEMPLATE.md), and Entry 046 for full evidence, not only this summary.
+- Issue #45 completed 760 synthetic trajectories and 9,880 checkpoints. All 475 original trajectories exactly reproduced. TFA-first recovered most of V1’s BA advantage over Coverage. V1 had an early benefit over Updated LR / Zero Shift under strong analyte-dependent stress and a deficit under strong combined stress. This grid is exposed development evidence. [Ablation exports](results/adaptive_ablation/) · [Run record](EXPERIMENT_TEMPLATE.md#run-record--adaptive-v1-ablation-issue-45-2026-12-02)
 
 ## Start and finish a task
 Read AGENTS.md, this file, README, and the current Issue plus its relevant comments. Use [NOTEBOOK_INDEX](NOTEBOOK_INDEX.md) to read complete relevant entries, decisions and latest handoff only. Read further history if necessary to resolve provenance or conflicting decisions. No change to scientific or publication authority.
