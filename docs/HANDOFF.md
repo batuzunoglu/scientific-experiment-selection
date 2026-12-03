@@ -788,3 +788,7 @@ PR #43 was reviewed and squash-merged at 179316be; Issue #41 completed. Research
 ## Checkpoint 048 — 2026-12-02 — Researcher approval and source-linked records
 
 Researcher approved context optimization and PR #44 merge, conditioned on preserving recording behavior. D-024 and Entry 048 record decision, verified source links and limitations. AGENTS.md and AGENT_WORKFLOW.md now explicitly require source provenance for substantive scientific decisions. No new runs or scientific method changes. Next owner: researcher + ChatGPT to design ablations, subject to separate protocol approval.
+
+## Checkpoint 049 — 2026-12-02 — Proposed mechanism ablation
+
+PR #44 merged at 39cc9643; all reported CI checks succeeded. Issue #45 and Entry 049 specify TFA-first+Coverage, frozen source difficulty, current-LR zero-shift and full V1, paired contrasts, planned 760 trajectories/9,880 checkpoints on the already exposed grid, and source provenance. This is a proposal, not permission for implementation. Owner ChatGPT + researcher for design; Codex only after bounded task authorization. No new model or simulation runs, code, measured-data access or changes to prior results. Review documentation PR and exact protocol before delegation.
