@@ -1,0 +1,51 @@
+# Research record navigation
+
+The full [Research Lab Notebook](RESEARCH_LAB_NOTEBOOK.md) remains the append-only source of truth. This navigation guide is intentionally short and is not a replacement for exact methods, approvals or findings.
+
+## Topic map (historical through Entry 046)
+| Topic | Notebook entries | Decision / other source |
+| --- | --- | --- |
+| Research goals, two analytical tasks, raw controls, documentation rules | 001–006 | D-008, D-010–013; PROJECT_CHARTER.md |
+| Phase A, label evidence, preprocessing and publication | 007–014 | D-006–007, D-012, D-014 |
+| Agent collaboration and Phase B risk review | 015–016 | D-015; AGENT_WORKFLOW.md |
+| Exp3 exclusions, replicate grouping, grouped CV / LOGO and eligibility | 017–027 | D-016–020; PHASE_B_LOGO_PLAN.md |
+| Notebook CI gate | 028–029 | D-013; scripts/check_research_notebook.py |
+| Synthetic selection MVP and Logistic Regression | 030–031 | SELECTION_MVP.md; SYNTHETIC_LOGISTIC_NES.md |
+| Raw-label consistency and private label master | 032–033 | RAW_LABEL_JOIN_AUDIT.md; EXPERIMENT_LABEL_MASTER_REGISTER.md |
+| Measured Exp3→Exp5 pilot, limitations, reporting | 034–037 | MEASURED_PILOT_RESULTS.md; MEASURED_PILOT_FIGURE_NOTES.md |
+| LR retained; deferred Compact8/1-NN | 038 | D-021; Issue #36 |
+| Adaptive V1 design and full mathematics | 039–041 | D-022; Issue #39 |
+| V1 implementation, original synthetic ceiling | 042 | PR #40; results/adaptive-v1-synthetic.json |
+| Multi-scenario generator, approval, pre-fit freeze and results | 043–046 | D-023; Issue #41; PR #43 |
+| Context-loading workflow | 047 | AGENTS.md; AGENT_WORKFLOW.md |
+
+The topic map need not duplicate every later entry. Use the live heading index below to locate newer entries, including any correction or superseding decision. Task owners may add a compact topic row when a new research milestone begins.
+
+## Live index and bounded reads (run from repository root)
+
+List headings only, not full archives:
+```bash
+rg -n '^## Entry [0-9]+ ' docs/RESEARCH_LAB_NOTEBOOK.md
+rg -n '^## D-[0-9]+|^### D-[0-9]+' docs/DECISIONS.md
+rg -n '^## Checkpoint ' docs/HANDOFF.md
+```
+
+Read one complete relevant notebook entry (example 041); stop at the next entry heading:
+```bash
+awk '/^## Entry / {if (show) exit; show=($0 ~ /^## Entry 041 /)} show' docs/RESEARCH_LAB_NOTEBOOK.md
+```
+
+Read a decision section, including its subordinate headings (example D-023; inspect heading index for related amendments/supersession):
+```bash
+awk '/^## D-/ {show=($0 ~ /^## D-023([[:space:]]|$)/)} show' docs/DECISIONS.md
+```
+
+Read only the most recent handoff section:
+```bash
+awk '/^## Checkpoint / {buf=""; found=1} found {buf=buf $0 ORS} END {printf "%s",buf}' docs/HANDOFF.md
+```
+
+If a specific ID has multiple matching decision headings, read all matches and any later superseding decisions. Use `rg -n` on relevant terms or exact line ranges as needed; do not assume this navigation summary contains all constraints. Reading on disk is not the same as injecting the complete output into model context. Prefer limited outputs and fetch subsequent ranges if a relevant section is truncated. A full archive read is reserved for a task that genuinely needs it (e.g. manuscript reconstruction or an audit).
+
+## Records to update, not discard
+Keep notebook entries, decisions, run records and handoffs intact. Every substantive scientific task must append complete, dated, manuscript-ready documentation; scope and evidence should be traceable to the Issue, exact commands, results and PR. Update CURRENT_STATE.md in the same PR if research state changes. No new permission or scientific decision is granted by this guide.
