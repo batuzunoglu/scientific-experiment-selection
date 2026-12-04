@@ -1847,3 +1847,158 @@ Morris, White & Crowther (2019), Using simulation studies to evaluate statistica
 **Researcher approval and bounds.** Researcher agreed to the feasibility-audit-first direction. Defer Issue #48 and preserve Entry 054 and all earlier evidence, rather than approve broader synthetic execution. Issue #50 defines the next bounded task: local read-only metadata audit of Exp3–Exp7, preserving original roles, exclusions, uncertain labels, and QC flags; Exp1/2 out of scope; Exp8 locked. Single-analyte/mixture/blank/QC coverage, preparation evidence, recipe gaps, and batch comparability are assessed with aggregates only. Exp6 historically external-test and Exp7 mixture-development role preserved. No model fit, new split, policy modification, raw-spectrum inspection, simulation, chemistry verification, or publication of private records authorized. A later spectrum-QC phase needs its own explicit scope approval; multiclass, concentration, mixture and blank-informed model protocols remain decisions after feasibility review. Codex audit owner after bounded task prompt; researcher + ChatGPT review. No new raw data or private records accessed for this proposal.
 
 **Sources.** Internal project sources above, D-010/D-012/D-022/D-025, Entries 045–046/051–054, PR #47 and Issue #50 at main 770dd123. No additional external literature was consulted for this project-scope and inventory decision; no physical or ML outcome inferred. Preserve previously recorded ADEMP source for the deferred simulation design.
+
+## Entry 056 — 2026-12-03 — Stage A dataset feasibility audit
+
+**Question, authority and status.** Can the current Ce–ARS records support
+six-class single-analyte identity, known-identity concentration regression,
+multilabel mixture identity, multi-output mixture concentration regression,
+or blank-informed experiment selection? Codex executed the bounded Stage A
+metadata audit assigned by the researcher under Issue #50 (no comments at
+execution), D-026 and Entry 055. Researcher and ChatGPT own scientific review.
+Base `b36ec0d`, branch `analysis/dataset-feasibility-audit`. The user-authorized
+publication consists of an aggregate report, reproducible audit script and
+research records in a Draft PR. Exp8 remains locked. No raw data read, new model
+fit, new synthetic data, new split, policy change, chemical adjudication or
+additional research approval is associated with this run.
+
+**Evidence and rationale.** The private label master registered in Entry 033
+(commit `8c62774`) supplies nominal sample type, code, plate, component fields,
+QC/action and technical replicate indices. The October reconciliation and
+execution review at `55a4119` supply the tracked condition/presence reference
+and separately documented plan-vs-execution, recipe and QC conflicts. D-016–020,
+Entries 017–026 and the LOGO plan (`4bcf509`) prescribe Exp3 exclusions,
+shared-solution grouping and provisional-label handling. Entry 032 and
+`8beacea` supply the historical exclusions reused by the script. Entry 034,
+the fixed split constants and the retrospective pilot report (`cf0084f`)
+supply the Exp3/5 historical roles and exposure. D-010/D-012, D-021/D-022 and
+the charter supply continuity with the separate analytical objectives and the
+Raw control. [Complete sources and audit tables](DATASET_FEASIBILITY_AUDIT.md).
+No external literature was consulted. The proposed QC metrics and thresholds
+for file integrity are project choices based on the historical export contract,
+rather than evidence of Ce–ARS performance.
+
+**Counting rules, alternatives and safeguards.** Opening the combined sheet
+or repeating the raw-column audit would exceed the bounded scope. The reader
+opens five named worksheet members (Exp3–Exp7) from the registered metadata
+package and reads inline cell text. It stops on shared-string references, so the
+workbook-wide shared-string table stays unread. No combined or locked sheet is
+read. The October CSV parser selects allowed experiment prefixes
+before parsing records. The counted coordinates are 96 per plate. The primary
+sample category comes from source type, with blanks counted as blanks even
+when their partition is QC and pure standards in mixture workflows counted in
+their original role. Within each category a distinct (experiment, condition
+code) is one grouping proxy. Keep the master QC and historical review flags
+as potentially overlapping evidence. Alternatives rejected were counting wells
+as independent preparations, moving controls between roles on chemistry alone,
+and taking model-use flags as sufficient eligibility. Six component fields
+form the nominal ppm vector. We count positives, explicit zeros and missing
+cells separately and test the reported total against the sum only for complete
+vectors. Internal agreement establishes documentary consistency. No source
+label or missing value is revised. The original workbook fingerprint in the
+register is historical. This run computes a local SHA-256 of the canonical
+JSON serialization of the decoded allowlisted records, preserving source row
+order and sorting object keys. No entire workbook or raw file was rehashed.
+
+**Observed metadata.** Master and October records agreed on recorded presence
+and nominal condition code in all **480** locations, with **396** recorded
+populated and **84** unused. Individual/mixture-role/blank/other-QC counts were
+72/0/10/14 (Exp3), 0/72/4/8 (Exp4), 54/3/6/9 (Exp5), 0/48/6/12 (Exp6) and
+0/72/6/0 (Exp7). There were no unclassified records. Group proxies for those
+four categories totaled 36/61/6/11. D-016 removes two primary Exp3 individuals
+with the parent condition retained, and the historical Exp5 exclusion leaves
+53 from 54 nominal individuals. Existing source/acquisition/evaluation
+70/35/18 wells in 18/12/6 groups are reproduced. Both historical Exp5 roles
+cover six classes, with one evaluator group and concentration per class.
+Only the Exp3 within-condition shared-solution relationship has researcher
+confirmation. Repeat preparation identities, stock/batch dependencies and
+blank matching by lot or time remain unverified. Five nominal reagent blank
+groups cover 28 wells. One nominal water group supplies four wells; one
+has an exclusion and a historical QC-action conflict. The master records
+two reagent-blank review flags, one each in Exp5 and Exp7. Exp7's blank
+location is supported more strongly than its reagent formulation. Same-plate
+matching is the only established grouping for all five.
+
+**Mixture evidence and uncertainty.** Exp4's 24 nominal groups (23 with
+historical use retained) have complete fields and all total 10 ppm. Six
+controls in that workflow are single-component. The excluded three-component
+recipe has a three-well Exp5 replacement, with no independent preparation
+confirmation. Historical Exp6 mixture external-test metadata have 12 complete
+groups (two pure TFA groups), 5 or 15 ppm totals and 46/48 source-use wells.
+Moving its samples into development would change their role. Exp7 remains
+mixture development. Its 24 groups have one complete all-six group. The other
+23 groups carry 201 blank fields across 69 wells where the plan records zero.
+Six blank rows also have incomplete component fields. The audit preserves
+missing values, despite any arithmetic consistency with the reported total.
+Eleven All6 QC wells carry the two documented competing recipes (2.5+1.5
+versus 5+1 ppm, both 10 ppm total) and remain QC-only. The historical sources
+disagree on QC action for three Exp3 records and one Exp4 record. Compare
+the complete per-species concentrations, support counts, role tallies and
+flag tables using the report. Historical axes support a common 176-point
+export grid from 350 to 700 nm at 2 nm spacing. Plate-specific instrument,
+acquisition timing, pH, matrix, lot and preparation genealogy were not
+established from the reviewed records. Composition and concentration differ
+between mixture plates, confounding a batch-effect interpretation.
+
+**Task judgments, alternatives and next decision.** Provisional six-class
+development has structural coverage under the existing Exp3 LOGO plan.
+Exp5 is retrospective. Known-identity regression is exploratory, with only
+two concentration levels within class after a LOGO holdout. Partial mixture
+classification development can use the complete nominal recipes for review,
+with an explicit distinction between supported presence and uncertain
+absence. Quantitative mixture benchmarking lacks independently varied and
+matched concentration/preparation coverage. Total-only and per-component
+questions should be reviewed separately. Blank-informed selection requires
+a valid matched reagent blank and credible acquisition timing. Raw/no-blank
+information is the comparison proposed for later review. These statements
+are Stage A assessments, not approvals or measured separability or
+predictive outcomes. A new prospective evaluation requires fresh,
+independently prepared samples of all classes, group-disjoint acquisition
+and test, verified stocks and a frozen protocol. Issue #48 remains deferred.
+
+**Proposed spectrum QC (not run).** The [Stage B proposal](DATASET_FEASIBILITY_AUDIT.md#proposed-stage-b-spectrum-qc-for-separate-approval)
+defines 205 eligible development well records on Exp3/4/5/7 and retains
+Exp5 fixed evaluation and Exp6 external-test protection. Preregister exact
+private well/file selections, then check the 176-point finite grid and
+use pairwise raw spectral RMS distance, wavelength-wise group medians,
+raw trapezoidal area and the 650–700 nm mean. Compare raw matched-condition
+differences with within-group technical spread and, only with adequate
+blank provenance, compare sample and reagent-blank change vectors.
+Report group counts and ranges, including review-status sensitivity, without
+treating related technical wells as independent. The report fixes the proposed
+diagnostic definitions, record counts, controls and limitations. No automatic
+threshold for separability, new transform, QC exclusion, performance metric
+or adaptation policy has been chosen. Explicit researcher approval is
+required before raw-spectrum access.
+
+**Commands and verification.** Ran the exact [metadata command](DATASET_FEASIBILITY_AUDIT.md#sources-and-reproducibility)
+on the controlled local copy and tracked reconciliation CSV under Python 3.13.13
+with the standard library, without a seed. Two final runs with the local digest
+produced byte-identical aggregate JSON with unchanged input sizes and modification
+times. A wrong-format source invocation (use the reconciliation CSV as
+`--master`) returned exit 1, no stdout and a redacted error. Auxiliary aggregate
+assertions checked allowlisted plate keys, populated counts, Exp5 allocation,
+the 11 All6 QC wells and Exp7's 201 missing cells and three complete wells.
+ZIP read instrumentation confirmed five worksheet reads and two routing reads.
+The initial scope assertion expected a shared-string read, then inspection
+confirmed that the allowed sheets use inline text. The reader consequently
+refuses shared-string access. A table check initially expected a trailing
+space after each Markdown row. Comparing parsed cells confirmed the counts,
+and byte-prefix checks confirmed the notebook, handoff and run-record history.
+The first exploratory worksheet read assumed the first nonempty row was the
+column header and stopped with a missing-column error. The final reader
+requires the expected header fields and verified all five 96-location sheets.
+The sandboxed CLI could not reach GitHub for Issue #50. The GitHub connector
+supplied the issue and verified its empty comment thread.
+`python3 -m unittest discover -s tests -p test_research_notebook_gate.py -v`
+passed all 15 notebook workflow tests. No full local scientific suite was
+run under the no-new-data and no-fitting scope.
+
+**Files and handoff.** Added `scripts/audit_dataset_feasibility.py` and
+`docs/DATASET_FEASIBILITY_AUDIT.md`. Appended the notebook, handoff and
+experiment run record, and updated current state and notebook index.
+The local optional provenance digest, source workbook, paths and per-well
+mappings stay outside the commit. Existing scientific code, raw sources,
+QC flags, labels, roles and archive entries remain intact. Next owner is
+the Researcher with ChatGPT for review of the Stage A judgments and a
+separate Stage B access decision. Stop at draft review.

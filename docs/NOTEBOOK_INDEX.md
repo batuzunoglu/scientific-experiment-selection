@@ -2,7 +2,7 @@
 
 The full [Research Lab Notebook](RESEARCH_LAB_NOTEBOOK.md) remains the append-only source of truth. This navigation guide is intentionally short and is not a replacement for exact methods, approvals or findings.
 
-## Topic map (historical through Entry 055)
+## Topic map (historical through Entry 056)
 | Topic | Notebook entries | Decision / other source |
 | --- | --- | --- |
 | Research goals, two analytical tasks, raw controls, documentation rules | 001–006 | D-008, D-010–013; PROJECT_CHARTER.md |
@@ -22,6 +22,7 @@ The full [Research Lab Notebook](RESEARCH_LAB_NOTEBOOK.md) remains the append-on
 | Mechanism ablation freeze, implementation, results and integration | 051–053 | D-025; Issue #45; PR #47; results/adaptive_ablation/ |
 | Broader synthetic benchmark and reserved evaluation proposal (deferred) | 054 | Issue #48; Entries 045–046, 051–053 |
 | Feasibility-first reassessment and audit direction | 055 | D-026; Issue #50; D-010, D-012, D-022 |
+| Exp3–Exp7 Stage A metadata findings and proposed spectral QC | 056 | D-026; Issue #50; DATASET_FEASIBILITY_AUDIT.md; HANDOFF 054 |
 
 The topic map need not duplicate every later entry. Use the live heading index below to locate newer entries, including any correction or superseding decision. Task owners may add a compact topic row when a new research milestone begins.
 

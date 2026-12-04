@@ -203,3 +203,26 @@ pdftoppm -r 82 -png docs/figures/adaptive_ablation/metrics-and-tfa-by-regime.pdf
 | [trajectories.csv](results/adaptive_ablation/trajectories.csv) | `eaff94055ba9d17c053dc762aba1b91dd72c8f4051732f68221773a003020b03` |
 | [metrics-and-tfa-by-regime.pdf](figures/adaptive_ablation/metrics-and-tfa-by-regime.pdf) | `3cb11e7c6400cabf31e196a015fa6b4ba904706eaf7c6ff42ddd6d2704064889` |
 | [primary-paired-contrasts.pdf](figures/adaptive_ablation/primary-paired-contrasts.pdf) | `81767a4d05484a5e1dabacf2839ce9703775b71bbdcdc183654d5975e4f105d2` |
+
+## Run record — Stage A dataset feasibility audit (Issue #50, 2026-12-03)
+
+- **Question and kind.** Observed retrospective metadata and source consistency
+  audit for the two single-PFAS tasks, both mixture tasks and blank-informed
+  selection. No laboratory measurements, spectral QC, simulation or modeling.
+- **Authority and software.** D-026, Issue #50 and Entry 055 with bounded
+  execution authorization. Codex on `analysis/dataset-feasibility-audit` from
+  `b36ec0d`. Python 3.13.13, standard library, deterministic without a seed.
+- **Sources and procedure.** Registered private master sheets Exp3–Exp7 and
+  commit `55a4119` October reconciliation metadata. Parse only allowlisted
+  metadata, compare 96 coordinates per plate, and summarize by source category,
+  condition, QC flag and historical role. Optional SHA-256 of allowlisted master
+  records is local only. The [report](DATASET_FEASIBILITY_AUDIT.md#sources-and-reproducibility)
+  has the exact command and source references.
+- **Observed outputs and checks.** 480 locations and 396 recorded populated
+  records. Zero condition/presence discrepancies. Byte-identical aggregate
+  rerun and redacted wrong-format failure. Notebook gate tests 15/15. Full
+  results, scope, missing metadata and assumptions in
+  [Entry 056](RESEARCH_LAB_NOTEBOOK.md#entry-056--2026-12-03--stage-a-dataset-feasibility-audit).
+- **Review.** Preserve existing exclusions and preparation group proxies,
+  Exp6 external-test and Exp7 development roles. Exp8 locked. Review feasibility
+  judgments and approve any raw-spectrum QC scope separately.
