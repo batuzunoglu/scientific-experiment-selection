@@ -13,6 +13,9 @@ Updated 2026-12-03. Compact navigation aid, not an independent approval record. 
 - Observed-only training; never use unacquired spectra, evaluator feedback or surrogate predictions as training observations. Whole preparation as unit cost; 0–12 budget. See D-023 and Entries 043–046 for exact synthetic generator, RNG, independent preparations and reporting protocol.
 - Exp5 historically exposed; not pristine. Exp8 locked. No new measured-data access, wet-lab work, tuning against evaluator, or public private-data release without separate explicit approval. Preserve existing exclusions, provisional labels and grouping.
 
+## Continuity checkpoint
+- Entry 057 / HANDOFF 055: separate controlled data archive established (Issue #52); public code repo remains free of new private source files. Read the private continuity record for archive provenance and Antigravity literature task status. Full literature report not yet archived or independently reviewed. Stage A PR #51 remains draft; resolve synthetic audit tests and evidence reconciliation before approving Stage B. No new spectrum access or model fitting.
+
 ## Latest evidence
 - Stage A reconciled 480 Exp3–Exp7 locations, with 396 recorded present. Exp3 has provisional six-class coverage. Exp5 has one historically exposed evaluator group per class. Concentration regression remains exploratory, and mixture analysis is limited by preparation provenance and unresolved compositions, including 201 missing Exp7 component fields. All five plates have nominal reagent blanks, with lot/timing matching unverified. Exp6 external-test and Exp7 mixture-development roles remain in force. Spectrum QC and modeling require separate decisions. [Stage A findings and QC proposal](DATASET_FEASIBILITY_AUDIT.md)
 - Issue #39 toy fixture: every policy BA 1.000 at every budget; ceiling, not superiority.

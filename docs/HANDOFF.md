@@ -834,3 +834,7 @@ the report and notebook. Researcher authorized a draft PR of aggregate findings.
 Next owner Researcher and ChatGPT for scientific review of assumptions and a
 separate decision on the proposed Stage B record allowlist. Exp8 remains locked.
 No spectrum access or model training was authorized for this task.
+
+## Checkpoint 055 — 2026-12-03 — Session continuity and controlled archive
+
+Issue #52: separate private archive created; visibility, original archive commit and file inventory verified via GitHub. Researcher confirmed sharing permission and backup; recovery not independently tested. Code repository public; no new private data committed here. Full handoff and Antigravity completion summary are recorded in the private archive. Full literature report still needs preservation and independent review. Issue #50 / draft PR #51 remains at Stage A review; no Stage B authorization. Next: recover literature report and licenses, review historical mixture/blank/QC evidence without silently changing labels, address dedicated test request in review 6182558464, agree revised spectral QC scope with researcher. Preserve all historic roles, locked holdout and deferred Issue #48. Read Entry 057 and private handoff before resuming; no new data access or model fit authorized.
