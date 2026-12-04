@@ -5,7 +5,7 @@ Updated 2026-12-03. Compact navigation aid, not an independent approval record. 
 ## Current milestone
 - PR #43 (merged at 179316be) completed Issue #41, D-023, multi-scenario synthetic benchmark; Notebook Entries 045–046, HANDOFF 046–048.
 - Issue #45 / D-025 ablation integrated in PR #47 (770dd123). Issue #48 / Entry 054 broader synthetic proposal remains deferred. Issue #50 / D-026 Stage A is at scientific review. The [aggregate feasibility report](DATASET_FEASIBILITY_AUDIT.md) and Entries 055–056 cover Exp3–Exp7 metadata and propose a separately authorized Stage B. Researcher and ChatGPT review. Exp8 remains locked.
-- Researcher approved progressive context loading and source-linked decision records (D-024, Entries 047–048); no scientific method change.
+- Researcher approved progressive context loading and source-linked decision records (D-024, Entries 047–048), extended to GitHub-first task delegation (D-029 / Entry 059 / Handoff 057). [Active Stage A follow-up brief](https://github.com/batuzunoglu/scientific-experiment-selection/issues/50#issuecomment-7400958885); Codex starts after researcher delegation, local changes only until review. No scientific method change.
 
 ## Fixed scientific context
 - Ce–ARS UV–Vis PFAS; binary TFA versus other nominal PFAS for current NES benchmark. Longer-term identity/concentration tasks and RL/SLM-agent comparisons remain in the [charter](PROJECT_CHARTER.md).

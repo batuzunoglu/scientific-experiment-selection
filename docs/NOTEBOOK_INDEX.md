@@ -2,7 +2,7 @@
 
 The full [Research Lab Notebook](RESEARCH_LAB_NOTEBOOK.md) remains the append-only source of truth. This navigation guide is intentionally short and is not a replacement for exact methods, approvals or findings.
 
-## Topic map (historical through Entry 058)
+## Topic map (historical through Entry 059)
 | Topic | Notebook entries | Decision / other source |
 | --- | --- | --- |
 | Research goals, two analytical tasks, raw controls, documentation rules | 001–006 | D-008, D-010–013; PROJECT_CHARTER.md |
@@ -26,6 +26,7 @@ The full [Research Lab Notebook](RESEARCH_LAB_NOTEBOOK.md) remains the append-on
 
 | Controlled archive, literature-task handoff and evidence review | 057 | Issue #52; PR #51; HANDOFF 055 |
 | Literature Review 001 archive linkage and cross-agent notebook governance | 058 | D-028; Issue #52; HANDOFF 056 |
+| GitHub-first task delegation and progressive context loading | 059 | D-024/D-029; Issue #50; HANDOFF 057 |
 
 The topic map need not duplicate every later entry. Use the live heading index below to locate newer entries, including any correction or superseding decision. Task owners may add a compact topic row when a new research milestone begins.
 
