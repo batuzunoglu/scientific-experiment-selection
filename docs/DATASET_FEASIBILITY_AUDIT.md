@@ -1,6 +1,6 @@
 # Dataset feasibility audit for Exp3–Exp7
 
-**Stage A · 2026-12-03 · Owner Codex · Scientific reviewers Researcher and ChatGPT**
+**Stage A · 2026-12-03 · Follow-up 2026-12-05 · Owner Codex · Scientific reviewers Researcher and ChatGPT**
 
 Exp3 supports a provisional six-class development study with 18 shared-solution
 groups. Exp5 has all six classes in both of its historical roles, but its fixed
@@ -205,77 +205,193 @@ The task ratings are audit judgments for review. They do not approve an outcome
 metric, preprocessing method, training set, acquisition cost or new split.
 Exp8 remains strictly locked. [Charter](PROJECT_CHARTER.md) · [D-010/D-012](DECISIONS.md#d-010--2026-11-08-two-analytical-tasks-and-honest-holdout-status) · [D-022](DECISIONS.md#d-022--2026-12-01-first-synthetic-surrogate-based-nes-direction-approved)
 
+## Stage A follow-up — Exp7 and QC metadata
+
+The December 5 follow-up used the scoped Issue #50 assignment and PR #51
+review, the December 3 continuity handoff in the controlled archive at
+`883064f8`, the archive source inventory at `5032168`, and the October
+reconciliation at `55a4119`. The original Exp7 planning workbook and
+reconstructed Exp5 metadata CSV matched their archived checksums.
+The follow-up selected authorized experiment records before parsing the
+tracked October CSV and used its per-condition composition and QC claims.
+The private combined label-master workbook was outside this follow-up's reads.
+Archive integrity checks used metadata and checksum records only.
+
+### Exp7 proposed values and execution evidence
+
+| Evidence | Observed aggregate | Interpretation |
+| --- | ---: | --- |
+| Planned mixture positions and composition groups | 72 wells, 24 groups | Every historical mixture position has the same nominal group as the original plan. |
+| Historical explicit positive component values | 231 of 432 | Every recorded positive agrees with its planned level. The recorded positives sum to the planned total in 72 of 72 wells. |
+| Historical explicit zeros | 0 of 432 | The master representation leaves the documented absence fields blank. |
+| Historical missing values with explicit plan zero | 201 of 432, across 69 wells and 23 groups | The same 201 fields remain missing in the historical representation. The proposed zero comes from the plan only. |
+| Complete nominal vectors | 3 wells, 1 group | Original complete all-six group. |
+| Execution-supported physical zero among the 201 | 0 | No recovered execution record confirms dispensing for those fields. |
+
+The 24 intended recipes and plate placements came directly from the archived
+Exp7 planning sheet. The October source-linked operator account supports
+six actual blank locations, eighteen unfilled reserved positions, and a
+fresh-solution statement for the preparation repeat. The tracked mixture
+evidence contains one recorded execution/QC annotation on a review-retain
+mixture record. That note does not give the executed six-component recipe.
+The plan and population records support the layout, and the reproduced
+component contrast supports missing-value representation as an explanation.
+The contemporaneous records needed to establish executed identity, concentration
+and independent preparation remain unavailable. The continuity handoff records
+the same limitation. No retrospective recollection was requested.
+
+The separate private proposal preserves each missing source field, the planned
+value and recipe reference, historical role and QC action, and the nominal
+group dependency with preparation independence unknown. All 201 proposals
+retain execution status unconfirmed. Treat each missing value as unknown in
+any current analysis. Future review could approve a nominal-label sensitivity
+arm with plan-supported zeros. Multilabel evaluation that requires true
+absences and component regression that requires numeric targets both remain
+limited to separately defensible records. Do not use total-ppm agreement to
+establish either endpoint.
+
+### QC eligibility proposals
+
+The 43 other QC records comprise 32 nominal single-PFAS 10 ppm standards
+(17 TFA and 15 PFOA) and 11 all-six mixture controls. Blank eligibility is
+reported separately. All rows below retain their original QC role.
+
+| Plate and control | Source include / review / exclude | Evidence and conditional future use |
+| --- | ---: | --- |
+| Exp3 TFA / PFOA | TFA 4 / 0 / 2, PFOA 4 / 0 / 0 | Nominal 10 ppm reference for both species. Keep two disputed TFA records excluded. Included aliquots could support a separately approved repeatability or reference comparison if preparation links are established. |
+| Exp4 TFA / PFOA | TFA 3 / 1 / 0, PFOA 4 / 0 / 0 | Nominally matches 10 ppm pure controls in the mixture workflow. Keep the TFA review flag and QC-action conflict visible. Candidate reference comparison requires matched chemistry and lineage. |
+| Exp5 TFA / PFOA | TFA 3 / 0 / 0, PFOA 3 / 0 / 0 | PFOA has a nominal acquisition counterpart. TFA 10 ppm coincides with the fixed evaluator condition. Hold both groups outside the proposal and protect any evaluator-linked preparations. Require original prep or evidence of disjoint lineage before considering a separate transfer protocol. |
+| Exp6 TFA / PFOA | TFA 2 / 2 / 0, PFOA 4 / 0 / 0 | Retain as documented QC on the external-test plate. Ineligible for development, calibration-transfer fitting or adaptation under the current assignment. |
+| Exp3 / Exp5 / Exp6 All6 QC | 4 / 0 / 0, 3 / 0 / 0, 4 / 0 / 0 | Historical include is a QC action. Disputed nominal concentrations prevent use as composition targets or standards. Exp6 remains external-test. |
+
+For each All6 QC record the historical master reports 2.5 ppm TFA plus
+1.5 ppm for each other species. The competing July 21 recipe yields
+`100 × 50/100 × 20/200 = 5` ppm TFA and
+`100 × 10/100 × 20/200 = 1` ppm each for the other species. Both claims sum
+to 10 ppm. The October lineage comparison found the alternate assignment
+on all 11 records in derived analysis metadata. The archived Exp5
+reconstruction also supplies the alternate *recorded claim*
+for its three records and marks all three reconstructed. Neither derived
+lineage establishes that the July recipe was used on a particular plate.
+Exp4's M24 is a separate mixture condition with its own provenance and
+does not settle the QC conflict. Keep both assignments pending preparation
+or dispense evidence.
+
+Ten ppm TFA and PFOA cover two nominal species at one concentration.
+They might support reference repeatability or a constrained transfer
+diagnostic after independent evidence of formulations, lots, timing,
+shared preparation and evaluator isolation. They cannot alone
+establish a calibration slope or six-class transfer. Future use as
+development standards, transfer inputs or adaptation observations
+requires a separate scope, provenance audit, protected evaluator and
+explicit acquisition cost and information accounting. No QC record
+was promoted or added to the 205-record proposal.
+
 ## Proposed Stage B spectrum QC for separate approval
 
-**Proposed scope.** Use the private registered file and well mappings to freeze
-a read-only record allowlist before any raw read. Candidates below are the full
-proposed scope (205 well records). Verify that exact counts and historical roles
-agree before access. Apply the existing exclusions. Keep review-retain flags
-visible and show their effect using the same diagnostics with and without the
-flagged aliquots. These sensitivity summaries have no authority to change flags.
+Stage A froze an exact private file and well allowlist of **205 records
+(180 samples and 25 blanks)**. It uses prior metadata only.
 
 | Plate | Proposed sample records | Proposed blank records |
 | --- | --- | --- |
-| Exp3 | 70 historical primary individual wells in 18 groups | Six Ce–ARS include and three water include |
+| Exp3 | 70 historical primary individuals in 18 groups | Six Ce–ARS include and three water include |
 | Exp4 | 69 historical source-use mixture-role wells in 23 groups, including two review-retain wells | Four Ce–ARS include |
-| Exp5 | 35 historical acquisition individuals in 12 groups, plus the three historical replacement mixture wells | Five Ce–ARS include and one Ce–ARS review |
-| Exp7 | The three wells in the one complete all-six mixture group. Report descriptive QC under the existing development role. | Five Ce–ARS include and one Ce–ARS review. Treat these as nominal controls until reagent chemistry is supported. |
+| Exp5 | 35 historical acquisition individuals in 12 groups and three historical replacement mixture wells | Five Ce–ARS include and one Ce–ARS review |
+| Exp7 | Three wells in the one complete all-six development group | Five nominal Ce–ARS include and one review |
 
-Exp6, Exp5 fixed evaluation, Exp8, Exp1/2, excluded records, unrelated QC
-standards and incomplete Exp7 mixtures are outside the proposal. Open only
-allowlisted raw files, skip non-allowlisted well cells before numeric decoding,
-and stop on source/reference mismatches. Keep derived traces and private
-manifests local. This proposal narrows scope to development and permits
-cross-plate comparisons without using the fixed evaluator to choose features.
+Exp6, Exp5 fixed evaluation, Exp8, Exp1/2, prior exclusions, other QC
+standards and incomplete Exp7 mixtures remain outside the proposal.
+Each private manifest record preserves archive-relative file, historical
+digest reference, worksheet, physical column/header, original role and
+partition, nominal condition, model-use and QC fields. Before approval
+or raw access, regenerate from pinned October metadata and compare the
+exact file and record set against the frozen proposal. Verify categories,
+role/status counts, existing exclusions, historical header/range and
+recorded population. Compare the historical source records against the
+controlled archive's checksum index. A same-count record replacement fails
+the frozen comparison.
+
+After separate researcher approval, verify the selected files against the
+frozen archive digest before decoding. Resolve only the proposed worksheet
+and reject a sheet alias. Bind selected columns to expected well headers.
+Route by coordinate before accessing payloads, and decode numeric values
+only for the wavelength column and selected wells. If header strings are
+shared, resolve only referenced selected headers. Structural XML traversal
+of an allowed workbook can encounter excluded column tags. Excluded
+payloads never enter numeric arrays. The decoder prototype has no raw-file
+CLI and has run on synthetic fixtures only. Keep any later vectors and
+private mappings local.
 
 1. **Integrity.** Require one unambiguous header per authorized well and
-   exactly 176 finite absorbance values at `350 + 2j` nm for integers
-   `j = 0,…,175`. Count missing, nonfinite, duplicated or grid-mismatched
-   records by plate and primary category. Report integrity failures to review
-   before chemical interpretation. No interpolation or silent removal.
-   Instrument saturation or clipping needs documented instrument limits.
-2. **Raw repeatability.** For each nominal group, let `x_i` be the raw vector
-   of technical well `i`. Define
-   `d(x,y) = sqrt(sum_j (x_j-y_j)^2 / 176)` in recorded absorbance units.
-   Use the wavelength-wise median as a descriptive group center. Report median
-   and range of within-group pairwise `d`, with well and pair counts, and
-   summarize across groups with equal group weight. With fewer than two valid
-   wells, report within-group distance as undefined. Report group-level
-   trapezoidal area and the 650–700 nm mean as diagnostics of amplitude and
-   baseline. Keep all measured values in their original units.
-3. **Overlap and observed plate differences.** Show distributions of raw center
-   distances for same concentration/different species and same species/different
-   concentrations in Exp3. Compare the 12 nominal Exp3/Exp5 acquisition pairs
-   and the eligible six Exp3/Exp4 10 ppm single-component pairs under their
-   original roles. Tabulate condition counts and report relative size against
-   within-group noise. For mixture comparisons, summarize raw distances in the
-   complete development subset and report available exact recipe matches.
-   Confounding from unmatched recipes remains visible. No independence-based
-   p-values, well bootstrap or separability threshold is proposed.
-4. **Blank validity and information.** First check documented recipe, lot,
-   timing and sample preparation match. For each supported blank type, report
-   pairwise Raw distances, median spectrum, integrated area and 650–700 nm
-   mean. Use include-status wells for the reference and show review-status
-   sensitivity. Compare water and reagent blanks only as different controls.
-   For each nominally matched Exp3/Exp5 acquisition pair, compare the raw change
-   vector with the same-plate-type reagent blank change vector where matching
-   has been supported, using `d` between the two change vectors. Retain the raw
-   change magnitude `d(sample_change, 0)` as the no-blank comparator.
-   A diagnostic residual is neither a preprocessing choice nor a policy
-   outcome. Missing timing or formulation evidence blocks a matched-blank
-   interpretation. Count those gaps explicitly.
-5. **Review.** Deliver only aggregate integrity failures, denominators, descriptive
-   intervals or ranges, and unresolved flags. Freeze any later modeling
-   protocol, treatment of review flags and evaluation design at a separate
-   gate. Keep blank correction, outcome-dependent thresholds and policy/model
-   fitting outside Stage B.
+   exactly 176 finite absorbance values at `350 + 2j` nm for
+   `j = 0,…,175`. Report missing, nonfinite, duplicate or wrong-grid records
+   by plate/category and stop for review. Use documented instrument limits
+   for any clipping interpretation. No interpolation or automatic deletion.
+2. **Repeatability and scale.** For raw vectors `x,y`, compute
+   `d(x,y) = sqrt(sum(j=0..175, (x[j]-y[j])^2)/176)` in recorded
+   absorbance units. For each nominal group, use wavelength-wise median
+   `m[j]` as a descriptive center. Report median and range of unordered
+   within-group pairwise distances and retain the valid/expected denominators.
+   Summarize group medians with equal group weight. With fewer than two
+   valid wells a within-group distance is undefined. Define signed
+   full-grid trapezoidal area as `2 × sum(j=0..174, (m[j]+m[j+1])/2)` over
+   **350–700 nm**, in recorded absorbance units × nm. Define the baseline
+   diagnostic as `sum(j=150..175, m[j])/26` over **650–700 nm**, in recorded
+   absorbance units. The full-grid measure includes every recorded interval
+   and preserves amplitude. D-012's 380–580 nm area normalization remains
+   a separate historical transform. These summaries leave the Raw vectors intact.
+3. **Within- and cross-plate contrasts.** For Exp3, compare 45 same-level
+   different-species pairs (`3 × C(6,2)`) and 18 same-species
+   different-level pairs (`6 × C(3,2)`). Compare 12 nominally matched
+   Exp3/Exp5 acquisition pairs and six 10 ppm Exp3/Exp4 single-component
+   pairs under their existing roles. Report medians and ranges of raw center
+   distances with valid/expected group-pair denominators. Show the two
+   within-group median distances beside between-group distances for scale.
+   Exp4 has `C(23,2)=253` descriptive between-group mixture-role pairs,
+   including six single-component controls. There are zero exact mixture-role
+   recipe matches for each of Exp4/Exp5, Exp4/Exp7 and Exp5/Exp7. No
+   matched-recipe shift estimate is defined for these three pairs. Shared
+   groups and technical wells do not supply independent pair observations.
+4. **Blank validity.** For each blank type report within-group distances,
+   median spectrum, signed area and long-wavelength mean. Use include
+   status for the reference and show review-retain sensitivity. Water and
+   reagent blanks are distinct controls. Let `Δs = m_target − m_source`
+   and `Δb = b_target − b_source`, where each `b` is a matched reagent
+   blank median. Keep `d(Δs, 0)` as the Raw/no-blank comparator. Report
+   `d(Δs, Δb)` only with documented formulation, lot, within-plate
+   preparation match and timing on both sides. Current support is **0 of
+   12** nominal Exp3/Exp5 sample pairs. Use unmatched blanks for descriptive
+   summaries and leave paired blank residuals undefined. Reusing one blank
+   shift across groups gives dependent residuals.
+5. **Review.** Report full-scope and include-only denominators and flag changes
+   in descriptive summaries, without changing recorded QC actions. Retain
+   jointly valid pairs when comparing sensitivity summaries. No inferential
+   p-values, well bootstrap, separability threshold, preprocessing choice,
+   policy fitting or model performance analysis is proposed. Disclose
+   unresolved instrument settings, preparation dependencies and missing
+   evidence before any next decision.
 
-The distance and diagnostic windows are proposed descriptive project choices.
-The 650–700 nm window is for baseline review only. No new transform, automatic
-exclusion rule, or confidence/generalization claim follows from small clusters.
-A future prospective study would need replicate preparations nested within
-independent batches, stock/lot and timeline metadata, and a frozen evaluator
-outside acquisition. Stage B is pending explicit researcher approval.
+Expected technical-pair counts are computed as `C(n_g,2)` per nominal
+group before integrity failures. The four review-status records in the proposed
+scope are two Exp4 mixture wells and one reagent blank each on Exp5 and Exp7.
+
+| Plate and role | Wells / groups / technical pairs | Include-only technical pairs |
+| --- | ---: | ---: |
+| Exp3 individuals | 70 / 18 / 103 | 103 |
+| Exp3 Ce–ARS blank | 6 / 1 / 15 | 15 |
+| Exp3 water blank | 3 / 1 / 3 | 3 |
+| Exp4 mixture roles | 69 / 23 / 69 | 66 |
+| Exp4 Ce–ARS blank | 4 / 1 / 6 | 6 |
+| Exp5 acquisition individuals | 35 / 12 / 34 | 34 |
+| Exp5 replacement mixture | 3 / 1 / 3 | 3 |
+| Exp5 Ce–ARS blank | 6 / 1 / 15 | 10 |
+| Exp7 complete mixture group | 3 / 1 / 3 | 3 |
+| Exp7 Ce–ARS blank | 6 / 1 / 15 | 10 |
+
+The diagnostics are descriptive project proposals. A prospective study needs
+independent preparations nested within new batches, stock/lot and timeline
+records, and a frozen evaluator disjoint from acquisition. Stage B and later
+modeling require explicit approval.
 
 ## Sources and reproducibility
 
@@ -318,3 +434,37 @@ python3 -m scripts.audit_dataset_feasibility \
 records verification and the review gate. Evidence consists of observed
 metadata checks and cited historical records. No experimental output, model
 score, new spectrum access or simulation was produced.
+
+### Follow-up reproduction
+
+Use Python 3.13.13 and the standard library. Set `ISSUE50_ARCHIVE` to the
+authorized local archive root and `ISSUE50_OUTPUT` to a new, ignored or
+owner-only local directory. The command verifies checksums for authorized
+metadata inputs, reads no raw files and never opens the combined label
+master. It finds documented source filenames through the local archive
+checksum index, so no particular private directory layout is required.
+Standard output is aggregate JSON. Keep the two generated
+per-record files private.
+
+```bash
+python3 -m scripts.reconcile_stage_a_followup \
+  --archive "${ISSUE50_ARCHIVE:?Set approved local archive}" \
+  --reconciliation docs/audits/2026-10-22-reconciliation/per_well_discrepancies.csv \
+  --private-output "${ISSUE50_OUTPUT:?Set new local output directory}"
+python3 -m unittest discover -s tests -p test_audit_dataset_feasibility.py -v
+python3 -m unittest discover -s tests -p test_stage_b_qc_scope.py -v
+python3 -m unittest discover -s tests -p test_reconcile_stage_a_followup.py -v
+python3 -m unittest discover -s tests -p test_research_notebook_gate.py -q
+```
+
+For an exact membership recheck, add `--verify-frozen` with the reviewed
+private manifest path and use a new output directory. The
+researcher's assignment defines the bounded follow-up. The Stage A review
+explains the requested safeguards. [Assignment](https://github.com/batuzunoglu/scientific-experiment-selection/issues/50#issuecomment-7400958885) ·
+[Review](https://github.com/batuzunoglu/scientific-experiment-selection/pull/51#pullrequestreview-6182558464)
+The [October execution evidence](WELL_MAP_DISCREPANCIES.md#execution-changes-and-special-wells)
+and [reconciliation review](DATASET_RECONCILIATION_REVIEW.md) distinguish
+historical recorded QC action, derived recipe claims and source gaps.
+No literature claims were used in the follow-up. See
+[Entry 060](RESEARCH_LAB_NOTEBOOK.md#entry-060--2026-12-05--stage-a-follow-up)
+for exact counts, test outcomes and the scientific gate.

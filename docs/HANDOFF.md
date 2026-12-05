@@ -848,3 +848,36 @@ ChatGPT documentation owner · Issue #52 / draft PR #51 · D-028 / Entry 058. An
 ## Checkpoint 057 — 2026-12-03 — GitHub-first Codex assignment ready
 
 ChatGPT documentation owner · D-029 / Entry 059 · [Issue #50 scoped task brief](https://github.com/batuzunoglu/scientific-experiment-selection/issues/50#issuecomment-7400958885). Antigravity acknowledged current rules and stopped at review (private PR #1 comment 7400886827); prior code head `ca49950b` had all three CI checks successful. Rule 20 and workflow guidance now require a GitHub-first brief plus short launch instruction and progressive context reads; full notebook/provenance remain mandatory. Next owner Codex once researcher sends start instruction; fetch current PR #51 branch, read scoped task and required records, complete synthetic tests/metadata reconciliation/QC eligibility/proposed Stage B protocol locally, stop at scientific review pending integration authorization. No new raw access, Exp8, models, simulations, experiments, label/role/split changes, merge or Stage B execution. Primary-source literature verification remains pending.
+
+## Checkpoint 058 — 2026-12-05 — Stage A follow-up at scientific review
+
+Codex · Issue #50 scoped follow-up · draft PR #51 branch at start `b99ee4b`.
+Local review package only. [Entry 060](RESEARCH_LAB_NOTEBOOK.md#entry-060--2026-12-05--stage-a-follow-up)
+and the [audit report](DATASET_FEASIBILITY_AUDIT.md) record exact commands,
+source scope and limitations. The original Exp7 plan agrees with all 72
+historical mixture positions and 231 recorded component positives. All 201
+missing fields map to planned zeros. Their execution remains unconfirmed.
+The 32 single-PFAS QC and 11 disputed All6 QC records retain their roles.
+No protected evaluator or test records entered the unchanged 205-record
+proposed QC scope. Exact private proposals remain ignored locally.
+
+Updated the audit parser and report, added the metadata reconciliation,
+scope safeguards and three test modules, and updated notebook/index/state
+and run record. Two byte-identical metadata reruns reproduced exact
+private membership. Fifteen targeted synthetic fixture tests and fifteen
+notebook tests passed. No raw reads, Stage B execution, label/role change,
+fit, simulations or new scientific approvals. Next owner Researcher and
+ChatGPT review the metadata distinctions and private scope. Commit/push
+and Stage B each need separate approval. No integration performed.
+
+## Checkpoint 059 — 2026-12-05 — Stage A integration for draft review
+
+Codex · [Issue #50 integration brief](https://github.com/batuzunoglu/scientific-experiment-selection/issues/50#issuecomment-7432941707) ·
+draft PR #51 from `b99ee4b`. Entry 061 records the researcher's authorization
+to publish the public-safe follow-up for review. Removed fixed private archive
+locations from the runner and verified exact agreement with the local
+205-record proposal. Seventeen targeted fixture and fifteen notebook
+workflow tests passed. The report lists commands and limitations. The archive,
+proposed-value records and exact allowlist remain local. Next owner is the
+Researcher with ChatGPT for scientific review, followed by a separate
+decision on Stage B. Exp8 remains locked and no merge is authorized.

@@ -8,6 +8,7 @@ from hashlib import sha256
 from itertools import chain
 import json
 from pathlib import Path
+from posixpath import normpath
 import re
 import sys
 from xml.etree import ElementTree as ET
@@ -30,29 +31,44 @@ def require(condition, message):
         raise AuditError(message)
 
 
+def worksheet_members(book, allowed):
+    """Read package routing only and reject aliases before opening worksheets."""
+    workbook = ET.fromstring(book.read("xl/workbook.xml"))
+    sheets = workbook.find(NS + "sheets")
+    relationships = ET.fromstring(book.read("xl/_rels/workbook.xml.rels"))
+    routes = defaultdict(list)
+    for relation in relationships:
+        routes[relation.get("Id")].append(relation)
+    members = {}
+    for sheet in sheets:
+        name = sheet.get("name")
+        if name not in allowed:
+            continue
+        matches = routes[sheet.get(REL + "id")]
+        require(name not in members and len(matches) == 1, "Ambiguous selected worksheet name or relationship.")
+        relation = matches[0]
+        member = normpath((Path("xl") / relation.get("Target")).as_posix()).lstrip("/")
+        require(relation.get("TargetMode") != "External"
+                and re.fullmatch(r"xl/worksheets/sheet[0-9]+\.xml", member),
+                "A selected worksheet is outside the workbook package.")
+        members[name] = member
+    require(set(members) == set(allowed) and len(set(members.values())) == len(allowed),
+            "The selected worksheets do not have distinct worksheet members.")
+    for sheet in sheets:
+        if sheet.get("name") not in allowed:
+            for relation in routes[sheet.get(REL + "id")]:
+                target = relation.get("Target")
+                require(target is None or normpath((Path("xl") / target).as_posix()).lstrip("/")
+                        not in members.values(),
+                        "A selected worksheet member is aliased by an out-of-scope worksheet.")
+    return members
+
+
 def read_sheets(source):
     with ZipFile(source) as book:
-        workbook = ET.fromstring(book.read("xl/workbook.xml"))
-        ids = {
-            sheet.get("name"): sheet.get(REL + "id")
-            for sheet in workbook.find(NS + "sheets")
-            if sheet.get("name") in ALLOWED
-        }
-        require(set(ids) == set(ALLOWED) and len(set(ids.values())) == len(ALLOWED),
-                "Expected five distinct allowlisted sheet relationships.")
-        targets = {
-            rel.get("Id"): rel.get("Target")
-            for rel in ET.fromstring(book.read("xl/_rels/workbook.xml.rels"))
-            if rel.get("Id") in ids.values()
-        }
-        members = {experiment: (Path("xl") / targets[ids[experiment]]).as_posix().lstrip("/")
-                   for experiment in ALLOWED}
-        require(len(set(members.values())) == len(ALLOWED)
-                and all(re.fullmatch(r"xl/worksheets/sheet[0-9]+\.xml", member)
-                        for member in members.values()),
-                "The selected worksheets do not have five distinct worksheet members.")
-        for experiment, member in members.items():
-            sheet = ET.fromstring(book.read(member))
+        members = worksheet_members(book, ALLOWED)
+        for experiment in ALLOWED:
+            sheet = ET.fromstring(book.read(members[experiment]))
             rows = []
             for row in sheet.find(NS + "sheetData").findall(NS + "row"):
                 values = {}
@@ -201,6 +217,8 @@ def summarize(experiment, rows, prior):
         require((kind == "unused") == (present == "no"), "Unused category and recorded presence differ.")
         if present == "yes":
             require(bool(code), "A recorded measurement has no nominal condition code.")
+            require(re.fullmatch(r"[1-9][0-9]*", row.get("technical_replicate", "")),
+                    "A recorded measurement has a malformed technical replicate index.")
             groups[kind][code].append(row)
         if kind == "blank":
             blanks[blank_type(row)][qc] += 1
