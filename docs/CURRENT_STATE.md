@@ -4,7 +4,7 @@ Updated 2026-12-05. Compact navigation aid, not an independent approval record. 
 
 ## Current milestone
 - PR #43 (merged at 179316be) completed Issue #41, D-023, multi-scenario synthetic benchmark; Notebook Entries 045–046, HANDOFF 046–048.
-- Issue #45 / D-025 ablation integrated in PR #47 (770dd123). Issue #48 / Entry 054 broader synthetic proposal remains deferred. Issue #50 / D-026 Stage A is at scientific review. The [aggregate feasibility report](DATASET_FEASIBILITY_AUDIT.md) and Entries 055–056 cover Exp3–Exp7 metadata and propose a separately authorized Stage B. Researcher and ChatGPT review. Exp8 remains locked.
+- Issue #45 / D-025 ablation integrated in PR #47 (770dd123). Issue #48 / Entry 054 broader synthetic proposal remains deferred. Issue #50 Stage A accepted with limitations by researcher (D-030 / Entry 062 / Handoff 060); PR #51 merge authorized subject to successful checks. [Aggregate feasibility report](DATASET_FEASIBILITY_AUDIT.md). Stage B remains an unexecuted proposal; next separate tasks are synthetic-only execution-boundary preparation and private literature verification. Exp8 remains locked.
 - Researcher approved progressive context loading and GitHub-first task delegation (D-024/D-029). The researcher authorized integration of the public-safe Stage A follow-up into draft PR #51 for ChatGPT and Researcher review (Entries 060–061, Handoff 058–059). Stage B remains a separate decision. [Integration brief](https://github.com/batuzunoglu/scientific-experiment-selection/issues/50#issuecomment-7432941707)
 
 ## Fixed scientific context

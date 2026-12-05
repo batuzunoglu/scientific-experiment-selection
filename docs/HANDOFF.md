@@ -881,3 +881,8 @@ workflow tests passed. The report lists commands and limitations. The archive,
 proposed-value records and exact allowlist remain local. Next owner is the
 Researcher with ChatGPT for scientific review, followed by a separate
 decision on Stage B. Exp8 remains locked and no merge is authorized.
+
+
+## Checkpoint 060 — 2026-12-05 — Stage A acceptance and successor task handoff
+
+ChatGPT documentation owner · D-030 / Entry 062 · Researcher explicitly authorized Stage A acceptance and PR #51 merge after checks. Reviewed tracked evidence at `b671409` and three successful CI runs; private sources and local targeted runs not independently repeated. [Scientific/technical review](https://github.com/batuzunoglu/scientific-experiment-selection/pull/51#pullrequestreview-6200948884). Accept documentary findings only; 201 plan-supported zeros remain execution-unconfirmed, QC roles unchanged, 0/12 matched blanks. Next: verify this documentation head CI, integrate PR #51 preserving history, then open separate GitHub-first briefs for Codex synthetic-only Stage B wrapper and Antigravity public-literature primary-source verification in the private archive. Record actual merge and task links in Issue handoff. Private PR #1 remains open. Stage B raw access unapproved; Exp8 locked, Exp6 and Exp5 evaluator protected, no new models or experiments. No concurrent public notebook writers.

@@ -2,7 +2,7 @@
 
 The full [Research Lab Notebook](RESEARCH_LAB_NOTEBOOK.md) remains the append-only source of truth. This navigation guide is intentionally short and is not a replacement for exact methods, approvals or findings.
 
-## Topic map (historical through Entry 061)
+## Topic map (historical through Entry 062)
 | Topic | Notebook entries | Decision / other source |
 | --- | --- | --- |
 | Research goals, two analytical tasks, raw controls, documentation rules | 001–006 | D-008, D-010–013; PROJECT_CHARTER.md |
@@ -28,6 +28,8 @@ The full [Research Lab Notebook](RESEARCH_LAB_NOTEBOOK.md) remains the append-on
 | GitHub-first task delegation and progressive context loading | 059 | D-024/D-029; Issue #50; HANDOFF 057 |
 | Stage A follow-up, Exp7 reconciliation, QC eligibility and frozen access proposal | 060 | Issue #50; PR #51 review; DATASET_FEASIBILITY_AUDIT.md; HANDOFF 058 |
 | Stage A public-safe integration for scientific review | 061 | Issue #50 comment 7432941707; draft PR #51; HANDOFF 059 |
+
+| Stage A scientific acceptance and merge authorization | 062 | D-030; PR #51; HANDOFF 060 |
 
 The topic map need not duplicate every later entry. Use the live heading index below to locate newer entries, including any correction or superseding decision. Task owners may add a compact topic row when a new research milestone begins.
 
