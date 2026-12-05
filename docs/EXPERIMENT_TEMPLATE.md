@@ -203,3 +203,50 @@ pdftoppm -r 82 -png docs/figures/adaptive_ablation/metrics-and-tfa-by-regime.pdf
 | [trajectories.csv](results/adaptive_ablation/trajectories.csv) | `eaff94055ba9d17c053dc762aba1b91dd72c8f4051732f68221773a003020b03` |
 | [metrics-and-tfa-by-regime.pdf](figures/adaptive_ablation/metrics-and-tfa-by-regime.pdf) | `3cb11e7c6400cabf31e196a015fa6b4ba904706eaf7c6ff42ddd6d2704064889` |
 | [primary-paired-contrasts.pdf](figures/adaptive_ablation/primary-paired-contrasts.pdf) | `81767a4d05484a5e1dabacf2839ce9703775b71bbdcdc183654d5975e4f105d2` |
+
+## Run record — Stage A dataset feasibility audit (Issue #50, 2026-12-03)
+
+- **Question and kind.** Observed retrospective metadata and source consistency
+  audit for the two single-PFAS tasks, both mixture tasks and blank-informed
+  selection. No laboratory measurements, spectral QC, simulation or modeling.
+- **Authority and software.** D-026, Issue #50 and Entry 055 with bounded
+  execution authorization. Codex on `analysis/dataset-feasibility-audit` from
+  `b36ec0d`. Python 3.13.13, standard library, deterministic without a seed.
+- **Sources and procedure.** Registered private master sheets Exp3–Exp7 and
+  commit `55a4119` October reconciliation metadata. Parse only allowlisted
+  metadata, compare 96 coordinates per plate, and summarize by source category,
+  condition, QC flag and historical role. Optional SHA-256 of allowlisted master
+  records is local only. The [report](DATASET_FEASIBILITY_AUDIT.md#sources-and-reproducibility)
+  has the exact command and source references.
+- **Observed outputs and checks.** 480 locations and 396 recorded populated
+  records. Zero condition/presence discrepancies. Byte-identical aggregate
+  rerun and redacted wrong-format failure. Notebook gate tests 15/15. Full
+  results, scope, missing metadata and assumptions in
+  [Entry 056](RESEARCH_LAB_NOTEBOOK.md#entry-056--2026-12-03--stage-a-dataset-feasibility-audit).
+- **Review.** Preserve existing exclusions and preparation group proxies,
+  Exp6 external-test and Exp7 development roles. Exp8 locked. Review feasibility
+  judgments and approve any raw-spectrum QC scope separately.
+
+## Run record — Stage A follow-up (Issue #50, 2026-12-05)
+
+- **Question and kind.** Observed documentary comparison of the original Exp7
+  plan and historical mixture representation, QC recipe lineage and exact
+  proposed spectrum QC scope. Software tests use fabricated fixtures only.
+- **Authority and software.** Issue #50 comment 7400958885, D-026–029, PR #51
+  review 6182558464, base `b99ee4b`. Python 3.13.13, standard library,
+  deterministic without a seed.
+- **Sources and commands.** Controlled archive index `5032168` and continuity
+  handoff `883064f8`, October scoped metadata at `55a4119`, archived Exp7
+  plan and reconstructed Exp5 metadata with matching archived checksums.
+  [Exact runnable commands](DATASET_FEASIBILITY_AUDIT.md#follow-up-reproduction)
+  use local path variables and verify frozen membership. Recorded raw reference
+  digests were compared between metadata sources. No raw file was hashed.
+- **Observed outputs.** 72 aligned mixture positions, 231 matching positives,
+  201 plan zeros where historical components are missing. None of the 201
+  were execution-verified. Thirty-two single-PFAS and eleven All6 controls.
+  Two byte-identical reruns and 15 targeted fixture plus 15 notebook workflow tests.
+- **Proposed scope and gate.** 205 records, with zero of twelve sample pair
+  contrasts supported by matched reagent blanks. Keep private layer and exact
+  manifest local. [Entry 060](RESEARCH_LAB_NOTEBOOK.md#entry-060--2026-12-05--stage-a-follow-up)
+  records negative results and unresolved evidence. ChatGPT and Researcher
+  review before separate commit/push or Stage B approval.

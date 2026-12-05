@@ -2,7 +2,7 @@
 
 The full [Research Lab Notebook](RESEARCH_LAB_NOTEBOOK.md) remains the append-only source of truth. This navigation guide is intentionally short and is not a replacement for exact methods, approvals or findings.
 
-## Topic map (historical through Entry 055)
+## Topic map (historical through Entry 062)
 | Topic | Notebook entries | Decision / other source |
 | --- | --- | --- |
 | Research goals, two analytical tasks, raw controls, documentation rules | 001–006 | D-008, D-010–013; PROJECT_CHARTER.md |
@@ -22,6 +22,14 @@ The full [Research Lab Notebook](RESEARCH_LAB_NOTEBOOK.md) remains the append-on
 | Mechanism ablation freeze, implementation, results and integration | 051–053 | D-025; Issue #45; PR #47; results/adaptive_ablation/ |
 | Broader synthetic benchmark and reserved evaluation proposal (deferred) | 054 | Issue #48; Entries 045–046, 051–053 |
 | Feasibility-first reassessment and audit direction | 055 | D-026; Issue #50; D-010, D-012, D-022 |
+| Exp3–Exp7 Stage A metadata findings and proposed spectral QC | 056 | D-026; Issue #50; DATASET_FEASIBILITY_AUDIT.md; HANDOFF 054 |
+| Controlled archive, literature-task handoff and evidence review | 057 | Issue #52; PR #51; HANDOFF 055 |
+| Literature Review 001 archive linkage and cross-agent notebook governance | 058 | D-028; Issue #52; HANDOFF 056 |
+| GitHub-first task delegation and progressive context loading | 059 | D-024/D-029; Issue #50; HANDOFF 057 |
+| Stage A follow-up, Exp7 reconciliation, QC eligibility and frozen access proposal | 060 | Issue #50; PR #51 review; DATASET_FEASIBILITY_AUDIT.md; HANDOFF 058 |
+| Stage A public-safe integration for scientific review | 061 | Issue #50 comment 7432941707; draft PR #51; HANDOFF 059 |
+
+| Stage A scientific acceptance and merge authorization | 062 | D-030; PR #51; HANDOFF 060 |
 
 The topic map need not duplicate every later entry. Use the live heading index below to locate newer entries, including any correction or superseding decision. Task owners may add a compact topic row when a new research milestone begins.
 

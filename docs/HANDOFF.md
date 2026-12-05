@@ -811,3 +811,78 @@ PR #47 merged at 770dd123 after researcher approval and read-only scientific rev
 ## Checkpoint 053 — 2026-12-03 — Feasibility-first direction
 
 Researcher agreed to assess existing datasets before further synthetic work. D-026 and Entry 055 record continuity with original charter, alternative explanations of spectral difficulty, and rationale for deferring Issue #48. Issue #50 scopes local metadata-only audit Exp3–Exp7, aggregate coverage and source/QC uncertainties, no model fitting or raw spectra/Exp8 access. PR #49 is documentation only and retains the earlier broader simulation proposal as deferred. Codex audit owner after explicit task instruction; researcher + ChatGPT review before spectrum QC or modeling. No new audit execution or data access by ChatGPT; historical documentation reviewed only.
+
+## Checkpoint 054 — 2026-12-03 — Stage A dataset feasibility audit at review
+
+Codex · [Issue #50](https://github.com/batuzunoglu/scientific-experiment-selection/issues/50) ·
+`analysis/dataset-feasibility-audit` from `b36ec0d`. The
+[aggregate report and Stage B proposal](DATASET_FEASIBILITY_AUDIT.md) and
+[Entry 056](RESEARCH_LAB_NOTEBOOK.md#entry-056--2026-12-03--stage-a-dataset-feasibility-audit)
+record the observed metadata. The private label master and October
+reconciliation agree on recorded presence and condition codes for 480 allowed
+locations, 396 recorded present. Exp3 has six-class development coverage and
+three concentration levels, while Exp5 is exposed and has one evaluator group
+per class. Exp7 has 201 missing mixture values across 69 wells. Reagent blanks
+are nominally present on all five plates, with preparation/lot/timing
+unverified. Exp6 remains external-test and Exp7 remains mixture development.
+
+Added the report and read-only audit script, appended notebook/handoff/run
+record and updated current state and notebook index. Two metadata runs on the
+allowlisted sheets were byte-identical. Wrong-format negative check and 15
+notebook gate tests passed. Exact commands and source/version references are in
+the report and notebook. Researcher authorized a draft PR of aggregate findings.
+Next owner Researcher and ChatGPT for scientific review of assumptions and a
+separate decision on the proposed Stage B record allowlist. Exp8 remains locked.
+No spectrum access or model training was authorized for this task.
+
+## Checkpoint 055 — 2026-12-03 — Session continuity and controlled archive
+
+Issue #52: separate private archive created; visibility, original archive commit and file inventory verified via GitHub. Researcher confirmed sharing permission and backup; recovery not independently tested. Code repository public; no new private data committed here. Full handoff and Antigravity completion summary are recorded in the private archive. Full literature report still needs preservation and independent review. Issue #50 / draft PR #51 remains at Stage A review; no Stage B authorization. Next: recover literature report and licenses, review historical mixture/blank/QC evidence without silently changing labels, address dedicated test request in review 6182558464, agree revised spectral QC scope with researcher. Preserve all historic roles, locked holdout and deferred Issue #48. Read Entry 057 and private handoff before resuming; no new data access or model fit authorized.
+
+
+## Checkpoint 056 — 2026-12-03 — Antigravity literature archive linked to research notebook
+
+ChatGPT documentation owner · Issue #52 / draft PR #51 · D-028 / Entry 058. Antigravity completed private archive PR #1 at `cef9122f6be388dd0be69404005f498a5f59c85f`; GitHub confirmed 20 changed files all under literature/, open/unmerged. Archive documentation, audit, original report heading inventory and checksum manifest reviewed; agent-reported checks not independently rerun. Eight author mismatches, six additional author issues, one evidence-depth error, five missing abstracts and two proceedings identifiers require care; independent primary-source verification pending. [Public completion handoff](https://github.com/batuzunoglu/scientific-experiment-selection/issues/52#issuecomment-7400795119). Updated canonical agent rules, workflow, state/index and append-only decision/notebook/handoff; documentation only. Next owner Codex after researcher delegates Issue #50 follow-up; read current PR head including Entry 058 and D-028. ChatGPT/Researcher own archive and literature review; no concurrent code notebook edits. No merge, raw access, new fits, simulations, label/QC changes or Stage B authorized. Exp8 locked; preserve Exp6 external-test and Exp5 fixed evaluation.
+
+
+## Checkpoint 057 — 2026-12-03 — GitHub-first Codex assignment ready
+
+ChatGPT documentation owner · D-029 / Entry 059 · [Issue #50 scoped task brief](https://github.com/batuzunoglu/scientific-experiment-selection/issues/50#issuecomment-7400958885). Antigravity acknowledged current rules and stopped at review (private PR #1 comment 7400886827); prior code head `ca49950b` had all three CI checks successful. Rule 20 and workflow guidance now require a GitHub-first brief plus short launch instruction and progressive context reads; full notebook/provenance remain mandatory. Next owner Codex once researcher sends start instruction; fetch current PR #51 branch, read scoped task and required records, complete synthetic tests/metadata reconciliation/QC eligibility/proposed Stage B protocol locally, stop at scientific review pending integration authorization. No new raw access, Exp8, models, simulations, experiments, label/role/split changes, merge or Stage B execution. Primary-source literature verification remains pending.
+
+## Checkpoint 058 — 2026-12-05 — Stage A follow-up at scientific review
+
+Codex · Issue #50 scoped follow-up · draft PR #51 branch at start `b99ee4b`.
+Local review package only. [Entry 060](RESEARCH_LAB_NOTEBOOK.md#entry-060--2026-12-05--stage-a-follow-up)
+and the [audit report](DATASET_FEASIBILITY_AUDIT.md) record exact commands,
+source scope and limitations. The original Exp7 plan agrees with all 72
+historical mixture positions and 231 recorded component positives. All 201
+missing fields map to planned zeros. Their execution remains unconfirmed.
+The 32 single-PFAS QC and 11 disputed All6 QC records retain their roles.
+No protected evaluator or test records entered the unchanged 205-record
+proposed QC scope. Exact private proposals remain ignored locally.
+
+Updated the audit parser and report, added the metadata reconciliation,
+scope safeguards and three test modules, and updated notebook/index/state
+and run record. Two byte-identical metadata reruns reproduced exact
+private membership. Fifteen targeted synthetic fixture tests and fifteen
+notebook tests passed. No raw reads, Stage B execution, label/role change,
+fit, simulations or new scientific approvals. Next owner Researcher and
+ChatGPT review the metadata distinctions and private scope. Commit/push
+and Stage B each need separate approval. No integration performed.
+
+## Checkpoint 059 — 2026-12-05 — Stage A integration for draft review
+
+Codex · [Issue #50 integration brief](https://github.com/batuzunoglu/scientific-experiment-selection/issues/50#issuecomment-7432941707) ·
+draft PR #51 from `b99ee4b`. Entry 061 records the researcher's authorization
+to publish the public-safe follow-up for review. Removed fixed private archive
+locations from the runner and verified exact agreement with the local
+205-record proposal. Seventeen targeted fixture and fifteen notebook
+workflow tests passed. The report lists commands and limitations. The archive,
+proposed-value records and exact allowlist remain local. Next owner is the
+Researcher with ChatGPT for scientific review, followed by a separate
+decision on Stage B. Exp8 remains locked and no merge is authorized.
+
+
+## Checkpoint 060 — 2026-12-05 — Stage A acceptance and successor task handoff
+
+ChatGPT documentation owner · D-030 / Entry 062 · Researcher explicitly authorized Stage A acceptance and PR #51 merge after checks. Reviewed tracked evidence at `b671409` and three successful CI runs; private sources and local targeted runs not independently repeated. [Scientific/technical review](https://github.com/batuzunoglu/scientific-experiment-selection/pull/51#pullrequestreview-6200948884). Accept documentary findings only; 201 plan-supported zeros remain execution-unconfirmed, QC roles unchanged, 0/12 matched blanks. Next: verify this documentation head CI, integrate PR #51 preserving history, then open separate GitHub-first briefs for Codex synthetic-only Stage B wrapper and Antigravity public-literature primary-source verification in the private archive. Record actual merge and task links in Issue handoff. Private PR #1 remains open. Stage B raw access unapproved; Exp8 locked, Exp6 and Exp5 evaluator protected, no new models or experiments. No concurrent public notebook writers.

@@ -1847,3 +1847,361 @@ Morris, White & Crowther (2019), Using simulation studies to evaluate statistica
 **Researcher approval and bounds.** Researcher agreed to the feasibility-audit-first direction. Defer Issue #48 and preserve Entry 054 and all earlier evidence, rather than approve broader synthetic execution. Issue #50 defines the next bounded task: local read-only metadata audit of Exp3–Exp7, preserving original roles, exclusions, uncertain labels, and QC flags; Exp1/2 out of scope; Exp8 locked. Single-analyte/mixture/blank/QC coverage, preparation evidence, recipe gaps, and batch comparability are assessed with aggregates only. Exp6 historically external-test and Exp7 mixture-development role preserved. No model fit, new split, policy modification, raw-spectrum inspection, simulation, chemistry verification, or publication of private records authorized. A later spectrum-QC phase needs its own explicit scope approval; multiclass, concentration, mixture and blank-informed model protocols remain decisions after feasibility review. Codex audit owner after bounded task prompt; researcher + ChatGPT review. No new raw data or private records accessed for this proposal.
 
 **Sources.** Internal project sources above, D-010/D-012/D-022/D-025, Entries 045–046/051–054, PR #47 and Issue #50 at main 770dd123. No additional external literature was consulted for this project-scope and inventory decision; no physical or ML outcome inferred. Preserve previously recorded ADEMP source for the deferred simulation design.
+
+## Entry 056 — 2026-12-03 — Stage A dataset feasibility audit
+
+**Question, authority and status.** Can the current Ce–ARS records support
+six-class single-analyte identity, known-identity concentration regression,
+multilabel mixture identity, multi-output mixture concentration regression,
+or blank-informed experiment selection? Codex executed the bounded Stage A
+metadata audit assigned by the researcher under Issue #50 (no comments at
+execution), D-026 and Entry 055. Researcher and ChatGPT own scientific review.
+Base `b36ec0d`, branch `analysis/dataset-feasibility-audit`. The user-authorized
+publication consists of an aggregate report, reproducible audit script and
+research records in a Draft PR. Exp8 remains locked. No raw data read, new model
+fit, new synthetic data, new split, policy change, chemical adjudication or
+additional research approval is associated with this run.
+
+**Evidence and rationale.** The private label master registered in Entry 033
+(commit `8c62774`) supplies nominal sample type, code, plate, component fields,
+QC/action and technical replicate indices. The October reconciliation and
+execution review at `55a4119` supply the tracked condition/presence reference
+and separately documented plan-vs-execution, recipe and QC conflicts. D-016–020,
+Entries 017–026 and the LOGO plan (`4bcf509`) prescribe Exp3 exclusions,
+shared-solution grouping and provisional-label handling. Entry 032 and
+`8beacea` supply the historical exclusions reused by the script. Entry 034,
+the fixed split constants and the retrospective pilot report (`cf0084f`)
+supply the Exp3/5 historical roles and exposure. D-010/D-012, D-021/D-022 and
+the charter supply continuity with the separate analytical objectives and the
+Raw control. [Complete sources and audit tables](DATASET_FEASIBILITY_AUDIT.md).
+No external literature was consulted. The proposed QC metrics and thresholds
+for file integrity are project choices based on the historical export contract,
+rather than evidence of Ce–ARS performance.
+
+**Counting rules, alternatives and safeguards.** Opening the combined sheet
+or repeating the raw-column audit would exceed the bounded scope. The reader
+opens five named worksheet members (Exp3–Exp7) from the registered metadata
+package and reads inline cell text. It stops on shared-string references, so the
+workbook-wide shared-string table stays unread. No combined or locked sheet is
+read. The October CSV parser selects allowed experiment prefixes
+before parsing records. The counted coordinates are 96 per plate. The primary
+sample category comes from source type, with blanks counted as blanks even
+when their partition is QC and pure standards in mixture workflows counted in
+their original role. Within each category a distinct (experiment, condition
+code) is one grouping proxy. Keep the master QC and historical review flags
+as potentially overlapping evidence. Alternatives rejected were counting wells
+as independent preparations, moving controls between roles on chemistry alone,
+and taking model-use flags as sufficient eligibility. Six component fields
+form the nominal ppm vector. We count positives, explicit zeros and missing
+cells separately and test the reported total against the sum only for complete
+vectors. Internal agreement establishes documentary consistency. No source
+label or missing value is revised. The original workbook fingerprint in the
+register is historical. This run computes a local SHA-256 of the canonical
+JSON serialization of the decoded allowlisted records, preserving source row
+order and sorting object keys. No entire workbook or raw file was rehashed.
+
+**Observed metadata.** Master and October records agreed on recorded presence
+and nominal condition code in all **480** locations, with **396** recorded
+populated and **84** unused. Individual/mixture-role/blank/other-QC counts were
+72/0/10/14 (Exp3), 0/72/4/8 (Exp4), 54/3/6/9 (Exp5), 0/48/6/12 (Exp6) and
+0/72/6/0 (Exp7). There were no unclassified records. Group proxies for those
+four categories totaled 36/61/6/11. D-016 removes two primary Exp3 individuals
+with the parent condition retained, and the historical Exp5 exclusion leaves
+53 from 54 nominal individuals. Existing source/acquisition/evaluation
+70/35/18 wells in 18/12/6 groups are reproduced. Both historical Exp5 roles
+cover six classes, with one evaluator group and concentration per class.
+Only the Exp3 within-condition shared-solution relationship has researcher
+confirmation. Repeat preparation identities, stock/batch dependencies and
+blank matching by lot or time remain unverified. Five nominal reagent blank
+groups cover 28 wells. One nominal water group supplies four wells; one
+has an exclusion and a historical QC-action conflict. The master records
+two reagent-blank review flags, one each in Exp5 and Exp7. Exp7's blank
+location is supported more strongly than its reagent formulation. Same-plate
+matching is the only established grouping for all five.
+
+**Mixture evidence and uncertainty.** Exp4's 24 nominal groups (23 with
+historical use retained) have complete fields and all total 10 ppm. Six
+controls in that workflow are single-component. The excluded three-component
+recipe has a three-well Exp5 replacement, with no independent preparation
+confirmation. Historical Exp6 mixture external-test metadata have 12 complete
+groups (two pure TFA groups), 5 or 15 ppm totals and 46/48 source-use wells.
+Moving its samples into development would change their role. Exp7 remains
+mixture development. Its 24 groups have one complete all-six group. The other
+23 groups carry 201 blank fields across 69 wells where the plan records zero.
+Six blank rows also have incomplete component fields. The audit preserves
+missing values, despite any arithmetic consistency with the reported total.
+Eleven All6 QC wells carry the two documented competing recipes (2.5+1.5
+versus 5+1 ppm, both 10 ppm total) and remain QC-only. The historical sources
+disagree on QC action for three Exp3 records and one Exp4 record. Compare
+the complete per-species concentrations, support counts, role tallies and
+flag tables using the report. Historical axes support a common 176-point
+export grid from 350 to 700 nm at 2 nm spacing. Plate-specific instrument,
+acquisition timing, pH, matrix, lot and preparation genealogy were not
+established from the reviewed records. Composition and concentration differ
+between mixture plates, confounding a batch-effect interpretation.
+
+**Task judgments, alternatives and next decision.** Provisional six-class
+development has structural coverage under the existing Exp3 LOGO plan.
+Exp5 is retrospective. Known-identity regression is exploratory, with only
+two concentration levels within class after a LOGO holdout. Partial mixture
+classification development can use the complete nominal recipes for review,
+with an explicit distinction between supported presence and uncertain
+absence. Quantitative mixture benchmarking lacks independently varied and
+matched concentration/preparation coverage. Total-only and per-component
+questions should be reviewed separately. Blank-informed selection requires
+a valid matched reagent blank and credible acquisition timing. Raw/no-blank
+information is the comparison proposed for later review. These statements
+are Stage A assessments, not approvals or measured separability or
+predictive outcomes. A new prospective evaluation requires fresh,
+independently prepared samples of all classes, group-disjoint acquisition
+and test, verified stocks and a frozen protocol. Issue #48 remains deferred.
+
+**Proposed spectrum QC (not run).** The [Stage B proposal](DATASET_FEASIBILITY_AUDIT.md#proposed-stage-b-spectrum-qc-for-separate-approval)
+defines 205 eligible development well records on Exp3/4/5/7 and retains
+Exp5 fixed evaluation and Exp6 external-test protection. Preregister exact
+private well/file selections, then check the 176-point finite grid and
+use pairwise raw spectral RMS distance, wavelength-wise group medians,
+raw trapezoidal area and the 650–700 nm mean. Compare raw matched-condition
+differences with within-group technical spread and, only with adequate
+blank provenance, compare sample and reagent-blank change vectors.
+Report group counts and ranges, including review-status sensitivity, without
+treating related technical wells as independent. The report fixes the proposed
+diagnostic definitions, record counts, controls and limitations. No automatic
+threshold for separability, new transform, QC exclusion, performance metric
+or adaptation policy has been chosen. Explicit researcher approval is
+required before raw-spectrum access.
+
+**Commands and verification.** Ran the exact [metadata command](DATASET_FEASIBILITY_AUDIT.md#sources-and-reproducibility)
+on the controlled local copy and tracked reconciliation CSV under Python 3.13.13
+with the standard library, without a seed. Two final runs with the local digest
+produced byte-identical aggregate JSON with unchanged input sizes and modification
+times. A wrong-format source invocation (use the reconciliation CSV as
+`--master`) returned exit 1, no stdout and a redacted error. Auxiliary aggregate
+assertions checked allowlisted plate keys, populated counts, Exp5 allocation,
+the 11 All6 QC wells and Exp7's 201 missing cells and three complete wells.
+ZIP read instrumentation confirmed five worksheet reads and two routing reads.
+The initial scope assertion expected a shared-string read, then inspection
+confirmed that the allowed sheets use inline text. The reader consequently
+refuses shared-string access. A table check initially expected a trailing
+space after each Markdown row. Comparing parsed cells confirmed the counts,
+and byte-prefix checks confirmed the notebook, handoff and run-record history.
+The first exploratory worksheet read assumed the first nonempty row was the
+column header and stopped with a missing-column error. The final reader
+requires the expected header fields and verified all five 96-location sheets.
+The sandboxed CLI could not reach GitHub for Issue #50. The GitHub connector
+supplied the issue and verified its empty comment thread.
+`python3 -m unittest discover -s tests -p test_research_notebook_gate.py -v`
+passed all 15 notebook workflow tests. No full local scientific suite was
+run under the no-new-data and no-fitting scope.
+
+**Files and handoff.** Added `scripts/audit_dataset_feasibility.py` and
+`docs/DATASET_FEASIBILITY_AUDIT.md`. Appended the notebook, handoff and
+experiment run record, and updated current state and notebook index.
+The local optional provenance digest, source workbook, paths and per-well
+mappings stay outside the commit. Existing scientific code, raw sources,
+QC flags, labels, roles and archive entries remain intact. Next owner is
+the Researcher with ChatGPT for review of the Stage A judgments and a
+separate Stage B access decision. Stop at draft review.
+
+## Entry 057 — 2026-12-03 — Controlled archive, evidence reconciliation and independent literature handoff
+
+**Purpose and scope.** Researcher requested durable continuity before starting a new conversation. The code repository is public; raw research materials must remain in the separate verified private archive. Issue #52 records the separation. The researcher confirmed authorized archive sharing and a separate recoverable backup. Codex reported preservation of the in-scope source files with matching historical checksums; ChatGPT verified destination visibility, original archive commit, inventory tree and documentation, not raw bytes or independent backup recovery. Restricted holdout remains outside both working scopes. Original metadata, disagreements and historical QC roles remain intact.
+
+**Scientific follow-up.** Stage A is still under review (Issue #50, PR #51, Entry 056). ChatGPT review 6182558464 requests dedicated synthetic parser regression tests and a precise, tested Stage B record allowlist and diagnostic definitions. Historical plan/label reconciliation may explain missing mixture component values; plan agreement does not establish execution. Researcher cannot independently recall additional preparation details. Prefer contemporaneous records and source-linked proposed corrections over retrospective guessing; keep unresolved claims explicit. Consider eligible QC standards separately as potential matched controls or additional development data only after scientific approval, preserving all original roles, exclusions and evaluation isolation. No new wet-lab work, spectral reads, fit, relabeling, split or selection policy approved.
+
+**Independent literature work.** Researcher assigned Antigravity a public-literature-only task in an isolated workspace. The agent reported completing a review of PFAS optical discrimination, spectral mixture analysis, calibration transfer, blank-related adaptation and active learning under shift using OpenAlex, PubMed and Europe PMC. The complete report and licenses must be archived in controlled storage and independently checked before citing results or claiming novelty. Agent-reported citation verification is not independent validation. Record model/effort, version, sources, prompts, commands, usage where available, limitations and human verification. Detailed private handoff preserves the supplied completion summary and configuration evidence. ChatGPT has not read the full local report or independently verified its references. No scientific conclusions derived from the summary alone. Preserve the existing multi-agent rules; no concurrent writing agents, no private-data disclosure and no agent-granted scientific approval.
+
+**Next gate.** Recover full literature report and source notices, reconcile metadata/QC eligibility using allowed historical evidence, address PR #51 review, then obtain separate researcher approval for any amended Stage B. Do not execute deferred Issue #48. No merge or scientific changes performed in this handoff.
+
+
+## Entry 058 — 2026-12-03 — Literature Review 001 archival handoff and cross-agent notebook continuity
+
+**Question and authority.** Researcher requested that ChatGPT, Codex and Antigravity maintain manuscript-ready records of substantive research, decisions, negative results and provenance, and specifically assigned Antigravity to archive its independent literature work before Codex resumes Issue #50. D-027 remains in force; D-028 records this operational continuation only. ChatGPT is the authorized documentation owner for this checkpoint, after Antigravity stopped at its private PR review gate and before the next Codex task. No scientific method or data-access approval is implied.
+
+**Evidence and observed repository status.** Antigravity opened private archive PR #1, branch `literature/archive-review-001`, base `883064f8d53a43a426f82e742856378c6d1e3782`, head `cef9122f6be388dd0be69404005f498a5f59c85f`. The public [Issue #52 completion comment](https://github.com/batuzunoglu/scientific-experiment-selection/issues/52#issuecomment-7400795119) is the non-sensitive handoff. ChatGPT independently retrieved GitHub PR metadata, changed-file names (20 files, all under `literature/`), archive index, governance, original task prompt, search methods, environment/provenance, citation audit, limitations, verification checklist, original report heading inventory and checksum manifest at that commit. PR is open and unmerged. The original report and corrected structured bibliography are separate; the archive contains source notices, a reusable template and an index. Antigravity reports 14/14 checksum passes, 52 API-matched DOI records and 13 locally consulted OA full texts. The report checksum recorded in the manifest is `28cf7fbf92f2a7c3ee8e71e4d06e6a2de4f7596c642f7299401eff05f8a32f40`. ChatGPT did not independently rerun the checksum check, inspect the local original bytes, reproduce the search or verify all bibliographic/primary-source claims. No experimental data read.
+
+**Agent-reported findings and defects (not independently established scientific evidence).** The review addresses PFAS optical discrimination, spectral mixture analysis, calibration transfer, blank-related adaptation and shift-aware active learning. The archived audit identifies 8 incorrect co-author assignments, 6 additional author omissions/order/truncation issues, one incorrectly labeled full-text evidence record (R38), five abstract-missing API records and two conference records with arXiv DOI identifiers requiring primary-source checks. The original is preserved unchanged; corrections are in the structured bibliography and audit. Search limits and evidence depth are recorded. Missing exact phrase matches do not establish novelty. Numerical literature claims, publication status, methodological comparability and applicability to Ce–ARS remain pending independent source review. The agent reports Neon High planning and Hydrogen Medium execution with CLI 1.5.23; software versions, search window and token sums are recorded in the private provenance file. Post-run quota delta is unavailable. No invented telemetry, and no claims of agent efficiency or empirical validation follow.
+
+**Rationale and alternatives.** Keeping literature reports only in a local workspace or an unlinked private archive would lose manuscript traceability; publishing the entire private archive would exceed the authorization. Use the private immutable evidence archive plus a non-sensitive cross-referenced code notebook and Issue handoff. All agents must read the current canonical rules and acknowledge scope; no duplicate agent policy or concurrent notebook edits. Store primary-source verification results separately, including source identifiers, evidence location, exact claim/units and limits. The archive review is not a scientific endorsement. The researcher chooses scientific and merge gates.
+
+**Continuity and limitations.** Previous Stage A findings and negative results remain unchanged. Historical Exp7/All6 preparation statements in Entry 057/private handoff are recovered summaries rather than independently verified source messages or executed chemistry. No new corrections, QC eligibility changes, raw spectra, models, simulations, experiments or evaluation changes are authorized. Exp8 stays locked; Exp6 external-test and Exp5 fixed evaluation remain protected; Issue #48 deferred. Next: independent literature verification with evidence-level records; Codex after explicit delegated task on Issue #50, synthetic parser tests, allowed metadata reconciliation and a proposed (not executed) Stage B protocol. No merge performed. Documentation only; no scientific runs/tests performed by ChatGPT in this checkpoint.
+
+
+## Entry 059 — 2026-12-03 — GitHub-first task delegation and progressive context loading
+
+**Question and researcher decision.** Researcher noted that duplicating a long Codex task prompt in chat is inefficient and requested a GitHub-first task brief and a persistent shared rule for future conversations. This extends D-024 (Entries 047–048) and D-028; no scientific objective, method or approval changes. Alternatives: repeat full prompts (high duplication/stale context risk), point only to an Issue without explicit scope (ambiguous assignment), or store a scoped task with linked authoritative records and short start instruction. Researcher favored the last approach. Reading GitHub still consumes tokens; actual savings depend on selective retrieval and avoiding duplication. No token experiment or measured savings claimed.
+
+**Evidence and work performed.** Antigravity explicitly acknowledged canonical rules at prior head `ca49950b5dd5db21be99b3dc12c66a8fee4af6b6` and stopped at review (private archive PR #1 comment 7400886827); ChatGPT independently confirmed comment and three successful CI checks at that prior head. ChatGPT, as documentation owner before Codex starts, posted the [scoped Stage A follow-up task](https://github.com/batuzunoglu/scientific-experiment-selection/issues/50#issuecomment-7400958885) to Issue #50, retaining four tasks: synthetic parser tests, Exp7 metadata reconciliation, QC eligibility, and proposed Stage B protocol. Scope is metadata-only and synthetic fixtures; results stay local pending review and commit/push authorization. The brief replaces repeated chat instructions but not historical decisions. Appended Rule 20 and workflow guidance, notebook, D-029, Handoff 057; updated current state/index. No source data access, models, simulations, wet-lab work or scientific tests executed for this documentation checkpoint. No primary-source literature claims independently verified.
+
+**Next gate and limitations.** Researcher sends a short start instruction pointing to the Issue brief and current draft PR #51 branch. Codex fetches current head and latest task comment, acknowledges scope and reads targeted complete records; expand only for relevant evidence and conflicts. Preserve all manuscript-ready detail, original sources, negative outcomes and approvals. Antigravity remains stopped; no concurrent notebook edits. Exp8 locked, Exp6 external-test and Exp5 fixed evaluation protected, Stage B unapproved, Issue #48 deferred, neither PR merged. No automatic scientific or publication authorization follows from the task link. No new telemetry collected.
+
+## Entry 060 — 2026-12-05 — Stage A follow-up
+
+**Question and authority.** Can the Stage A infrastructure be regression-tested,
+the Exp7 blanks in the component table be reconciled to the original plan, and
+QC and spectral-access proposals be made specific enough for separate review?
+Codex owns the bounded follow-up under Issue #50 comment 7400958885 and the
+researcher's start instruction. ChatGPT and the Researcher review. Fetched and
+fast-forwarded the local draft PR #51 branch to `b99ee4b`, the canonical
+AGENTS.md/D-029 rules commit. Read the targeted Entries 055–059, D-026–029,
+Handoff 054–057, applicable D-010/D-012/D-016–020/D-024 and PR review
+6182558464. Read the December 3 private continuity handoff from archive commit
+`883064f8` only for applicable access and evidence. The earlier archive source
+inventory is at `5032168`. Entry 059 supplies delegation, D-026–028 supply
+scientific/access bounds, and the review defines the testing and protocol gaps.
+Only local metadata and fabricated software fixtures were authorized. No
+commit, push, merge, new modeling, simulation, wet-lab work, Stage B raw access,
+or change to labels, roles or splits was authorized for this follow-up.
+
+**Evidence and alternatives.** Reopened the archived Exp7 plan and reconstructed
+Exp5 metadata only after checking their archived SHA-256 entries. Used the in-scope
+rows of the reproducible October reconciliation CSV and narrative at `55a4119`,
+with experiment-prefix selection before CSV record parsing. They link the
+historical master and derived labels, raw presence already recorded in October,
+and retrospective execution notes with evidence scope. The original combined
+private master, raw exports of all experiments and Exp8 stayed unopened.
+Comparing worksheet plan positions and values directly tests documentary agreement.
+A proposed representation layer preserves the contradictory source states and
+avoids making the planned recipe a physical label. The alternatives of treating
+missing as absent in the master or soliciting guessed historical execution
+would manufacture certainty. Original preparation/dispensing records remain
+unavailable. The source-linked operator report is relevant to the Exp7 blank
+layout and fresh-solution account, and the isolated mixture review note supports
+retaining a review flag. Neither resolves a recipe. No external literature or
+unverified Antigravity result was used.
+
+**Exp7 observations.** The original plan and October master claim agree for all
+72 mixture positions across all 24 nominal groups. The 432 component fields
+comprise 231 recorded positive values (all agree with plan), zero explicit
+historical zeros and 201 missing values. All 201 missing fields match
+explicit plan zeros in 69 wells and 23 groups. The recorded positive sum equals
+the planned total for all 72 wells. One group of three wells is complete.
+A source-linked note supports the six blank locations and 18 unused
+reserve positions. One mixture record has an execution/QC annotation with no
+executed component recipe. No contemporary recipe verification supports any
+of the 201 planned zeros as executed zeros. Generated a separate private
+201-row layer recording source missingness, plan value/reference, original
+partition/role/QC, group dependency and unresolved execution status. It
+supplies no current classifier or regressor targets and does not alter
+preparation flags. Nominal-label sensitivity remains a proposal.
+
+**QC observations and interpretation.** The 32 single-PFAS QC records are
+17 nominal TFA 10 ppm and 15 nominal PFOA 10 ppm. Master QC action is 27
+include, three review and two exclude. The two TFA exclusions are in Exp3.
+The review flags are one Exp4 TFA and two Exp6 TFA. The master and intermediate
+metadata disagree on the Exp3 pair and on the Exp4 review record.
+Exp3/4 have nominal 10 ppm counterparts for both standards. Exp5 TFA 10 ppm
+coincides with the fixed evaluator condition. Exp5 PFOA has a nominal
+acquisition counterpart. Shared preparation dependencies are unknown.
+Any transfer comparison requires evidence and separate scope, including
+evaluator isolation and explicit accounting for costs and information.
+Exp6 QC remains tied to the external-test plate and contributes no
+development data. Two species at one level cannot establish a calibration
+curve or six-class transfer.
+
+The remaining 11 QC wells (Exp3/5/6 = 4/3/4) are All6. Claim A in the
+master is TFA 2.5 ppm and five others at 1.5 ppm each. Claim B is TFA 5 ppm
+and five at 1 ppm each. At 100 ppm stock, reported mixture fractions
+50/100 for TFA and 10/100 for each other, and 20/200 dilution into assay,
+claim B follows by multiplication. Both totals are 10 ppm. October
+derived variants carry B for all 11 and the separately read Exp5 CSV
+carries B for all three reconstructed records there. The reported
+July recipe does not establish its applicability on any plate. M24 is
+a distinct mixture condition. Retain both QC claims and all exclusions,
+with no automatic QC or training promotion.
+
+**Stage B proposal, not run.** Froze the exact proposed local 205-record
+allowlist. Plate counts Exp3 70+9, Exp4 69+4, Exp5 38+6, Exp7 3+6 total
+180 samples plus 25 blanks. Member paths and historical digests matched
+the preserved archive checksum records. Count/exact membership checks
+use documented raw presence and columns, historical roles/statuses,
+frozen acquisition conditions and existing exclusions. Exp6, the Exp5
+fixed evaluator, Exp8, other QC and incomplete Exp7 mixtures are outside
+scope. The synthetic-tested decoder routes workbook sheet and then physical
+columns before numeric decoding and rejects aliased sheet members. It is
+not exposed as a raw-file CLI. For separate approval, the report defines
+the 176 finite values over the 350:2:700 nm grid, pairwise raw RMS distances,
+wavelength-wise group medians, 350–700 nm signed trapezoidal area, and
+650–700 nm arithmetic mean. Exact nominal denominators are 45 same-level
+different-species and 18 same-species different-level Exp3 group pairs,
+12 Exp3/5 acquisition matches and six Exp3/4 10 ppm single-component
+matches. Exp4/5/7 have zero exact cross-plate matches within the eligible
+mixture roles. The report includes technical pairs per group/category and
+include-only sensitivity totals. Raw no-transform and no-blank controls
+remain. Zero of 12 Exp3/5 sample pairs currently support a matched reagent
+blank contrast requiring formulation, lot, preparation and timing evidence on
+both plates. Blanks therefore remain descriptive. Interpretation would be
+exploratory and pair reuse, technical aliquots, unknown instrument settings
+and unverified preparation independence limit generalization.
+
+**Files, commands and results.** Modified `scripts/audit_dataset_feasibility.py`
+for fail-closed alias routing and required technical replicate indices.
+Added `scripts/reconcile_stage_a_followup.py`, `scripts/stage_b_qc_scope.py`
+and the three corresponding targeted test modules. Updated the audit report,
+current state and notebook index, and appended this entry, Handoff 058 and a
+runnable experiment record. All code is standard library under Python
+3.13.13 with no random seed. The exact [commands](DATASET_FEASIBILITY_AUDIT.md#follow-up-reproduction)
+record the metadata inputs, output variables and four targeted test invocations.
+Two fresh reruns using `--verify-frozen` reproduced byte-identical aggregate
+and private outputs. Source metadata modification times were unchanged.
+Both private files were created with mode 0600 in an ignored mode 0700 directory.
+Left both files outside the proposed diff.
+
+The first GitHub review retrieval hit an argument-schema mismatch, then
+succeeded using the connector's accepted argument names. The initial audit
+regression test exposed an accepted protected-sheet alias and an accepted
+malformed technical replicate index. Package routing and index validation
+fixed both. Stage B tests initially observed the new module absent and,
+after implementation, showed that a relative dot-segment alias was accepted.
+Normalized package targets and reran the guard. Targeted runs passed 6 audit,
+8 scope and 1 reconciliation tests, plus 15 existing notebook tests. The
+full modeling/benchmark suite was outside the assigned verification scope.
+No new measurements, raw-spectrum results or simulated research results
+were produced. This is local, review-needed work. Next owner is the Researcher
+with ChatGPT for evidence review, then a separate commit/push decision and
+separate explicit approval for any Stage B execution. Issue #48 remains deferred.
+
+## Entry 061 — 2026-12-05 — Stage A integration preflight for scientific review
+
+The Researcher authorized commit and push of the public-safe Stage A follow-up
+only to draft PR #51 under [Issue #50 comment 7432941707](https://github.com/batuzunoglu/scientific-experiment-selection/issues/50#issuecomment-7432941707).
+Codex owns integration from `b99ee4b` under the canonical D-029 rules.
+ChatGPT and the Researcher own scientific review. The fetched head matched
+the local base. This authority follows the local-only checkpoint in Entry 060.
+It leaves D-026–029 and all scientific decisions in force.
+
+Before publication, removed fixed archive-relative source locations from the
+public code. The runner resolves documented source filenames from the local
+checksum index and refuses missing, ambiguous, absolute or parent-relative
+entries. Raw file references are resolved from the same index without opening
+raw files. The alternative of embedding the controlled archive's directory
+structure would expose details unnecessary for reproduction. The command,
+record selection, digest comparison and scientific interpretations remain
+as documented in [the audit report](DATASET_FEASIBILITY_AUDIT.md#follow-up-reproduction).
+Reading the index and the scoped historical metadata regenerated the same
+frozen 205-record proposal. The comparison did not reopen the archived
+plan, Exp5 reconstruction or any raw export. The earlier two documentary
+reruns remain the evidence for the observed Exp7 and QC results.
+
+The new path tests initially failed because the path resolver was absent.
+After implementation, the three targeted fixture suites passed 6, 8 and 3
+tests respectively. The notebook workflow suite passed 15 tests. Commands
+are in the report. A PR status query initially requested an unsupported
+CLI field. The corrected `gh pr view 51 --json number,state,isDraft,headRefName,headRefOid,baseRefName,url,statusCheckRollup`
+returned the expected open draft and branch. The staged disclosure preflight
+is limited to aggregate documentation, public code and fabricated fixtures.
+Keep the proposed values and frozen allowlist in owner-only local storage.
+Preserve notebook, decisions, handoff and run-record history. No new
+research measurements, label or role changes, fitting, raw spectrum access,
+Exp8 access or Stage B execution. No merge is authorized.
+
+
+## Entry 062 — 2026-12-05 — Stage A scientific acceptance and integration decision
+
+**Authority and evidence.** Researcher explicitly approved ChatGPT's proposed sequence: accept Stage A with its documented limitations, record the decision, merge PR #51 after checks, then open separate Stage B implementation-preparation and independent literature-verification tasks. Private literature PR #1 remains open. This is acceptance of documentary feasibility work and public-safe infrastructure, not confirmation of executed chemistry or authorization to read spectra. ChatGPT reviewed the tracked aggregate report, parser/reconciliation/scope code, fixture tests, Entries 060–061, Handoffs 058–059 and prior-record prefixes at `b671409`; all three GitHub CI checks were independently observed successful there. See [review 6200948884](https://github.com/batuzunoglu/scientific-experiment-selection/pull/51#pullrequestreview-6200948884). Private source records, local exact allowlist, private checksums and reported targeted test reruns were not independently inspected or repeated by ChatGPT.
+
+**Accepted interpretation.** The reported 72 Exp7 mixture positions and 231 positive fields agree with the plan; 201 missing values correspond to explicit plan zeros, not execution-confirmed zeros. Retain originals, proposed-value provenance and uncertainty. All 32 single-PFAS and 11 All6 QC records retain their original roles, exclusions and competing composition claims. No supported matched reagent blank contrasts (0/12); paired blank residuals remain undefined. Accept the qualified five-task feasibility judgments and descriptive Stage B protocol as a proposal, not measured discrimination, model performance or new scientific targets. Preserve all earlier negative findings and the fixed evaluation design.
+
+**Alternatives and rationale.** Keeping Stage A open until spectral execution would mix the accepted metadata audit with a new authorization and risk scope creep. Merge the completed bounded audit, preserving commit history, and assign the remaining authorization-wrapper work in a separate branch/Issue. Use fabricated fixtures only to prove that the execution boundary binds exact private manifest membership, archive root, file digest, worksheet and selected columns; fail closed before raw decoding on mismatches. Explicit researcher review must distinguish whole authorized workbook byte access/hash and XML traversal from selected-well numerical decoding, particularly for excluded evaluator columns. The proposed 205-record limit remains unapproved for execution. Literature verification in the private archive is separate from bibliography checking and cannot establish novelty by itself. Use separate owners/worktrees and no concurrent public notebook edits.
+
+**Actions and limits.** This documentation checkpoint records approval before merge, not a claim of completed merge. GitHub merge and successor Issue links will be recorded in PR/Issue handoffs after verification. No scientific test, source read, model fit, simulation or experiment performed in this checkpoint. Exp8 locked; Exp6 external-test and Exp5 fixed evaluator protected; no label, QC, role or split change; Issue #48 deferred. Stage B raw access and execution require a separate explicit researcher decision after technical review. D-030 records the integration decision.
