@@ -250,3 +250,79 @@ pdftoppm -r 82 -png docs/figures/adaptive_ablation/metrics-and-tfa-by-regime.pdf
   manifest local. [Entry 060](RESEARCH_LAB_NOTEBOOK.md#entry-060--2026-12-05--stage-a-follow-up)
   records negative results and unresolved evidence. ChatGPT and Researcher
   review before separate commit/push or Stage B approval.
+
+## Run record — Issue #53 Stage B preparation (2026-12-05)
+
+- **Question and evidence kind.** Verify the proposed execution guard and frozen
+  descriptive diagnostics using fabricated software fixtures. No observed
+  laboratory result, new simulation or fitting.
+- **Authority and base.** Issue #53, D-030 and PR #51 review 6200948884.
+  Codex on local `feature/stage-b-qc-guard` from `9cefe63`.
+  Python 3.13.13, standard library and deterministic fixtures without seeds.
+- **Commands and scope.** The [implementation record](STAGE_B_QC_GUARD.md#verification-commands)
+  gives the targeted fixture, audit, reconciliation and notebook commands.
+  Fixtures exercise fabricated 205-record metadata and deliberately faulty
+  approvals, provenance, workbooks, paths and selected cells. Test metrics
+  use constant or linear fabricated arrays.
+- **Observed.** Twenty-five Stage B fixture, six audit parser, three reconciliation
+  and fifteen notebook workflow tests passed. See Entry 063 for
+  the initial missing implementation and the two failed checks exposed and
+  fixed during boundary testing. Historical ablation CI failed then passed
+  on rerun. No current benchmark recurrence was tested.
+- **Gate.** No actual archive or metadata access, real proof, new label or
+  exclusion, or change to role/split. Technical/scientific reviewer decisions
+  and real access approval remain pending. Exp8 remains locked.
+
+## Run record — Issue #55 ablation reproducibility (2026-12-05)
+
+- **Question and data kind.** Software reproduction of a recurring exact
+  comparison failure using the existing synthetic control and pinned,
+  checksum-verified Issue #41 reference. There are no measured results.
+- **Authority and revisions.** Issue #55, D-025 and D-030. Codex on local
+  `investigation/ablation-reproducibility` from PR #54 head `2d51e53`;
+  comparison on a detached tree at merged main `9cefe63`.
+- **Commands and provenance.** [Investigation record](ABLATION_REPRODUCIBILITY_INVESTIGATION.md#exact-reproduction-commands)
+  preserves the complete attempt log and controlled comparisons. Control,
+  seed 101, original policy seeds 7/11/19, budgets 0–12. Local Python
+  3.12.14, NumPy 2.2.6 and the remaining pinned ML package versions.
+- **Observed.** All 65 checkpoint fields matched under both dispatch
+  paths. Three synthetic input role fingerprints changed under AVX2.
+  Counterfactual `exp` output exchange reversed the fingerprint result
+  in both directions. The exact assertion failure occurs on both
+  revisions and with or without test fault injection. Full suite at
+  the original PR head ran 209 tests under each path, with zero failures
+  natively and one masked. Archived PR #51 CI failed twice and passed on
+  attempt three. Actual dispatch for that run and PR #54 is unobserved.
+- **Gate.** [Entry 065](RESEARCH_LAB_NOTEBOOK.md#entry-065--2026-12-05--issue-55-ablation-reproducibility-investigation)
+  records the test-only diagnostic and its authorized inclusion in draft
+  PR #54. ChatGPT and the Researcher review the separate local runner
+  assessment before any CI integration.
+  Preserve historical bytes and exact comparison. No real execution approval.
+
+## Run record — Issue #55 candidate reproducibility runtime (2026-12-05)
+
+- **Question and evidence kind.** Exact input reproduction for the 95
+  existing synthetic Issue #41 scenarios. Generation only for the grid.
+  Existing strict `control`/101 checkpoint test as downstream control.
+- **Authority and provenance.** Issue #55 comment 7451221965, D-025,
+  D-030 and diagnostic integration `ffe9291` on draft PR #54. Frozen
+  archived file and generator SHA-256 verified. Seeds 101–105.
+- **Runnable record.** [Runtime assessment and exact commands](ABLATION_RUNTIME_ASSESSMENT.md#exact-commands-and-outcomes)
+  identify the fresh environment, exact software versions, installed
+  binaries, numerical settings and two NumPy float64 `exp` dispatch paths.
+- **Observed.** Native AVX512_SKX matched all 285 hashes in two independent
+  processes and passed both targeted tests. AVX2 failed the preflight with
+  all 285 mismatches and failed the unchanged target assertion with no
+  checkpoint field mismatch. Hosted checks passed on the investigation
+  commit, without full-grid preflight or recorded dispatch.
+- **Gate.** Local notebook Entry 066 and prototype only. Review the exact
+  runner proposal and remaining hosted uncertainty before CI integration.
+  Keep earlier results, same comparison rules, and separate approval
+  boundaries for fixture changes and real research execution.
+
+The final Issue #55 brief authorizes publication of this record and one
+hosted verification under the
+[bounded workflow integration](ABLATION_RUNTIME_ASSESSMENT.md#bounded-hosted-validation-integration).
+The original strict suite remains downstream of the exact preflight.
+Keep the tested PR head and record the observed hosted runtime, per-role
+matches and test outcome at review.

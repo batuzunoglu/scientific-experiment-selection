@@ -886,3 +886,86 @@ decision on Stage B. Exp8 remains locked and no merge is authorized.
 ## Checkpoint 060 — 2026-12-05 — Stage A acceptance and successor task handoff
 
 ChatGPT documentation owner · D-030 / Entry 062 · Researcher explicitly authorized Stage A acceptance and PR #51 merge after checks. Reviewed tracked evidence at `b671409` and three successful CI runs; private sources and local targeted runs not independently repeated. [Scientific/technical review](https://github.com/batuzunoglu/scientific-experiment-selection/pull/51#pullrequestreview-6200948884). Accept documentary findings only; 201 plan-supported zeros remain execution-unconfirmed, QC roles unchanged, 0/12 matched blanks. Next: verify this documentation head CI, integrate PR #51 preserving history, then open separate GitHub-first briefs for Codex synthetic-only Stage B wrapper and Antigravity public-literature primary-source verification in the private archive. Record actual merge and task links in Issue handoff. Private PR #1 remains open. Stage B raw access unapproved; Exp8 locked, Exp6 and Exp5 evaluator protected, no new models or experiments. No concurrent public notebook writers.
+
+## Checkpoint 061 — 2026-12-05 — Stage B guard at synthetic-only review
+
+Codex · [Issue #53](https://github.com/batuzunoglu/scientific-experiment-selection/issues/53) ·
+local `feature/stage-b-qc-guard` from `9cefe63`. The
+[implementation record](STAGE_B_QC_GUARD.md) and Entry 063 describe the
+default-deny authorization boundary, whole-workbook hashing versus selected
+numeric decoding, pinned scope/provenance and the frozen diagnostics. Added
+the guard and diagnostics, updated the worksheet preflight and extended
+synthetic fixture coverage. All 49 targeted tests passed, including 25
+Stage B, six audit, three reconciliation and fifteen notebook workflow tests.
+The reported historical ablation CI failure and successful rerun are
+preserved, with no benchmark rerun or change in this task. No real approval,
+private metadata or actual spectrum access. Next owner Researcher and
+ChatGPT for technical/scientific review. Local-only and uncommitted. The
+205-record scope needs separate raw-access and execution approval.
+
+## Checkpoint 062 — 2026-12-05 — Issue #53 integration for draft review
+
+Codex · [Integration brief](https://github.com/batuzunoglu/scientific-experiment-selection/issues/53#issuecomment-7450914330) ·
+`feature/stage-b-qc-guard` from `9cefe63`. The Researcher authorized publication
+of the guard, diagnostics, synthetic tests and records to a draft PR for
+review. [Entry 064](RESEARCH_LAB_NOTEBOOK.md#entry-064--2026-12-05--issue-53-integration-preflight-for-review)
+and the [implementation record](STAGE_B_QC_GUARD.md) document scope and
+provenance. All 49 targeted fixture and workflow tests passed locally.
+Historical PR #51 CI failure and rerun evidence remain recorded in Entry 063.
+The Researcher and ChatGPT review the authorization boundary and proposed
+diagnostics before any real access decision. Exp8 remains locked. Stage B
+execution and merge remain outside the authorized gate.
+
+## Checkpoint 063 — 2026-12-05 — Issue #55 reproducibility investigation at review
+
+Codex investigated locally under canonical rules at PR #54 head
+`2d51e53`, using only the frozen synthetic control fixture and its
+published references. [Entry 065](RESEARCH_LAB_NOTEBOOK.md#entry-065--2026-12-05--issue-55-ablation-reproducibility-investigation)
+and the [attempt record](ABLATION_REPRODUCIBILITY_INVESTIGATION.md) give
+commands, provenance, comparisons and environment. NumPy float64 `exp`
+dispatch changed all three input role hashes under AVX2 relative to the
+archived hashes matched by native AVX512_SKX. All 65 acquisition, cost
+and metric checkpoints matched both paths. The same failure reproduced on
+merged main `9cefe63` and in the full suite. Reciprocal `exp` output replay
+proved the local mechanism. Recovered PR #51 logs confirm two failures
+before the third successful attempt. Exact historical runner dispatch
+remains unverified. The 209-test full suite at the pinned original
+head passed natively and had one assertion failure when masked.
+A local test-only diagnostic adds the three differing digest pairs to
+the strict assertion. Native module and notebook checks passed (9 and
+15 tests). See the run record for all changed files and negative attempts.
+
+[Public-safe Issue #55 handoff](https://github.com/batuzunoglu/scientific-experiment-selection/issues/55#issuecomment-7451206212).
+ChatGPT and the Researcher own review of the evidence and potential
+runner remedy. The previous local-only investigation and diagnostic are integrated
+in draft PR #54 for review under Issue #55 comment 7451221965. Entry 065
+follows the previously committed Issue #53 integration Entry 064. The
+separate runtime assessment remains local pending authorization. PR #54 remains
+blocked. Historical artifacts were preserved and Stage B real execution
+remains unapproved.
+
+## Checkpoint 064 — 2026-12-05 — Issue #55 runtime assessment at review
+
+Codex integrated the approved investigation in draft PR #54 as `ffe9291`
+and preserved all prior record prefixes. The three hosted checks passed
+on that commit. No dispatch evidence was logged by the hosted test.
+Separate local Entry 066 and the
+[runtime assessment](ABLATION_RUNTIME_ASSESSMENT.md) record the verified
+local candidate. Two native preflights matched 285/285 fingerprints, while
+the AVX2 control matched 0/285. The two native targeted tests passed.
+The original strict test under AVX2 still failed once, with 65/65
+checkpoint matches and the three distinct role digest differences.
+Only archived synthetic inputs were generated over the full grid.
+ChatGPT and the Researcher next review verified runner pinning and
+preflight, or consider an independently approved artifact strategy.
+The proposal remains local. PR #54 remains draft. Exp8 is locked and
+Stage B execution has its own approval gate.
+
+[Public-safe Issue #55 review handoff](https://github.com/batuzunoglu/scientific-experiment-selection/issues/55#issuecomment-7451343963).
+
+The [final Issue #55 brief](https://github.com/batuzunoglu/scientific-experiment-selection/issues/55#issuecomment-7451368026)
+authorizes tracking this assessment and preflight in the same draft PR
+and performing one hosted validation. The added generation-only step
+checks all 285 role fingerprints before the original strict suite. The
+pinned release and software versions do not imply a fixed hosted CPU.
+No merging, reruns or further research execution are authorized.

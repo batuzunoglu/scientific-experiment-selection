@@ -9,16 +9,29 @@ permissions:
 
 jobs:
   synthetic-logistic:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-26.04
+    env:
+      PYTHONHASHSEED: '0'
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+      BLIS_NUM_THREADS: '1'
+      OMP_DYNAMIC: 'FALSE'
+      MKL_DYNAMIC: 'FALSE'
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
-          python-version: '3.12'
+          python-version: '3.12.16'
       - name: Install pinned optional synthetic ML dependencies
-        run: python -m pip install -r requirements/logistic.txt
+        run: >-
+          python -m pip install --only-binary=:all: -r requirements/logistic.txt
       - name: Require exact ML dependency pins
         run: python -c "from scientific_experiment_selection.logistic import dependency_versions; print(dependency_versions())"
+      - name: Require exact archived synthetic input fingerprints
+        run: |
+          LC_ALL=C lscpu | sed -n -E '/^(Architecture|Vendor ID|CPU family|Model|Model name|Stepping):/p'
+          python -m scripts.ablation_reproducibility.preflight
       - name: Run complete synthetic test suite with ML integration enabled
         env:
           PYTHONDONTWRITEBYTECODE: '1'

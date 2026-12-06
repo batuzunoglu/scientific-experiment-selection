@@ -2205,3 +2205,298 @@ Exp8 access or Stage B execution. No merge is authorized.
 **Alternatives and rationale.** Keeping Stage A open until spectral execution would mix the accepted metadata audit with a new authorization and risk scope creep. Merge the completed bounded audit, preserving commit history, and assign the remaining authorization-wrapper work in a separate branch/Issue. Use fabricated fixtures only to prove that the execution boundary binds exact private manifest membership, archive root, file digest, worksheet and selected columns; fail closed before raw decoding on mismatches. Explicit researcher review must distinguish whole authorized workbook byte access/hash and XML traversal from selected-well numerical decoding, particularly for excluded evaluator columns. The proposed 205-record limit remains unapproved for execution. Literature verification in the private archive is separate from bibliography checking and cannot establish novelty by itself. Use separate owners/worktrees and no concurrent public notebook edits.
 
 **Actions and limits.** This documentation checkpoint records approval before merge, not a claim of completed merge. GitHub merge and successor Issue links will be recorded in PR/Issue handoffs after verification. No scientific test, source read, model fit, simulation or experiment performed in this checkpoint. Exp8 locked; Exp6 external-test and Exp5 fixed evaluator protected; no label, QC, role or split change; Issue #48 deferred. Stage B raw access and execution require a separate explicit researcher decision after technical review. D-030 records the integration decision.
+
+## Entry 063 — 2026-12-05 — Synthetic-only Stage B QC guard preparation
+
+**Question, authority and sources.** Can the proposed QC execution boundary
+fail closed before selected-well decoding and reproduce the frozen diagnostic
+definitions without accessing an actual archive? Issue #53 was assigned to
+Codex, with the Researcher and ChatGPT reviewing. The canonical rules and
+isolated local branch `feature/stage-b-qc-guard` start at fetched main
+`9cefe634df221850425caffa0961a9ba07342c88`. D-026 and D-030, Entries 056
+and 060–062, Handoff 060, and PR #51 review 6200948884 establish scientific
+limits, proposed denominators and access requirements. The Stage A report
+establishes the expected groups, pair counts and blank-evidence gap. No
+external scientific literature or actual private sources were used.
+
+**Alternatives and rationale.** Count-only equality permits same-count
+substitution. Exact-byte SHA-256 pins for the manifest and provenance instead
+bind membership, worksheet/columns, workbook path and digest references,
+reconciliation identity and each evidence-based match to the Researcher's
+claim. No configured authorizer or real proof is shipped. A separate trusted
+verifier must authenticate the versioned purpose, access model, approved root
+and pins. Source provenance includes reviewed Exp4 nominal group links because
+the Stage A manifest has no recipe vectors. Conditional blank links require
+references for formulation, lot, timing and preparation on both plates. The
+wrapper authenticates claims and does not adjudicate physical evidence.
+The current documented blank evidence remains 0/12.
+
+Using a lexical path check alone would follow symlinks. The boundary instead
+opens the absolute root and descendants with no-follow, descriptor-relative
+traversal, checks regular files and verifies all workbook digests before
+worksheet parsing. It parses the same immutable byte snapshots that were
+hashed. All selected workbook structures and wavelength grids are checked
+before any well is numerically decoded. Excluded column tags and values may
+exist in the whole workbook bytes and structural XML. Their numeric payloads
+are never extracted into arrays. This access distinction still needs separate
+researcher approval. Exp8 stays locked, Exp6 stays external-test, Exp5 fixed
+evaluation stays excluded and the 205-record scope is unapproved for real
+execution.
+
+**Frozen proposal and interpretation.** Reused the 176-point grid
+350–700 nm at 2 nm increments. Raw RMS compares all 176 values, the
+wavelength-wise median supplies each nominal group's center, signed
+trapezoidal area spans 350–700 nm in recorded absorbance units × nm,
+and the baseline summary averages the 26 channels at 650–700 nm. Use
+within-group technical-pair counts `C(n,2)`, equal weight per definable
+group median, and between-group expected denominators 45/18/12/6/253
+for the predeclared contrasts. The full and include-only diagnostics preserve
+review flags and compare jointly valid groups/pairs. Blank matched residuals
+compare the sample shift to the include-status reagent-blank median shift
+only on explicitly evidenced pairs. The same-pairs raw shift is a comparison
+control. The [implementation record](STAGE_B_QC_GUARD.md) specifies formulas,
+input schemas, assumptions and redaction. Technical replicates, reused
+group pairs and shared blanks do not supply independent observations.
+
+**Observed software verification.** Python 3.13.13 with the standard library.
+All test inputs are deterministic fabricated fixtures with no random seed.
+Initial targeted discovery failed on the missing guard/diagnostics modules.
+After the first implementation, two adversarial fixture cases showed that a
+boolean-typed header was accepted and a missing selected value was detected
+after wavelength decoding began. Hardened eligible header typing and separated
+structural preflight, grid checking and numeric well decoding. The final
+Stage B targeted command passed 25 tests, including malformed/missing/duplicate
+cells, wrong grid/digest, symlink and traversal denials, equivocal approvals and
+membership, synthetic positive shared-header support and negative blank evidence.
+The audit parser (6), reconciliation (3) and notebook workflow (15) tests
+also passed, giving 49 targeted tests. Whitespace, disclosure, exact changed
+paths and byte-prefix history checks passed. Exact commands and code scope
+are in the implementation record and run template.
+
+Historical run 47486852913 showed a failed synthetic-logistic first attempt
+and later success in GitHub run metadata. Issue #53 reports the failure was
+an intermittent ablation reproduction assertion. The filtered failed-log
+query did not recover the assertion text. No recurrence was tested locally
+because the broad fitting/benchmark suite was outside this assignment. The
+ablation assertion, benchmarks and CI workflows remain intact.
+
+**Files, limitations and next decision.** Added guard and diagnostics
+modules, two synthetic test modules and the implementation record. Updated
+the worksheet scope parser and its synthetic tests, and appended notebook,
+handoff, experiment run record and state/index updates. The verified
+properties are software fixture results only. Actual archive files,
+private metadata, the real manifest and real approvals were not opened,
+hashed or created. No real spectral result, preprocessing choice, exclusion,
+fit, simulation or experiment was produced. No code is committed or pushed.
+ChatGPT and the Researcher review the boundary and scientific diagnostics.
+Any public integration and any real execution require their separate gates.
+
+## Entry 064 — 2026-12-05 — Issue #53 integration preflight for review
+
+The Researcher authorized public-safe integration for review under
+[Issue #53 comment 7450914330](https://github.com/batuzunoglu/scientific-experiment-selection/issues/53#issuecomment-7450914330).
+Codex remains the writing owner on `feature/stage-b-qc-guard`, at canonical
+rules head `9cefe634df221850425caffa0961a9ba07342c88` before integration.
+Fetched main matched that base. ChatGPT and the Researcher own the technical
+and scientific review. This authorization follows the local-only checkpoint
+in Entry 063 and covers a feature-branch commit and draft PR for review.
+D-026 and D-030 still govern the data and scientific scope.
+
+Reviewed the complete proposed diff: the guard, two diagnostic/scope modules,
+three fabricated-fixture test modules and six documentation files. The approval
+boundary requires a trusted verifier, matching exact-byte pins and approved
+archive semantics. The code contains synthetic claims and fixtures only,
+with no real approval, keys, inputs, manifests, private paths or source digests.
+Selected-well decoding and the frozen descriptive metrics remain as recorded
+in Entry 063. The [implementation record](STAGE_B_QC_GUARD.md) lists the
+changed files, formulas, reference sources, limitations and runnable commands.
+Private literature and research records outside the scoped code worktree
+were not accessed.
+
+On Python 3.13.13 the four targeted commands passed 25 Stage B, six audit
+parser, three metadata reconciliation and fifteen notebook tests. The earlier
+failed fixture checks remain recorded in Entry 063. Historical PR #51
+synthetic-logistic CI run 47486852913 failed on its first attempt and passed
+on rerun. Issue #53 attributes the first failure to an intermittent ablation
+reproduction assertion. The failed-log query did not independently retrieve
+the assertion text. Integration performed no local ablation rerun or benchmark
+change. Existing CI remains in place. No scientific simulations, measurements,
+model fits, actual archive access, or Stage B execution took place during
+local integration checks.
+
+Publication is limited to public-safe code, fixtures and records. Preserve
+previous notebook, handoff, decisions and run-record bytes. The 205-record
+proposal and the whole-workbook access model still require explicit approval
+before real execution. Exp8 remains locked. Stop at ChatGPT and Researcher
+review. No merge authorization.
+
+## Entry 065 — 2026-12-05 — Issue #55 ablation reproducibility investigation
+
+**Question and authority.** Why does the exact historical ablation comparison
+intermittently fail in CI? The Researcher delegated the local-only
+[Issue #55 investigation](https://github.com/batuzunoglu/scientific-experiment-selection/issues/55)
+to Codex under D-025 and D-030. ChatGPT and the Researcher are the reviewers.
+Work used an isolated local tree at PR #54 head
+`2d51e53c42a1f9749dac3cb22f76f5778702f540` and a detached comparison tree
+at merged main `9cefe634df221850425caffa0961a9ba07342c88`. AGENTS.md at the
+pinned head and the GitHub-first workflow apply. Inputs were the existing
+frozen synthetic test fixture and the checksum-verified Issue #41 reference.
+The
+[run record](ABLATION_REPRODUCIBILITY_INVESTIGATION.md)
+lists exact commands, path variables, source and replay provenance, the
+full attempt log including failures, package and runtime versions,
+mismatched digests, unchanged fields, local artifacts and verification.
+No external literature was used.
+
+**CI evidence and earlier record.** The public job logs for PR #51 run
+47486852913 show two failed attempts at the same head `27fa671`
+(192 tests, 1 failure and 2 skips in each), followed by a third passing
+attempt (192 tests, 2 skips). The failed attempts and PR #54 run
+47604817291 attempt 1 fail at the same original line 84 and generic
+assertion. PR #54 executed 209 tests, with 1 failure and 2 skips. Direct
+REST job log retrieval recovered the evidence missing from the historical
+queries in Entries 063–064. The hosted jobs identify Ubuntu 26.04 image
+20261129.15.1, CPython 3.12.16 and the pinned ML package versions. Their
+NumPy CPU dispatch, BLAS runtime and role fingerprints were unobserved.
+
+**Alternatives and experiment.** Considered policy divergence, exceptions
+in the original trajectories, checkpoint comparison and ordering,
+RNG variation, hash environment, BLAS thread counts, suite ordering and
+CPU-dependent generator numerics. In the pinned CPython 3.12.14 environment
+with NumPy 2.2.6, SciPy 1.15.3, scikit-learn 1.7.2, joblib 1.5.2 and
+threadpoolctl 3.6.0, reproduced the exact failed assertion by selecting
+AVX2 for float64 `exp` through a CPU-feature mask. The native AVX512_SKX
+path gave three matching role hashes. The AVX2 path changed all three.
+Both gave 65/65 identical checkpoints, including acquisition ID, action
+cost, balanced accuracy, sensitivity and specificity at all budgets
+0–12 for three seeded Random runs, Coverage and V1. There were no
+unexpected errors in those policies. The role-only failure persisted
+without the two injected failures, in the full suite and on merged
+main. Native default, one-thread cap and alternate hash seed passed.
+The full native suite at the original head passed all 209. The masked
+suite executed 209 with exactly the original assertion failure.
+
+**Causality and interpretation.** All 66 preparation RNG draw hashes and
+330 NumPy exponential input arrays matched across dispatch paths. Of
+330 calls, 139 differed in output, covering 667 elements. The final
+spectral values changed by at most two representable float steps in each
+role. Replaying only native `exp` outputs under AVX2, while checking the
+same dtype, shape and input bytes at each call, restored all three
+pinned role hashes. Replaying only AVX2 outputs under native dispatch
+changed all three to the AVX2 values. This proves a dispatch-dependent
+generator fingerprint failure locally. It is consistent with the
+historical CI symptom. The exact CI dispatch remains unverified. No
+changed scientific conclusion follows for the inspected control fixture.
+Other scenarios and machines were outside this investigation.
+
+**Local proposal, tests and decision.** The test-only draft reports
+expected/actual digests and original reproduction rows when the
+existing exact assertion fails. The added fixture test was first red
+with the missing helper and then passed. The ablation module passed
+9 tests and notebook workflow passed 15. The native strict assertion
+still passes and the masked failure remains visible with context.
+A separately reviewed runner with verified reference-matching numerical
+behavior could make exact reproduction reliable. Validate the candidate
+against preserved references before relying on it. No runner repair or
+protocol change was approved here. The pinned artifacts, archived
+results, production code, comparator and historical entries were
+preserved. No measured-data access, reserved Exp8 access, Stage B
+execution, wet-lab work or broad benchmark run took place. The public
+handoff belongs in Issue #55. Local changes await review and separate
+integration authorization. PR #54 remains blocked at the review gate.
+
+**Integration for review.** The researcher delegated the
+[Issue #55 follow-up](https://github.com/batuzunoglu/scientific-experiment-selection/issues/55#issuecomment-7451221965).
+Fetched `main` ended at Entry 062. Draft PR #54 already held Entry 063
+(the local Stage B preparation) and Entry 064 (its authorized integration
+preflight). The retained local investigation was already numbered 065
+and is appended in that position. No historical entry was replaced and
+no number was skipped. Handoff 063 follows the existing Handoff 062.
+The report now ships runnable synthetic probes under
+`scripts/ablation_reproducibility/`. Commands use configurable paths and
+a new scratch directory. Original local logs and traces were preserved
+and checksum-verified. The diagnostic predicate remains strict.
+The separate runtime assessment remains local for reviewer approval.
+Integration verification on the same pinned local interpreter exercised all
+210 synthetic tests, including the added diagnostic regression. The published
+probe commands reproduced the strict native pass and expected masked failure,
+and the four fresh traces yielded the same comparison output as the local
+investigation. No new benchmark grid was fitted.
+
+## Entry 066 — 2026-12-05 — Issue #55 canonical runtime assessment at review
+
+**Question, authority and provenance.** Can a provisioned local runtime
+generate the exact archived synthetic inputs for the complete exposed
+Issue #41 grid before strict reproduction tests? Under the Researcher's
+[Issue #55 delegation](https://github.com/batuzunoglu/scientific-experiment-selection/issues/55#issuecomment-7451221965),
+Codex integrated prior local causal diagnosis as Entry 065 in draft PR #54
+at `ffe9291bb82af7596fb009b3d505747c1c4268a1`. This subsequent assessment is
+local only. The same AGENTS.md rules at the pinned PR head apply. D-025
+and D-030, the generator and Issue #41 reference hashes in the ablation
+module, and Entry 065 constrain the comparison. The
+[runtime assessment](ABLATION_RUNTIME_ASSESSMENT.md) records exact commands,
+settings, interpreter and NumPy binary hashes, package/wheel metadata,
+observed runtime, primary technical documentation sources, positive and
+negative attempts, and alternatives. There was no external scientific
+literature or measured data.
+
+**Frozen comparison and alternatives.** Compare all three fingerprints
+for each of the existing 19 regimes and frozen seeds 101–105 using the
+existing generator, serialization and checksum-verified reference.
+The endpoint criterion is exact equality for every archived role hash.
+No fitting in the matrix preflight. The existing `control`/101 regression
+test is the downstream strict checkpoint control. A model name, package
+version or dispatch label alone cannot establish exact compatibility.
+The evaluated candidate is native dispatch in a fresh CPython 3.12.14
+Linux x86-64 environment with the existing five binary package version
+pins and one-thread settings. Disabling only the available features that
+selected AVX2 supplied the planned negative control.
+
+**Observed.** Native float64 NumPy `exp` reported AVX512_SKX. Two independent
+native processes had identical report bytes and matched 285/285 hashes
+across 95/95 scenarios. AVX2 matched 0/285 across 0/95 scenarios. The
+preflight fails on a mismatch and records the expected and observed
+digest for every role. Both targeted native tests passed. The original
+strict negative test still failed once under AVX2 with three role digest
+differences and zero checkpoint field differences among 65 comparisons.
+The initial absent-script check, exact masked mismatch, and network
+metadata retry are documented in the separate run record. The
+investigation commit's hosted checks were green on the first attempt.
+Hosted synthetic-logistic executed 210 tests with two skips. It did not
+run the prototype or identify NumPy CPU dispatch.
+
+**Decision and limits.** This verifies a local reference-matching runtime
+for archived inputs. No broad grid of trajectories was re-evaluated.
+A controlled compatible runner is a candidate for later workflow
+configuration, with verified interpreter/wheel artifacts, explicit
+numerical settings and exact preflight in the same environment as the
+required test. A canonical digest-verified input artifact or a separately
+reviewed portability check is an alternate path if hosting cannot
+reliably supply that runner. Hosted compatibility and the historical
+hosted root cause remain unverified. The local prototype and this entry
+await ChatGPT and Researcher review. No CI or scientific protocol change,
+reference regeneration, real data access, Exp8 access, Stage B execution
+or merge.
+
+**Authorized integration and hosted comparison.** In the final
+[Issue #55 brief](https://github.com/batuzunoglu/scientific-experiment-selection/issues/55#issuecomment-7451368026)
+the researcher authorized the preflight and Entry 066 integration into
+draft PR #54 plus one hosted validation attempt. Verified PR #54 at
+`ffe9291bb82af7596fb009b3d505747c1c4268a1` and main at
+`9cefe634df221850425caffa0961a9ba07342c88`. Entry 065 and all earlier
+notebook, handoff and run-record bytes remain intact. The only workflow
+change is in `.github/workflows/synthetic-logistic.yml`: pin Ubuntu release
+label, CPython 3.12.16, existing dependency versions from binary wheels
+and numerical settings, and require the generation-only exact preflight
+before the existing strict test. No unsupported CPU features are requested.
+The report records the observed CPU, actual NumPy dispatch when available,
+all role digest pairs and provenance. Local integration verification
+reproduced 285/285 with native AVX512_SKX and 0/285 with masked AVX2,
+with three digest differences and all 65 checkpoints still matching in
+the standalone negative test. Exact commands, the local workflow-parse
+correction and the difference between documented pins and runtime
+observations are in the runtime assessment. The one hosted attempt is
+separate from the prior local experiments and the prior successful
+run 47606921939. Review gate remains in force.
+The local full suite exercised 210 tests with zero failures and two
+optional plotting skips under the candidate numerical settings.
