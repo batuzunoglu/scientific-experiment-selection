@@ -915,3 +915,31 @@ Historical PR #51 CI failure and rerun evidence remain recorded in Entry 063.
 The Researcher and ChatGPT review the authorization boundary and proposed
 diagnostics before any real access decision. Exp8 remains locked. Stage B
 execution and merge remain outside the authorized gate.
+
+## Checkpoint 063 — 2026-12-05 — Issue #55 reproducibility investigation at review
+
+Codex investigated locally under canonical rules at PR #54 head
+`2d51e53`, using only the frozen synthetic control fixture and its
+published references. [Entry 065](RESEARCH_LAB_NOTEBOOK.md#entry-065--2026-12-05--issue-55-ablation-reproducibility-investigation)
+and the [attempt record](ABLATION_REPRODUCIBILITY_INVESTIGATION.md) give
+commands, provenance, comparisons and environment. NumPy float64 `exp`
+dispatch changed all three input role hashes under AVX2 relative to the
+archived hashes matched by native AVX512_SKX. All 65 acquisition, cost
+and metric checkpoints matched both paths. The same failure reproduced on
+merged main `9cefe63` and in the full suite. Reciprocal `exp` output replay
+proved the local mechanism. Recovered PR #51 logs confirm two failures
+before the third successful attempt. Exact historical runner dispatch
+remains unverified. The 209-test full suite at the pinned original
+head passed natively and had one assertion failure when masked.
+A local test-only diagnostic adds the three differing digest pairs to
+the strict assertion. Native module and notebook checks passed (9 and
+15 tests). See the run record for all changed files and negative attempts.
+
+[Public-safe Issue #55 handoff](https://github.com/batuzunoglu/scientific-experiment-selection/issues/55#issuecomment-7451206212).
+ChatGPT and the Researcher own review of the evidence and potential
+runner remedy. The previous local-only investigation and diagnostic are integrated
+in draft PR #54 for review under Issue #55 comment 7451221965. Entry 065
+follows the previously committed Issue #53 integration Entry 064. The
+separate runtime assessment remains local pending authorization. PR #54 remains
+blocked. Historical artifacts were preserved and Stage B real execution
+remains unapproved.

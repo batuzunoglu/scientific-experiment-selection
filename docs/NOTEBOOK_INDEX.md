@@ -2,7 +2,7 @@
 
 The full [Research Lab Notebook](RESEARCH_LAB_NOTEBOOK.md) remains the append-only source of truth. This navigation guide is intentionally short and is not a replacement for exact methods, approvals or findings.
 
-## Topic map (historical through Entry 064)
+## Topic map (historical through Entry 065)
 | Topic | Notebook entries | Decision / other source |
 | --- | --- | --- |
 | Research goals, two analytical tasks, raw controls, documentation rules | 001–006 | D-008, D-010–013; PROJECT_CHARTER.md |
@@ -32,6 +32,7 @@ The full [Research Lab Notebook](RESEARCH_LAB_NOTEBOOK.md) remains the append-on
 | Stage A scientific acceptance and merge authorization | 062 | D-030; PR #51; HANDOFF 060 |
 | Synthetic-only Stage B QC guard and diagnostics preparation | 063 | Issue #53; D-030; STAGE_B_QC_GUARD.md; HANDOFF 061 |
 | Stage B guard public-safe integration for review | 064 | Issue #53 comment 7450914330; STAGE_B_QC_GUARD.md; HANDOFF 062 |
+| Ablation exact-reproduction investigation at review | 065 | Issue #55; ABLATION_REPRODUCIBILITY_INVESTIGATION.md; HANDOFF 063 |
 
 The topic map need not duplicate every later entry. Use the live heading index below to locate newer entries, including any correction or superseding decision. Task owners may add a compact topic row when a new research milestone begins.
 

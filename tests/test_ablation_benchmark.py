@@ -17,6 +17,17 @@ from scientific_experiment_selection.multi_scenario_generator import REGIMES, SC
 from scientific_experiment_selection.selection import Action
 
 
+def reproduction_failure_details(actual_roles, expected_roles, rows):
+    return {
+        'role_fingerprints': {
+            role: {'expected': expected, 'actual': actual_roles[role]}
+            for role, expected in expected_roles.items() if actual_roles[role] != expected
+        },
+        'failed_trajectories': [dict(zip(TABLE_FIELDS['reproduction'], row, strict=True))
+                                for row in rows if not row[-1]],
+    }
+
+
 class AnalysisTests(unittest.TestCase):
     def test_fixed_matrix_and_primary_pairs(self):
         settings = protocol()
@@ -60,6 +71,17 @@ class AnalysisTests(unittest.TestCase):
                          'acquisition_id,sensitivity')
         self.assertEqual(compare_checkpoint(None, row), 'checkpoint_unavailable')
 
+    def test_reproduction_diagnostic_distinguishes_role_digests_from_checkpoint_fields(self):
+        expected = {'source_sha256': 'expected', 'evaluation_sha256': 'same'}
+        actual = {'source_sha256': 'observed', 'evaluation_sha256': 'same'}
+        matched = ('control', 101, 'random-7', True, 13, '', True)
+        divergent = ('control', 101, 'adaptive-v1', False, 12, '2:acquisition_id', False)
+        detail = reproduction_failure_details(actual, expected, [matched, divergent])
+        self.assertEqual(detail, {
+            'role_fingerprints': {'source_sha256': {'expected': 'expected', 'actual': 'observed'}},
+            'failed_trajectories': [dict(zip(TABLE_FIELDS['reproduction'], divergent, strict=True))],
+        })
+
     @unittest.skipUnless(find_spec('sklearn'), 'install optional requirements/logistic.txt')
     def test_run_continues_and_records_failing_policy(self):
         scenario = make_scenario('control', 101)
@@ -73,7 +95,8 @@ class AnalysisTests(unittest.TestCase):
         self.assertIsNone(runs['adaptive-v1'].error)
         checkpoints, roles = load_reference(REFERENCE)
         tables = {name: [] for name in TABLE_FIELDS}
-        record_scenario(('control', 101), scenario, runs, checkpoints, roles['control', 101], tables)
+        expected_roles = roles['control', 101]
+        summary, _, _, _ = record_scenario(('control', 101), scenario, runs, checkpoints, expected_roles, tables)
         rows = [dict(zip(TABLE_FIELDS['checkpoints'], row, strict=True)) for row in tables['checkpoints']]
         self.assertEqual(len(rows), 8 * 13)
         missing = [row for row in rows if row['status'] == 'unavailable']
@@ -81,7 +104,10 @@ class AnalysisTests(unittest.TestCase):
         self.assertTrue(all(row['balanced_accuracy'] is None for row in missing))
         pairs = [dict(zip(TABLE_FIELDS['paired_windows'], row, strict=True)) for row in tables['paired_windows']]
         self.assertEqual([pair['contrast'] for pair in pairs if pair['status'] == 'undefined'], [2, 3, 5])
-        self.assertTrue(all(row[-1] for row in tables['reproduction']))
+        reproduction = tables['reproduction']
+        self.assertTrue(all(row[-1] for row in reproduction), json.dumps(
+            reproduction_failure_details(summary, expected_roles, reproduction), sort_keys=True,
+        ))
 
     def test_report_protects_historical_destination(self):
         with self.assertRaisesRegex(ValueError, 'historical'):

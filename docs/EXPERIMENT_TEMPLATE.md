@@ -272,3 +272,29 @@ pdftoppm -r 82 -png docs/figures/adaptive_ablation/metrics-and-tfa-by-regime.pdf
 - **Gate.** No actual archive or metadata access, real proof, new label or
   exclusion, or change to role/split. Technical/scientific reviewer decisions
   and real access approval remain pending. Exp8 remains locked.
+
+## Run record — Issue #55 ablation reproducibility (2026-12-05)
+
+- **Question and data kind.** Software reproduction of a recurring exact
+  comparison failure using the existing synthetic control and pinned,
+  checksum-verified Issue #41 reference. There are no measured results.
+- **Authority and revisions.** Issue #55, D-025 and D-030. Codex on local
+  `investigation/ablation-reproducibility` from PR #54 head `2d51e53`;
+  comparison on a detached tree at merged main `9cefe63`.
+- **Commands and provenance.** [Investigation record](ABLATION_REPRODUCIBILITY_INVESTIGATION.md#exact-reproduction-commands)
+  preserves the complete attempt log and controlled comparisons. Control,
+  seed 101, original policy seeds 7/11/19, budgets 0–12. Local Python
+  3.12.14, NumPy 2.2.6 and the remaining pinned ML package versions.
+- **Observed.** All 65 checkpoint fields matched under both dispatch
+  paths. Three synthetic input role fingerprints changed under AVX2.
+  Counterfactual `exp` output exchange reversed the fingerprint result
+  in both directions. The exact assertion failure occurs on both
+  revisions and with or without test fault injection. Full suite at
+  the original PR head ran 209 tests under each path, with zero failures
+  natively and one masked. Archived PR #51 CI failed twice and passed on
+  attempt three. Actual dispatch for that run and PR #54 is unobserved.
+- **Gate.** [Entry 065](RESEARCH_LAB_NOTEBOOK.md#entry-065--2026-12-05--issue-55-ablation-reproducibility-investigation)
+  records the test-only diagnostic and its authorized inclusion in draft
+  PR #54. ChatGPT and the Researcher review the separate local runner
+  assessment before any CI integration.
+  Preserve historical bytes and exact comparison. No real execution approval.

@@ -2329,3 +2329,96 @@ previous notebook, handoff, decisions and run-record bytes. The 205-record
 proposal and the whole-workbook access model still require explicit approval
 before real execution. Exp8 remains locked. Stop at ChatGPT and Researcher
 review. No merge authorization.
+
+## Entry 065 — 2026-12-05 — Issue #55 ablation reproducibility investigation
+
+**Question and authority.** Why does the exact historical ablation comparison
+intermittently fail in CI? The Researcher delegated the local-only
+[Issue #55 investigation](https://github.com/batuzunoglu/scientific-experiment-selection/issues/55)
+to Codex under D-025 and D-030. ChatGPT and the Researcher are the reviewers.
+Work used an isolated local tree at PR #54 head
+`2d51e53c42a1f9749dac3cb22f76f5778702f540` and a detached comparison tree
+at merged main `9cefe634df221850425caffa0961a9ba07342c88`. AGENTS.md at the
+pinned head and the GitHub-first workflow apply. Inputs were the existing
+frozen synthetic test fixture and the checksum-verified Issue #41 reference.
+The
+[run record](ABLATION_REPRODUCIBILITY_INVESTIGATION.md)
+lists exact commands, path variables, source and replay provenance, the
+full attempt log including failures, package and runtime versions,
+mismatched digests, unchanged fields, local artifacts and verification.
+No external literature was used.
+
+**CI evidence and earlier record.** The public job logs for PR #51 run
+47486852913 show two failed attempts at the same head `27fa671`
+(192 tests, 1 failure and 2 skips in each), followed by a third passing
+attempt (192 tests, 2 skips). The failed attempts and PR #54 run
+47604817291 attempt 1 fail at the same original line 84 and generic
+assertion. PR #54 executed 209 tests, with 1 failure and 2 skips. Direct
+REST job log retrieval recovered the evidence missing from the historical
+queries in Entries 063–064. The hosted jobs identify Ubuntu 26.04 image
+20261129.15.1, CPython 3.12.16 and the pinned ML package versions. Their
+NumPy CPU dispatch, BLAS runtime and role fingerprints were unobserved.
+
+**Alternatives and experiment.** Considered policy divergence, exceptions
+in the original trajectories, checkpoint comparison and ordering,
+RNG variation, hash environment, BLAS thread counts, suite ordering and
+CPU-dependent generator numerics. In the pinned CPython 3.12.14 environment
+with NumPy 2.2.6, SciPy 1.15.3, scikit-learn 1.7.2, joblib 1.5.2 and
+threadpoolctl 3.6.0, reproduced the exact failed assertion by selecting
+AVX2 for float64 `exp` through a CPU-feature mask. The native AVX512_SKX
+path gave three matching role hashes. The AVX2 path changed all three.
+Both gave 65/65 identical checkpoints, including acquisition ID, action
+cost, balanced accuracy, sensitivity and specificity at all budgets
+0–12 for three seeded Random runs, Coverage and V1. There were no
+unexpected errors in those policies. The role-only failure persisted
+without the two injected failures, in the full suite and on merged
+main. Native default, one-thread cap and alternate hash seed passed.
+The full native suite at the original head passed all 209. The masked
+suite executed 209 with exactly the original assertion failure.
+
+**Causality and interpretation.** All 66 preparation RNG draw hashes and
+330 NumPy exponential input arrays matched across dispatch paths. Of
+330 calls, 139 differed in output, covering 667 elements. The final
+spectral values changed by at most two representable float steps in each
+role. Replaying only native `exp` outputs under AVX2, while checking the
+same dtype, shape and input bytes at each call, restored all three
+pinned role hashes. Replaying only AVX2 outputs under native dispatch
+changed all three to the AVX2 values. This proves a dispatch-dependent
+generator fingerprint failure locally. It is consistent with the
+historical CI symptom. The exact CI dispatch remains unverified. No
+changed scientific conclusion follows for the inspected control fixture.
+Other scenarios and machines were outside this investigation.
+
+**Local proposal, tests and decision.** The test-only draft reports
+expected/actual digests and original reproduction rows when the
+existing exact assertion fails. The added fixture test was first red
+with the missing helper and then passed. The ablation module passed
+9 tests and notebook workflow passed 15. The native strict assertion
+still passes and the masked failure remains visible with context.
+A separately reviewed runner with verified reference-matching numerical
+behavior could make exact reproduction reliable. Validate the candidate
+against preserved references before relying on it. No runner repair or
+protocol change was approved here. The pinned artifacts, archived
+results, production code, comparator and historical entries were
+preserved. No measured-data access, reserved Exp8 access, Stage B
+execution, wet-lab work or broad benchmark run took place. The public
+handoff belongs in Issue #55. Local changes await review and separate
+integration authorization. PR #54 remains blocked at the review gate.
+
+**Integration for review.** The researcher delegated the
+[Issue #55 follow-up](https://github.com/batuzunoglu/scientific-experiment-selection/issues/55#issuecomment-7451221965).
+Fetched `main` ended at Entry 062. Draft PR #54 already held Entry 063
+(the local Stage B preparation) and Entry 064 (its authorized integration
+preflight). The retained local investigation was already numbered 065
+and is appended in that position. No historical entry was replaced and
+no number was skipped. Handoff 063 follows the existing Handoff 062.
+The report now ships runnable synthetic probes under
+`scripts/ablation_reproducibility/`. Commands use configurable paths and
+a new scratch directory. Original local logs and traces were preserved
+and checksum-verified. The diagnostic predicate remains strict.
+The separate runtime assessment remains local for reviewer approval.
+Integration verification on the same pinned local interpreter exercised all
+210 synthetic tests, including the added diagnostic regression. The published
+probe commands reproduced the strict native pass and expected masked failure,
+and the four fresh traces yielded the same comparison output as the local
+investigation. No new benchmark grid was fitted.
