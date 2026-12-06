@@ -2500,3 +2500,234 @@ separate from the prior local experiments and the prior successful
 run 47606921939. Review gate remains in force.
 The local full suite exercised 210 tests with zero failures and two
 optional plotting skips under the candidate numerical settings.
+
+## Entry 067 — 2026-12-05 — Issue #55 hosted runtime verification
+
+**Question and authority.** Can the pinned hosted job supply the exact
+archived synthetic inputs and then pass the existing strict suite?
+The Researcher authorized one hosted attempt in
+[Issue #55](https://github.com/batuzunoglu/scientific-experiment-selection/issues/55#issuecomment-7451368026).
+Codex integrated Entry 066 and the preflight in draft PR #54, commit
+`bee4e61cb5529396dfafa49fe856323fb1c8c849`, directly after `ffe9291`.
+D-025 and D-030 and prior notebook entries constrain the work. The
+workflow pinned the Ubuntu release label, CPython version, existing
+five dependency versions, and numerical environment without forcing
+hardware features. Read-only logs and generation-only synthetic inputs
+were the evidence. No external scientific literature was used.
+
+**Observed run.** [Run 47607809173 attempt 1](https://github.com/batuzunoglu/scientific-experiment-selection/actions/runs/47607809173/attempts/1)
+matched all 285 fingerprints across the 95 existing scenarios. Each of
+source, acquisition and evaluator matched 95/95. The full logs and
+extracted JSON were retained and verified against the local pinned
+reference digest map. Hosted runtime reported Intel Xeon Platinum 8573C,
+Ubuntu 26.04 image 20261129.15.1, CPython 3.12.16 and the pinned ML
+dependencies. NumPy's runtime API directly reported AVX512_SKX for
+float64 `exp`. The unchanged strict suite ran 210 tests, with zero
+failures and two optional plotting skips. The fixed B-arm smoke check
+and other two PR checks passed. See the
+[hosted result record](ABLATION_RUNTIME_ASSESSMENT.md#hosted-result--attempt-1-at-bee4e61)
+for exact commands, artifact SHA-256, numerical environment and log
+retrieval details.
+
+**Decision and limits.** The tested runner supplied exact compatible
+inputs and passed the existing tests. Its image label does not pin
+hardware. Keep fail-closed verification for future runs. A verified
+runner or separately approved canonical synthetic artifact remains
+an alternative if supported hosted hardware fails preflight. The
+historical failed attempts' dispatch and full-grid checkpoint equality
+remain unmeasured. No new benchmark grid was fitted and there was no
+data, archive or Exp8 access or Stage B execution. No rerun or merge
+occurred. This observed-result entry is local to preserve the tested
+remote head and single-run boundary. Review by ChatGPT and the
+Researcher is pending.
+
+## Entry 068 — 2026-12-06 — Stage B software acceptance and Issue #56 continuity
+
+**Question, authority and evidence.** Which Stage B preparation and
+runtime results were accepted, and how should public-safe literature
+join the canonical research record? The Researcher delegated the local
+documentation assignment in
+[Issue #56](https://github.com/batuzunoglu/scientific-experiment-selection/issues/56).
+Codex is the sole public documentation writer for this task, with
+ChatGPT and the Researcher reviewing. The isolated branch uses verified
+merged main `86e922577d42314841d937effef46a77700d84a3` and canonical
+AGENTS.md and AGENT_WORKFLOW.md at that head. D-028–030 and Entries
+058–059 and 062–066 govern the documentation and scientific boundaries.
+The [anchored technical review](https://github.com/batuzunoglu/scientific-experiment-selection/pull/54#pullrequestreview-6208374027)
+applies to tested head `bee4e61cb5529396dfafa49fe856323fb1c8c849`.
+
+**Bounded software acceptance.** The Researcher approved integration.
+GitHub records [PR #54](https://github.com/batuzunoglu/scientific-experiment-selection/pull/54)
+merged into main at `86e922577d42314841d937effef46a77700d84a3` on
+2026-12-06 04:27:50 UTC. [Issue #53](https://github.com/batuzunoglu/scientific-experiment-selection/issues/53)
+closed at 04:28:10 UTC and [Issue #55](https://github.com/batuzunoglu/scientific-experiment-selection/issues/55)
+at 04:28:15 UTC. The [closure handoff](https://github.com/batuzunoglu/scientific-experiment-selection/issues/55#issuecomment-7451519952)
+limits acceptance to software preparation and the exact reproducibility
+gate. Hosted run 47607809173, job 145950326036, attempt 1 matched 285/285
+archived role hashes across 95 scenarios. Source, acquisition and
+evaluator roles each matched 95/95. The hosted NumPy runtime API reported
+AVX512_SKX for float64 `exp`. The unchanged suite ran 210 tests, with two
+optional skips and zero failures. The fixed budget smoke step and all
+three PR checks passed. This establishes exact input identity on that
+runner. Future hardware must pass the same preflight. Historical failed
+runner dispatch and equality for all 6,175 archived checkpoint outputs
+remain unverified. Real archive compatibility and authentication of a
+real verifier were outside the accepted software scope.
+
+**Recovery and provenance.** Entry 067, the hosted follow-up, Handoff
+065 and the hosted run record were transcribed verbatim from the
+recorded writes in the prior Codex session after its temporary checkout
+and evidence directory disappeared. No original on-disk copy of the
+draft text was available for a separate byte comparison. These sections
+retain their original date and review-era wording. The
+[Issue #55 result handoff](https://github.com/batuzunoglu/scientific-experiment-selection/issues/55#issuecomment-7451476236)
+preserves source identities and the original log hash. The
+[recovery note](ABLATION_RUNTIME_ASSESSMENT.md#issue-56-evidence-recovery-and-merged-status)
+records both empty CLI log retrievals, the recovered API log and the
+byte-identical preflight JSON. Codex decoded the retrieved log and
+checked its 285 expected and observed keys against the checksum-verified
+Issue #41 summary at merged main. That was a documentary check of the
+existing run. No CI rerun, model fit, new computation of spectra or
+external literature retrieval took place.
+
+**Private literature review and governance proposal.** The read-only
+archive PR metadata and review 6208192500 confirm that open private
+archive PR #1 is at `5cc04c0d6eab07b138f189df1df67a1f2c3e998d`.
+The review records nine added verification files and one index change,
+an unchanged original report blob, and consistent inventories of 47
+claims and 52 references. This is structural verification by the
+reviewer. It does not establish independent primary-source acceptance
+or public disclosure approval. Evidence depth and uncertainty remain
+explicit, including abstract-only or metadata-only support, secondary
+citations, mismatches and unresolved proceedings. Exact retrieval
+commands and the generation script had reproducibility gaps in the
+reviewed archive. The next public-safe package must retain a clearly
+identified historical or redacted original, separate corrections,
+verification matrix, reference register and reproducibility record.
+Antigravity owns that package in a separate worktree. No publication-safe
+package approval was present in the scoped Issue and private review
+records. Under proposed D-031, shareable software and literature use
+distinct paths in the canonical public repository, with isolated branch
+work and one documentation/integration draft PR after approval. The
+private repository retains restricted evidence and archival provenance.
+Combining all archive contents into the public repository would exceed
+the data boundary. Maintaining two public research repositories would
+split the shared notebook. No raw files or private archive contents
+were accessed for this documentation task.
+
+**Next decision and execution lock.** Actual Stage B spectral QC remains
+a proposed 205-record operation. Before any actual archive read, the
+Researcher must review the exact private manifest and provenance, a real
+trusted verifier and authenticated approval, and the explicit access
+model. Whole authorized workbook bytes would be read and hashed, and
+worksheet XML and wavelength grid traversed before decoding only
+selected well values. Unselected cell payloads can be present in
+the validated workbook/XML bytes. Exp6 and Exp8 remain outside the
+proposed read/decoding scope and the Exp5 fixed evaluator remains
+excluded from numeric decoding. No changes to roles, labels, splits,
+exclusions or modeling are approved. Stop at the local documentation
+and disclosure-review gate. A single combined draft PR can follow
+Researcher approval of the public-safe literature. No public artifact
+push or merge at this checkpoint.
+
+**Documentation checks.** `git diff --check` passed. Byte-prefix checks
+against merged main verified the notebook, decisions, handoff, run
+template and runtime report. The four restored sections matched their
+recorded text and numbering, and the seven changed paths were scoped
+documentation. `env PYTHONDONTWRITEBYTECODE=1 python3 -m unittest discover -s tests -p test_research_notebook_gate.py -v`
+passed 15 tests. These checks ran no runtime preflight or scientific
+experiment.
+
+## Entry 069 — 2026-12-06 — Issue #56 combined literature integration for review
+
+**Authority and scope.** The Researcher approved the public integration
+subject to the corrections in the
+[Issue #56 integration brief](https://github.com/batuzunoglu/scientific-experiment-selection/issues/56#issuecomment-7467077072).
+Codex is the sole public integration and notebook owner. ChatGPT and the
+Researcher review the combined draft. D-028–031, Entries 058–059 and
+062–068, and AGENTS.md at `86e922577d42314841d937effef46a77700d84a3`
+bound the work. The seven-file continuity draft, Entry 067 and its
+hosted-evidence recovery note, Entry 068, Handoff 065/066 and the D-031
+proposal were retained. Entry 068 and the runtime report keep the
+unavailable original CLI log distinct from the recovered API log and
+checksum-matched preflight JSON. No investigation or experiment was rerun
+for this integration.
+
+**Staging and evidence.** Verified that the reviewed private staging
+snapshot `b33c0d3` has the expected sole parent `86e9225` and 26 regular
+file additions exclusively in `literature/`. Verified source and
+destination visibility and fetched only the staging ref into a local
+ref. Copied only `literature/` from the verified tree into the public
+integration draft. Private commit history and unrelated files were
+excluded from the public branch. The controlled archive verification
+snapshot is `5cc04c0`. The private disclosure review is 7467071411,
+as referenced by the public brief. The historical report's SHA-256
+is `28cf7fbf92f2a7c3ee8e71e4d06e6a2de4f7596c642f7299401eff05f8a32f40`,
+with byte-identical content in the reviewed staging and public copies.
+The [literature index](../literature/INDEX.md), [handoff](../literature/review-001/PUBLIC_HANDOFF_RECORD.md)
+and [provenance record](../literature/review-001/REPRODUCIBILITY_AND_PROVENANCE.md)
+link the distinct original, corrections, claim matrix, reference register,
+and runnable retrieval instructions. The original report is historical
+and superseded. The original package builder and prior raw API snapshots
+are unavailable in the public package.
+
+**Disclosure corrections and verification.** Replaced a literal internal
+identifier with a generic UUID-like pattern, made the verifier scan its
+own source without flagging its own regex syntax, and stopped printing
+matched values. The verifier requires exact manifest coverage, rejects
+duplicates and unsafe paths, and checks each digest. Corrected stale
+handoff and index status and unnecessary private-only locators. The
+notices describe the limits of the pattern scan and the status of
+historical claims. Regenerated the seven manifest entries for changed
+package files. Preserved the other manifest lines and the historical
+report. Added six regression tests using only fabricated fixtures. The
+initial regression run rejected the old verifier and then caught a
+self-match in the first generic implementation. The corrected tests
+and package verification passed. The limited disclosure scan cannot
+certify copyright compliance. Original reviewed evidence files and
+structured counts were preserved.
+
+**Evidence depth and scientific limits.** The package records 52 unique
+references (49 primary and three secondary) and 47 unique claims.
+Antigravity reported 16 full-text, 34 abstract-only and two metadata-only
+references. The independent structural review checked counts, historical
+report identity and disclosure concerns, without deciding every scientific
+claim. The report retains the mismatch, attribution and evidence-depth
+corrections, bibliographic errata and unresolved proceedings. Absence of
+an exact search phrase or RL papers within this review cannot establish
+novelty. No new literature search, claim validation, spectral work,
+runtime research or model fitting was performed.
+
+**Decision and gate.** D-031 now records the authorized canonical workflow
+for shareable materials, with restricted evidence kept private, distinct
+worktrees and one shared notebook writer. The result is a single combined
+draft for review, without merge authority. The next scientific decision
+is actual Stage B authorization on the exact private 205-record manifest
+and provenance, trusted authentication and explicit workbook byte/hash/XML
+versus selected-value access approval. Exp6 and Exp8 remain protected,
+and the Exp5 fixed evaluator remains excluded from numeric decoding.
+
+**Local verification commands.** From the repository root, run:
+
+```bash
+python3 literature/review-001/scripts/verify_public_package.py
+python3 -m unittest discover -s tests -p test_literature_public_package.py -v
+python3 -m unittest discover -s tests -p test_research_notebook_gate.py -v
+git diff --check
+```
+
+The verifier checked 23 manifest entries and the immutable report. Six
+literature-verifier and 15 notebook-gate tests passed. The comparison
+against the staging tree confirmed 26 literature paths, preserved the
+historical bytes and bibliographic and claim evidence files, and verified
+all observed counts. Compared byte prefixes with merged main and the
+local continuity draft. Used the existing checks as software verification,
+with no new scientific runs.
+
+Staged whitespace verification passed for the documentation and tests
+outside `literature/` and for the public-copy changes relative to the
+reviewed staging tree. The default full staged check flagged inherited
+CSV CRLF line endings and Markdown hard breaks in four byte-identical
+archive files. Those bytes and checksums were preserved. Staged
+disclosure checks found neither the removed literal identifier nor
+the private-only locators.

@@ -1,0 +1,737 @@
+{
+  "audit_date_utc": "2026-12-04T04:02:00Z",
+  "audited_report": "literature_review_001.md",
+  "report_preserved_unchanged": true,
+  "total_references": 52,
+  "dois_verified_against_api_outputs": 52,
+  "orphan_citations_in_report": 0,
+  "oa_fulltexts_downloaded_locally": 13,
+  "original_report_claimed_fulltext_count": 14,
+  "critical_coauthor_mismatch_count": 8,
+  "minor_author_omission_or_order_count": 6,
+  "empty_abstract_api_count": 5,
+  "arxiv_doi_conference_count": 2,
+  "independent_human_verification_status": "pending_chatgpt_and_researcher_review",
+  "records": [
+    {
+      "ref_id": "R1",
+      "doi": "10.1016/j.aca.2026.346141",
+      "doi_present_in_api": true,
+      "doi_present_in_report": true,
+      "api_authors": "Hu HT; Li XM; Jiang WC; Ni C; He YY; Zhang GQ; Yu H; Hou ZB",
+      "original_report_sec10_authors": "Hu HT, Li XM, Jiang WC, Ni C, He YY, Zhang GQ, Yu H, Hou ZB",
+      "oa_fulltext_downloaded_locally": false,
+      "original_report_claimed_fulltext": false,
+      "abstract_available_in_api": true,
+      "audit_flags": [],
+      "independent_human_verification": "pending"
+    },
+    {
+      "ref_id": "R2",
+      "doi": "10.1002/anie.202521236",
+      "doi_present_in_api": true,
+      "doi_present_in_report": true,
+      "api_authors": "Dong CC; Yang WQ; Hao Y; Hussain S; Wang Y; Tian XM; Liu XY; Xu QF et al.",
+      "original_report_sec10_authors": "Dong CC, Yang WQ, Hao Y, Hussain S, Wang Y, Tian XM, Liu XY, Xu QF et al.",
+      "oa_fulltext_downloaded_locally": false,
+      "original_report_claimed_fulltext": false,
+      "abstract_available_in_api": true,
+      "audit_flags": [],
+      "independent_human_verification": "pending"
+    },
+    {
+      "ref_id": "R3",
+      "doi": "10.1021/acs.analchem.5c05915",
+      "doi_present_in_api": true,
+      "doi_present_in_report": true,
+      "api_authors": "Xu M; Yu Z; Wu D; Lao S; Sheng E; Tang D",
+      "original_report_sec10_authors": "Xu M, Yu Z, Wu D, Lao S, Sheng E, Tang D",
+      "oa_fulltext_downloaded_locally": false,
+      "original_report_claimed_fulltext": false,
+      "abstract_available_in_api": true,
+      "audit_flags": [],
+      "independent_human_verification": "pending"
+    },
+    {
+      "ref_id": "R4",
+      "doi": "10.1002/anie.202501245",
+      "doi_present_in_api": true,
+      "doi_present_in_report": true,
+      "api_authors": "Yang YD; Zhang Q; Jin X; Chau CV; Yang J; Henkelman G; Chi X; Gong HY et al.",
+      "original_report_sec10_authors": "Yang YD, Zhang Q, Jin X, Chau CV, Yang J, Henkelman G, Chi X, Gong HY et al.",
+      "oa_fulltext_downloaded_locally": false,
+      "original_report_claimed_fulltext": false,
+      "abstract_available_in_api": true,
+      "audit_flags": [],
+      "independent_human_verification": "pending"
+    },
+    {
+      "ref_id": "R5",
+      "doi": "10.1021/acs.analchem.5c04619",
+      "doi_present_in_api": true,
+      "doi_present_in_report": true,
+      "api_authors": "Wang H; Han Y; Tian S; Wang M; Wang S",
+      "original_report_sec10_authors": "Wang H, Han Y, Tian S, Wang M, Wang S",
+      "oa_fulltext_downloaded_locally": false,
+      "original_report_claimed_fulltext": false,
+      "abstract_available_in_api": true,
+      "audit_flags": [],
+      "independent_human_verification": "pending"
+    },
+    {
+      "ref_id": "R6",
+      "doi": "10.1021/acs.analchem.6c03162",
+      "doi_present_in_api": true,
+      "doi_present_in_report": true,
+      "api_authors": "Du H; Zhang S; Hao D; Li S; Guo C; Wang L",
+      "original_report_sec10_authors": "Du H, Zhang S, Hao D, Li S, Guo C, Wang L",
+      "oa_fulltext_downloaded_locally": false,
+      "original_report_claimed_fulltext": false,
+      "abstract_available_in_api": true,
+      "audit_flags": [],
+      "independent_human_verification": "pending"
+    },
+    {
+      "ref_id": "R7",
+      "doi": "10.1016/j.aca.2025.344680",
+      "doi_present_in_api": true,
+      "doi_present_in_report": true,
+      "api_authors": "Zha J; Liu F; Ma M; Zhou Y; Shen Y; Sun L; Su J; Hu C et al.",
+      "original_report_sec10_authors": "Zha J, Liu F, Ma M, Zhou Y, Shen Y, Sun L, Su J, Hu C et al.",
+      "oa_fulltext_downloaded_locally": false,
+      "original_report_claimed_fulltext": false,
+      "abstract_available_in_api": true,
+      "audit_flags": [],
+      "independent_human_verification": "pending"
+    },
+    {
+      "ref_id": "R8",
+      "doi": "10.1021/acsami.1c15528",
+      "doi_present_in_api": true,
+      "doi_present_in_report": true,
+      "api_authors": "Chen B; Yang Z; Qu X; Zheng S; Yin D; Fu H",
+      "original_report_sec10_authors": "Chen B, Yang Z, Qu X, Zheng S, Yin D, Fu H",
+      "oa_fulltext_downloaded_locally": false,
+      "original_report_claimed_fulltext": false,
+      "abstract_available_in_api": true,
+      "audit_flags": [],
+      "independent_human_verification": "pending"
+    },
+    {
+      "ref_id": "R9",
+      "doi": "10.1021/acs.est.5c10183",
+      "doi_present_in_api": true,
+      "doi_present_in_report": true,
+      "api_authors": "Chuntao Wang; Kushal Biswas; Sangmin Jeong; Anila Bello; Dhimiter Bello; Michael B. Ross",
+      "original_report_sec10_authors": "Wang C, Biswas K, Jeong S, Bello A, Bello D, Ross MB",
+      "oa_fulltext_downloaded_locally": false,
+      "original_report_claimed_fulltext": false,
+      "abstract_available_in_api": true,
+      "audit_flags": [],
+      "independent_human_verification": "pending"
+    },
+    {
+      "ref_id": "R10",
+      "doi": "10.1016/j.jenvman.2022.114655",
+      "doi_present_in_api": true,
+      "doi_present_in_report": true,
+      "api_authors": "Garg S; Kumar P; Greene GW; Mishra V; Avisar D; Sharma RS; Dumée LF",
+      "original_report_sec10_authors": "Garg S, Kumar P, Greene GW, Mishra V, Avisar D, Sharma RS, Dumée LF",
+      "oa_fulltext_downloaded_locally": false,
+      "original_report_claimed_fulltext": false,
+      "abstract_available_in_api": true,
+      "audit_flags": [],
+      "independent_human_verification": "pending"
+    },
+    {
+      "ref_id": "R11",
+      "doi": "10.1039/d5ra05615b",
+      "doi_present_in_api": true,
+      "doi_present_in_report": true,
+      "api_authors": "Sultana E; Mamun MSA",
+      "original_report_sec10_authors": "Sultana E, Mamun MSA",
+      "oa_fulltext_downloaded_locally": false,
+      "original_report_claimed_fulltext": false,
+      "abstract_available_in_api": true,
+      "audit_flags": [],
+      "independent_human_verification": "pending"
+    },
+    {
+      "ref_id": "R12",
+      "doi": "10.1186/s13065-026-01784-3",
+      "doi_present_in_api": true,
+      "doi_present_in_report": true,
+      "api_authors": "Algmaal SE, Boltia SA, El Saharty YS, Ghoniem NS.",
+      "original_report_sec10_authors": "Algmaal SE, Darwish HW, Naguib IA, El-Houssini OM, Abd Elrahman MK, Yehia AM",
+      "oa_fulltext_downloaded_locally": true,
+      "original_report_claimed_fulltext": true,
+      "abstract_available_in_api": true,
+      "audit_flags": [
+        "CRITICAL_COAUTHOR_MISMATCH_IN_ORIGINAL_REPORT"
+      ],
+      "independent_human_verification": "pending"
+    },
+    {
+      "ref_id": "R13",
+      "doi": "10.1186/s13065-024-01339-4",
+      "doi_present_in_api": true,
+      "doi_present_in_report": true,
+      "api_authors": "Ahmed Emad F. Abbas; Nahla A. Abdelshafi; Mohammed Gamal; Michael K. Halim; Basmat Amal M. Said; Ibrahim Ahmed Naguib; Mohmeed M. A. Mansour; Samir M. Morshedy et al.",
+      "original_report_sec10_authors": "Abbas AEF, Gamal M, Naguib IA, Alqahtani A, Abdelaleem EA, Abdelrahman MM, El-Kosasy AM",
+      "oa_fulltext_downloaded_locally": true,
+      "original_report_claimed_fulltext": true,
+      "abstract_available_in_api": true,
+      "audit_flags": [
+        "CRITICAL_COAUTHOR_MISMATCH_IN_ORIGINAL_REPORT"
+      ],
+      "independent_human_verification": "pending"
+    },
+    {
+      "ref_id": "R14",
+      "doi": "10.1186/s13065-023-01095-x",
+      "doi_present_in_api": true,
+      "doi_present_in_report": true,
+      "api_authors": "Mona A. Abdel Rahman; Mohamed R. Elghobashy; Hala E. Zaazaa; Sally S. El‐Mosallamy",
+      "original_report_sec10_authors": "Abdel Rahman MA, El-Gindy A, Hassan WS, El-Henawee MM",
+      "oa_fulltext_downloaded_locally": true,
+      "original_report_claimed_fulltext": true,
+      "abstract_available_in_api": true,
+      "audit_flags": [
+        "CRITICAL_COAUTHOR_MISMATCH_IN_ORIGINAL_REPORT"
+      ],
+      "independent_human_verification": "pending"
+    },
+    {
+      "ref_id": "R15",
+      "doi": "10.38212/2224-6614.1275",
+      "doi_present_in_api": true,
+      "doi_present_in_report": true,
+      "api_authors": "Erdal Dіnç; Nazangül Ünal; Zehra Ceren Ertekіn",
+      "original_report_sec10_authors": "Dinç E, Ertekin ZC, Ünal N",
+      "oa_fulltext_downloaded_locally": true,
+      "original_report_claimed_fulltext": true,
+      "abstract_available_in_api": true,
+      "audit_flags": [
+        "MINOR_AUTHOR_OMISSION_OR_ORDER_IN_ORIGINAL_REPORT"
+      ],
+      "independent_human_verification": "pending"
+    },
+    {
+      "ref_id": "R16",
+      "doi": "10.1016/j.aca.2009.10.001",
+      "doi_present_in_api": true,
+      "doi_present_in_report": true,
+      "api_authors": "Natalia E. Llamas; Mariano Garrido; María S. Di Nezio; Beatriz Susana Fernández Band",
+      "original_report_sec10_authors": "Llamas NE, Garrido M, Di Nezio MS, Fernández Band BS",
+      "oa_fulltext_downloaded_locally": false,
+      "original_report_claimed_fulltext": false,
+      "abstract_available_in_api": false,
+      "audit_flags": [
+        "EMPTY_ABSTRACT_IN_API_JSON"
+      ],
+      "independent_human_verification": "pending"
+    },
+    {
+      "ref_id": "R17",
+      "doi": "10.1002/cem.2875",
+      "doi_present_in_api": true,
+      "doi_present_in_report": true,
+      "api_authors": "Alejandro César Olivieri; Romá Tauler",
+      "original_report_sec10_authors": "Olivieri AC",
+      "oa_fulltext_downloaded_locally": false,
+      "original_report_claimed_fulltext": false,
+      "abstract_available_in_api": true,
+      "audit_flags": [
+        "MINOR_AUTHOR_OMISSION_OR_ORDER_IN_ORIGINAL_REPORT"
+      ],
+      "independent_human_verification": "pending"
+    },
+    {
+      "ref_id": "R18",
+      "doi": "10.1002/bit.27894",
+      "doi_present_in_api": true,
+      "doi_present_in_report": true,
+      "api_authors": "Laura Rolinger; Matthias Rüdt; Jürgen J. Hubbuch",
+      "original_report_sec10_authors": "Rolinger L, Rüdt M, Hubbuch JJ",
+      "oa_fulltext_downloaded_locally": false,
+      "original_report_claimed_fulltext": false,
+      "abstract_available_in_api": true,
+      "audit_flags": [],
+      "independent_human_verification": "pending"
+    },
+    {
+      "ref_id": "R19",
+      "doi": "10.3390/jimaging11050159",
+      "doi_present_in_api": true,
+      "doi_present_in_report": true,
+      "api_authors": "Jingwei Li; Iqbal Muhammad Tauqeer; Zhiyu Shao; Haidong Yu",
+      "original_report_sec10_authors": "Li J, Tauqeer IM, Shao Z, Yu H",
+      "oa_fulltext_downloaded_locally": false,
+      "original_report_claimed_fulltext": false,
+      "abstract_available_in_api": true,
+      "audit_flags": [],
+      "independent_human_verification": "pending"
+    },
+    {
+      "ref_id": "R20",
+      "doi": "10.1021/acs.iecr.9b06706",
+      "doi_present_in_api": true,
+      "doi_present_in_report": true,
+      "api_authors": "Amanda M. Lines; Gabriel B. Hall; Sergey I. Sinkov; Tatiana G. Levitskaia; Neal B. Gallagher; Gregg J. Lumetta; Samuel A. Bryan",
+      "original_report_sec10_authors": "Lines AM, Hall GB, Sinkov SI, Levitskaia TG, Gallagher NB, Lumetta GJ, Bryan SA",
+      "oa_fulltext_downloaded_locally": false,
+      "original_report_claimed_fulltext": false,
+      "abstract_available_in_api": true,
+      "audit_flags": [],
+      "independent_human_verification": "pending"
+    },
+    {
+      "ref_id": "R21",
+      "doi": "10.1016/j.wasman.2026.115988",
+      "doi_present_in_api": true,
+      "doi_present_in_report": true,
+      "api_authors": "Edward Ren Kai Neo; Sophia Hui Yu Lee; Farain Efran Lau; Felicia Mei Ling Tan; Deng Xinying; Shuyun Chng",
+      "original_report_sec10_authors": "Neo ERK, Lee SHY, Lau FE, Tan FML, Xinying D, Chng S",
+      "oa_fulltext_downloaded_locally": false,
+      "original_report_claimed_fulltext": false,
+      "abstract_available_in_api": true,
+      "audit_flags": [],
+      "independent_human_verification": "pending"
+    },
+    {
+      "ref_id": "R22",
+      "doi": "10.1021/ac00023a016",
+      "doi_present_in_api": true,
+      "doi_present_in_report": true,
+      "api_authors": "Yongdong Wang; David J. Veltkamp; Bruce R. Kowalski",
+      "original_report_sec10_authors": "Wang Y, Veltkamp DJ, Kowalski BR",
+      "oa_fulltext_downloaded_locally": false,
+      "original_report_claimed_fulltext": false,
+      "abstract_available_in_api": false,
+      "audit_flags": [
+        "EMPTY_ABSTRACT_IN_API_JSON"
+      ],
+      "independent_human_verification": "pending"
+    },
+    {
+      "ref_id": "R23",
+      "doi": "10.1016/s0169-7439(03)00051-0",
+      "doi_present_in_api": true,
+      "doi_present_in_report": true,
+      "api_authors": "Jean‐Michel Roger; Fabien Chauchard; Véronique Bellon Maurel",
+      "original_report_sec10_authors": "Roger JM, Chauchard F, Bellon-Maurel V",
+      "oa_fulltext_downloaded_locally": false,
+      "original_report_claimed_fulltext": false,
+      "abstract_available_in_api": false,
+      "audit_flags": [
+        "EMPTY_ABSTRACT_IN_API_JSON"
+      ],
+      "independent_human_verification": "pending"
+    },
+    {
+      "ref_id": "R24",
+      "doi": "10.1016/j.chemolab.2020.103975",
+      "doi_present_in_api": true,
+      "doi_present_in_report": true,
+      "api_authors": "Jean‐Michel Roger; Alessandra Biancolillo; Federico Marini",
+      "original_report_sec10_authors": "Roger JM, Biancolillo A, Marini F",
+      "oa_fulltext_downloaded_locally": false,
+      "original_report_claimed_fulltext": false,
+      "abstract_available_in_api": false,
+      "audit_flags": [
+        "EMPTY_ABSTRACT_IN_API_JSON"
+      ],
+      "independent_human_verification": "pending"
+    },
+    {
+      "ref_id": "R25",
+      "doi": "10.3390/molecules24071289",
+      "doi_present_in_api": true,
+      "doi_present_in_report": true,
+      "api_authors": "Yuhui Zhao; Jinlong Yu; Peng Shan; Ziheng Zhao; Xueying Jiang; Shuli Gao",
+      "original_report_sec10_authors": "Zhao Y, Wang H, Li Z, Zhang L",
+      "oa_fulltext_downloaded_locally": true,
+      "original_report_claimed_fulltext": true,
+      "abstract_available_in_api": true,
+      "audit_flags": [
+        "CRITICAL_COAUTHOR_MISMATCH_IN_ORIGINAL_REPORT"
+      ],
+      "independent_human_verification": "pending"
+    },
+    {
+      "ref_id": "R26",
+      "doi": "10.1002/eng2.12230",
+      "doi_present_in_api": true,
+      "doi_present_in_report": true,
+      "api_authors": "Laure P tillot; Fiona Pewny; Martin Wolf; Célia Sanchez; Fabrice Thomas; Johan Sarrazin; Katharina Fauland; Hermann W. D. Katinger et al.",
+      "original_report_sec10_authors": "Tillot LP, Pewny F, Wolf M, Sanchez C, Thomas F, Sarrazin J, Fauland K, Katinger HWD et al.",
+      "oa_fulltext_downloaded_locally": false,
+      "original_report_claimed_fulltext": false,
+      "abstract_available_in_api": true,
+      "audit_flags": [],
+      "independent_human_verification": "pending"
+    },
+    {
+      "ref_id": "R27",
+      "doi": "10.3390/s26196110",
+      "doi_present_in_api": true,
+      "doi_present_in_report": true,
+      "api_authors": "Serva L, Calore A, Segato S, Ferrari V, Rungchang S, Berzaghi P, Cozzi G.",
+      "original_report_sec10_authors": "Serva L, Magrin L, Andrighetto I, Marchesini G",
+      "oa_fulltext_downloaded_locally": true,
+      "original_report_claimed_fulltext": true,
+      "abstract_available_in_api": true,
+      "audit_flags": [
+        "CRITICAL_COAUTHOR_MISMATCH_IN_ORIGINAL_REPORT"
+      ],
+      "independent_human_verification": "pending"
+    },
+    {
+      "ref_id": "R28",
+      "doi": "10.1002/cem.3319",
+      "doi_present_in_api": true,
+      "doi_present_in_report": true,
+      "api_authors": "Ramin Nikzad‐Langerodi; Florian Sobieczky",
+      "original_report_sec10_authors": "Nikzad-Langerodi R, Sobieczky F",
+      "oa_fulltext_downloaded_locally": false,
+      "original_report_claimed_fulltext": false,
+      "abstract_available_in_api": true,
+      "audit_flags": [],
+      "independent_human_verification": "pending"
+    },
+    {
+      "ref_id": "R29",
+      "doi": "10.1016/j.talanta.2021.122461",
+      "doi_present_in_api": true,
+      "doi_present_in_report": true,
+      "api_authors": "Puneet Mishra; Ramin Nikzad‐Langerodi",
+      "original_report_sec10_authors": "Mishra P, Nikzad-Langerodi R",
+      "oa_fulltext_downloaded_locally": false,
+      "original_report_claimed_fulltext": false,
+      "abstract_available_in_api": true,
+      "audit_flags": [],
+      "independent_human_verification": "pending"
+    },
+    {
+      "ref_id": "R30",
+      "doi": "10.1016/j.infrared.2021.103863",
+      "doi_present_in_api": true,
+      "doi_present_in_report": true,
+      "api_authors": "Puneet Mishra; Dário Passos",
+      "original_report_sec10_authors": "Mishra P, Passos D",
+      "oa_fulltext_downloaded_locally": false,
+      "original_report_claimed_fulltext": false,
+      "abstract_available_in_api": true,
+      "audit_flags": [],
+      "independent_human_verification": "pending"
+    },
+    {
+      "ref_id": "R31",
+      "doi": "10.3390/s25134008",
+      "doi_present_in_api": true,
+      "doi_present_in_report": true,
+      "api_authors": "Chen J, Ling J, Lei N, Li L.",
+      "original_report_sec10_authors": "Chen J, Zhang W, Liu S, Li Y",
+      "oa_fulltext_downloaded_locally": true,
+      "original_report_claimed_fulltext": true,
+      "abstract_available_in_api": true,
+      "audit_flags": [
+        "CRITICAL_COAUTHOR_MISMATCH_IN_ORIGINAL_REPORT"
+      ],
+      "independent_human_verification": "pending"
+    },
+    {
+      "ref_id": "R32",
+      "doi": "10.1007/s00449-026-03394-8",
+      "doi_present_in_api": true,
+      "doi_present_in_report": true,
+      "api_authors": "Hüpfl B, Umprecht A, Kozma B, Ettinger P, Spadiut O.",
+      "original_report_sec10_authors": "Hüpfl B / Mikulasek B, et al.",
+      "oa_fulltext_downloaded_locally": true,
+      "original_report_claimed_fulltext": true,
+      "abstract_available_in_api": true,
+      "audit_flags": [
+        "MINOR_AUTHOR_OMISSION_OR_ORDER_IN_ORIGINAL_REPORT"
+      ],
+      "independent_human_verification": "pending"
+    },
+    {
+      "ref_id": "R33",
+      "doi": "10.1177/0003702817736064",
+      "doi_present_in_api": true,
+      "doi_present_in_report": true,
+      "api_authors": "Jerome Workman",
+      "original_report_sec10_authors": "Workman J",
+      "oa_fulltext_downloaded_locally": false,
+      "original_report_claimed_fulltext": false,
+      "abstract_available_in_api": true,
+      "audit_flags": [],
+      "independent_human_verification": "pending"
+    },
+    {
+      "ref_id": "R34",
+      "doi": "10.1016/0731-7085(91)80188-f",
+      "doi_present_in_api": true,
+      "doi_present_in_report": true,
+      "api_authors": "Harald A. Martens; Edward W. Stark",
+      "original_report_sec10_authors": "Martens HA, Stark EW",
+      "oa_fulltext_downloaded_locally": false,
+      "original_report_claimed_fulltext": false,
+      "abstract_available_in_api": false,
+      "audit_flags": [
+        "EMPTY_ABSTRACT_IN_API_JSON"
+      ],
+      "independent_human_verification": "pending"
+    },
+    {
+      "ref_id": "R35",
+      "doi": "10.3390/molecules27061900",
+      "doi_present_in_api": true,
+      "doi_present_in_report": true,
+      "api_authors": "Johanne Heitmann Solheim; Boris Zimmermann; Valeria Tafintseva; Simona Dzurendová; Volha Shapaval; Achim Köhler",
+      "original_report_sec10_authors": "Solheim JH, Gentsch L, Kohler A",
+      "oa_fulltext_downloaded_locally": true,
+      "original_report_claimed_fulltext": true,
+      "abstract_available_in_api": true,
+      "audit_flags": [
+        "CRITICAL_COAUTHOR_MISMATCH_IN_ORIGINAL_REPORT"
+      ],
+      "independent_human_verification": "pending"
+    },
+    {
+      "ref_id": "R36",
+      "doi": "10.1002/jrs.5520",
+      "doi_present_in_api": true,
+      "doi_present_in_report": true,
+      "api_authors": "Joakim Skogholt; Kristian Hovde Liland; Ulf Geir Indahl",
+      "original_report_sec10_authors": "Skogholt J, Liland KH, Indahl UG",
+      "oa_fulltext_downloaded_locally": false,
+      "original_report_claimed_fulltext": false,
+      "abstract_available_in_api": true,
+      "audit_flags": [],
+      "independent_human_verification": "pending"
+    },
+    {
+      "ref_id": "R37",
+      "doi": "10.1002/cem.1291",
+      "doi_present_in_api": true,
+      "doi_present_in_report": true,
+      "api_authors": "Paman Gujral; Michael Amrhein; Barry M. Wise; Dominique Bonvin",
+      "original_report_sec10_authors": "Gujral P, Amrhein M, Wise BM, Bonvin D",
+      "oa_fulltext_downloaded_locally": false,
+      "original_report_claimed_fulltext": false,
+      "abstract_available_in_api": true,
+      "audit_flags": [],
+      "independent_human_verification": "pending"
+    },
+    {
+      "ref_id": "R38",
+      "doi": "10.3390/s18113869",
+      "doi_present_in_api": true,
+      "doi_present_in_report": true,
+      "api_authors": "Kristen Sloan Veum; Paul A. Parker; Kenneth A. Sudduth; Scott H. Holan",
+      "original_report_sec10_authors": "Veum KS, Parker PA, Sudduth KA, Holan SH",
+      "oa_fulltext_downloaded_locally": false,
+      "original_report_claimed_fulltext": true,
+      "abstract_available_in_api": true,
+      "audit_flags": [
+        "EVIDENCE_DEPTH_TAG_MISMATCH_IN_ORIGINAL_REPORT"
+      ],
+      "independent_human_verification": "pending"
+    },
+    {
+      "ref_id": "R39",
+      "doi": "10.3390/s24113556",
+      "doi_present_in_api": true,
+      "doi_present_in_report": true,
+      "api_authors": "Konrad Metzger; Frank Liebisch; Juan Manuel Herrera; Thomas Guillaume; Luca Bragazza",
+      "original_report_sec10_authors": "Metzger K, Zhang W, et al.",
+      "oa_fulltext_downloaded_locally": true,
+      "original_report_claimed_fulltext": true,
+      "abstract_available_in_api": true,
+      "audit_flags": [
+        "CRITICAL_COAUTHOR_MISMATCH_IN_ORIGINAL_REPORT"
+      ],
+      "independent_human_verification": "pending"
+    },
+    {
+      "ref_id": "R40",
+      "doi": "10.3390/s25227055",
+      "doi_present_in_api": true,
+      "doi_present_in_report": true,
+      "api_authors": "Penzel S, Mayer T, Borsdorf H, Rudolph M, Kanoun O.",
+      "original_report_sec10_authors": "Penzel S, et al.",
+      "oa_fulltext_downloaded_locally": true,
+      "original_report_claimed_fulltext": true,
+      "abstract_available_in_api": true,
+      "audit_flags": [
+        "MINOR_AUTHOR_OMISSION_OR_ORDER_IN_ORIGINAL_REPORT"
+      ],
+      "independent_human_verification": "pending"
+    },
+    {
+      "ref_id": "R41",
+      "doi": "10.1016/j.talanta.2026.130337",
+      "doi_present_in_api": true,
+      "doi_present_in_report": true,
+      "api_authors": "Gema Guedes de la Cruz; Tecla Duran Fort; Luis Fernández; Paula Morago; Clarence Jim Rengel; Josep Gumà; Santiago Marco; Antonio Pardo",
+      "original_report_sec10_authors": "Guedes de la Cruz G, Duran Fort T, Fernández L, Morago P, Rengel CJ, Gumà J, Marco S, Pardo A",
+      "oa_fulltext_downloaded_locally": false,
+      "original_report_claimed_fulltext": false,
+      "abstract_available_in_api": true,
+      "audit_flags": [],
+      "independent_human_verification": "pending"
+    },
+    {
+      "ref_id": "R42",
+      "doi": "10.1109/wacv45572.2020.9093390",
+      "doi_present_in_api": true,
+      "doi_present_in_report": true,
+      "api_authors": "Jong-Chyi Su; Yi–Hsuan Tsai; Kihyuk Sohn; Buyu Liu; Subhransu Maji; Manmohan Krishna Chandraker",
+      "original_report_sec10_authors": "Su JC, Tsai YH, Sohn K, Liu B, Maji S, Chandraker MK",
+      "oa_fulltext_downloaded_locally": false,
+      "original_report_claimed_fulltext": false,
+      "abstract_available_in_api": true,
+      "audit_flags": [],
+      "independent_human_verification": "pending"
+    },
+    {
+      "ref_id": "R43",
+      "doi": "10.1109/iccv48922.2021.00839",
+      "doi_present_in_api": true,
+      "doi_present_in_report": true,
+      "api_authors": "Viraj Prabhu; Arjun Chandrasekaran; Kate Saenko; Judy Hoffman",
+      "original_report_sec10_authors": "Prabhu V, Chandrasekaran A, Saenko K, Hoffman J",
+      "oa_fulltext_downloaded_locally": false,
+      "original_report_claimed_fulltext": false,
+      "abstract_available_in_api": true,
+      "audit_flags": [],
+      "independent_human_verification": "pending"
+    },
+    {
+      "ref_id": "R44",
+      "doi": "10.1609/aaai.v36i8.20850",
+      "doi_present_in_api": true,
+      "doi_present_in_report": true,
+      "api_authors": "Binhui Xie; Longhui Yuan; Shuang Li; Chi Harold Liu; Xinjing Cheng; Guoren Wang",
+      "original_report_sec10_authors": "Xie B, Yuan L, Li S, Liu CH, Cheng X, Wang G",
+      "oa_fulltext_downloaded_locally": false,
+      "original_report_claimed_fulltext": false,
+      "abstract_available_in_api": true,
+      "audit_flags": [],
+      "independent_human_verification": "pending"
+    },
+    {
+      "ref_id": "R45",
+      "doi": "10.48550/arxiv.2302.13824",
+      "doi_present_in_api": true,
+      "doi_present_in_report": true,
+      "api_authors": "Mixue Xie; Shuang Li; Rui Zhang; Chi Harold Liu",
+      "original_report_sec10_authors": "Xie M, Li S, Zhang R, Liu CH",
+      "oa_fulltext_downloaded_locally": false,
+      "original_report_claimed_fulltext": false,
+      "abstract_available_in_api": true,
+      "audit_flags": [
+        "ARXIV_DOI_FOR_PEER_REVIEWED_CONFERENCE_PAPER"
+      ],
+      "independent_human_verification": "pending"
+    },
+    {
+      "ref_id": "R46",
+      "doi": "10.1609/aaai.v29i1.9609",
+      "doi_present_in_api": true,
+      "doi_present_in_report": true,
+      "api_authors": "Anqi Liu; Lev Reyzin; Brian D. Ziebart",
+      "original_report_sec10_authors": "Liu A, Reyzin L, Ziebart BD",
+      "oa_fulltext_downloaded_locally": false,
+      "original_report_claimed_fulltext": false,
+      "abstract_available_in_api": true,
+      "audit_flags": [],
+      "independent_human_verification": "pending"
+    },
+    {
+      "ref_id": "R47",
+      "doi": "10.48550/arxiv.2210.02442",
+      "doi_present_in_api": true,
+      "doi_present_in_report": true,
+      "api_authors": "Liangyu Chen; Yutong Bai; Siyu Huang; Yongyi Lu; Bihan Wen; Alan Yuille; Zongwei Zhou",
+      "original_report_sec10_authors": "Chen L, Bai Y, Huang S, Lu Y, Wen B, Yuille A, Zhou Z",
+      "oa_fulltext_downloaded_locally": false,
+      "original_report_claimed_fulltext": false,
+      "abstract_available_in_api": true,
+      "audit_flags": [
+        "ARXIV_DOI_FOR_PEER_REVIEWED_CONFERENCE_PAPER"
+      ],
+      "independent_human_verification": "pending"
+    },
+    {
+      "ref_id": "R48",
+      "doi": "10.52202/079017-2009",
+      "doi_present_in_api": true,
+      "doi_present_in_report": true,
+      "api_authors": "Thorben Werner; Johannes Burchert; Maximilian Stubbemann; Lars Schmidt-Thieme",
+      "original_report_sec10_authors": "Werner T, Burchert J, Stubbemann M, Schmidt-Thieme L",
+      "oa_fulltext_downloaded_locally": false,
+      "original_report_claimed_fulltext": false,
+      "abstract_available_in_api": true,
+      "audit_flags": [],
+      "independent_human_verification": "pending"
+    },
+    {
+      "ref_id": "R49",
+      "doi": "10.1109/tsmcc.2012.2220963",
+      "doi_present_in_api": true,
+      "doi_present_in_report": true,
+      "api_authors": "Abhisek Ukil; Jakob Bernasconi",
+      "original_report_sec10_authors": "Ukil A, Bernasconi J",
+      "oa_fulltext_downloaded_locally": false,
+      "original_report_claimed_fulltext": false,
+      "abstract_available_in_api": true,
+      "audit_flags": [],
+      "independent_human_verification": "pending"
+    },
+    {
+      "ref_id": "R50",
+      "doi": "10.3390/drones6030073",
+      "doi_present_in_api": true,
+      "doi_present_in_report": true,
+      "api_authors": "Marston H. D. Franceschini; Rolf Becker; Florian Wichern; Lammert Kooistra",
+      "original_report_sec10_authors": "Franceschini MHD, Becker R, Wichern F, Kooistra L",
+      "oa_fulltext_downloaded_locally": false,
+      "original_report_claimed_fulltext": false,
+      "abstract_available_in_api": true,
+      "audit_flags": [],
+      "independent_human_verification": "pending"
+    },
+    {
+      "ref_id": "R51",
+      "doi": "10.1007/s00449-026-03402-x",
+      "doi_present_in_api": true,
+      "doi_present_in_report": true,
+      "api_authors": "Terrance Wilms; Fabian Schwenke; Rudibert King; Steffi Knorn",
+      "original_report_sec10_authors": "Wilms T, et al.",
+      "oa_fulltext_downloaded_locally": true,
+      "original_report_claimed_fulltext": true,
+      "abstract_available_in_api": true,
+      "audit_flags": [
+        "MINOR_AUTHOR_OMISSION_OR_ORDER_IN_ORIGINAL_REPORT"
+      ],
+      "independent_human_verification": "pending"
+    },
+    {
+      "ref_id": "R52",
+      "doi": "10.1021/acssensors.4c02211",
+      "doi_present_in_api": true,
+      "doi_present_in_report": true,
+      "api_authors": "Hunter B. Andrews; Luke R. Sadergaski",
+      "original_report_sec10_authors": "Andrews HB, et al.",
+      "oa_fulltext_downloaded_locally": true,
+      "original_report_claimed_fulltext": true,
+      "abstract_available_in_api": true,
+      "audit_flags": [
+        "MINOR_AUTHOR_OMISSION_OR_ORDER_IN_ORIGINAL_REPORT"
+      ],
+      "independent_human_verification": "pending"
+    }
+  ]
+}

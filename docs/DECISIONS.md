@@ -275,3 +275,43 @@ Researcher approved extending D-024 progressive context loading: coordinator rec
 ## D-030 — 2026-12-05 Stage A acceptance and merge authorization
 
 Researcher accepts the bounded Stage A metadata audit and follow-up with the limitations in Entries 056, 060–062 and ChatGPT review 6200948884, and authorizes merging PR #51 after successful checks. Plan-supported missing zeros are not execution-confirmed labels; QC roles, unresolved All6 claims and absent verified blank matching remain unchanged. The proposed 205-record Stage B scope and descriptive protocol are not authorization to access spectra. Open a separate Codex task for a synthetic-tested execution/authorization boundary and a separate Antigravity task for primary-source literature verification in the private archive. Private PR #1 remains unmerged. Preserve original records, protected evaluation roles, Exp8 lock and deferred Issue #48. No training, raw access, experiments, simulation, label/role/split changes or Stage B execution approved. Entry 062 / Handoff 060.
+
+## D-031 — 2026-12-06 Proposed canonical repository governance for shareable research
+
+The Researcher requested one canonical public repository for shareable
+research work by both agents and delegated this proposal under
+[Issue #56](https://github.com/batuzunoglu/scientific-experiment-selection/issues/56).
+Keep public-safe literature packages under `literature/`, with distinct
+paths for each review, alongside the existing software and research
+documentation. Prepare each package on a scoped branch and use one
+documentation/integration draft PR after disclosure review and explicit
+publication approval. Keep restricted data, original archival
+provenance, any unredacted historical report and other sensitive material
+in the private archive. Public records link only non-sensitive
+provenance and retain the distinctions between historical, corrected,
+reviewed and unresolved evidence. Keeping public-safe literature in a
+separate public repository would split manuscript traceability. Publishing
+the complete private archive would exceed the disclosure boundary.
+
+D-028–030 still apply. Codex is the single public notebook writer for
+Issue #56. Antigravity prepares only the literature package in an
+isolated worktree and hands it off for disclosure review without editing
+the shared records. ChatGPT and the Researcher review the public-safe
+artifact and decide separately on scientific claims, publication and
+any merge. This is a proposed governance record. It grants no approval
+for private archive merger, literature disclosure or accepted claims,
+Stage B access, changes to roles or labels, modeling or Exp8 access.
+[Entry 068](RESEARCH_LAB_NOTEBOOK.md#entry-068--2026-12-06--stage-b-software-acceptance-and-issue-56-continuity)
+records evidence and the review gate.
+
+### D-031 approval and integration checkpoint — 2026-12-06
+
+The Researcher approved public integration subject to the scoped disclosure
+corrections in the [Issue #56 integration brief](https://github.com/batuzunoglu/scientific-experiment-selection/issues/56#issuecomment-7467077072).
+Adopt the unified-repository workflow above for shareable materials and
+retain the controlled private archive. Codex owns this combined draft and
+remains its single notebook writer. This approval covers the corrected
+literature package and accompanying documentation for draft review.
+Independent claim acceptance, private archive merger, Stage B access and
+execution, and public PR merge remain separate decisions. Entry 069 and
+Handoff 067 record the exact staging scope, transformations and evidence.

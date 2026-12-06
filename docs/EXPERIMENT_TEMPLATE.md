@@ -326,3 +326,18 @@ hosted verification under the
 The original strict suite remains downstream of the exact preflight.
 Keep the tested PR head and record the observed hosted runtime, per-role
 matches and test outcome at review.
+
+## Run record — Issue #55 bounded hosted verification (2026-12-05)
+
+- **Question and evidence kind.** Check exact synthetic input compatibility
+  on the actual hosted runner and observe the existing strict suite.
+- **Authority.** Issue #55 comment 7451368026. One attempt under draft PR
+  #54 head `bee4e61`. Entry 066 and prior investigation are preserved.
+- **Commands and evidence.** [Hosted result and log provenance](ABLATION_RUNTIME_ASSESSMENT.md#hosted-result--attempt-1-at-bee4e61).
+  Fixed archived seeds 101–105 and three role hashes per scenario.
+- **Observed.** Run 47607809173 attempt 1 matched all 285 hashes with
+  NumPy float64 `exp` reporting AVX512_SKX. The strict suite ran 210 tests
+  with zero failures and two optional plotting skips. All checks passed.
+- **Gate.** Review local Entry 067 and Issue #55 handoff. The single
+  runner's success does not guarantee future hardware availability.
+  The tested PR remains draft and no additional CI run was triggered.
