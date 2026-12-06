@@ -969,3 +969,65 @@ and performing one hosted validation. The added generation-only step
 checks all 285 role fingerprints before the original strict suite. The
 pinned release and software versions do not imply a fixed hosted CPU.
 No merging, reruns or further research execution are authorized.
+
+## Checkpoint 065 — 2026-12-05 — Issue #55 hosted verification at review
+
+Codex · [Draft PR #54](https://github.com/batuzunoglu/scientific-experiment-selection/pull/54)
+at `bee4e61` · [Hosted attempt 1](https://github.com/batuzunoglu/scientific-experiment-selection/actions/runs/47607809173/attempts/1).
+Entry 066 and the preflight are integrated. The hosted preflight matched
+285/285 across all 95 existing scenarios, with measured AVX512_SKX.
+The existing strict suite exercised 210 tests, with two optional
+plotting skips and zero failures. All three PR checks passed. This
+single-run result and log provenance are recorded in local Entry 067
+and the [hosted result](ABLATION_RUNTIME_ASSESSMENT.md#hosted-result--attempt-1-at-bee4e61).
+The local follow-up preserves the verified PR head and avoids a second
+hosted run. ChatGPT and the Researcher next review the observed-runtime
+evidence and future runner limitations. No merge or Stage B execution.
+
+[Public-safe Issue #55 review handoff](https://github.com/batuzunoglu/scientific-experiment-selection/issues/55#issuecomment-7451476236).
+
+## Checkpoint 066 — 2026-12-06 — Issue #56 documentation at disclosure-review gate
+
+Codex is the sole public documentation writer on a local branch from
+`86e9225`, with ChatGPT and the Researcher reviewing. The Researcher
+authorized PR #54 integration. Main and Issues #53/#55 closures were
+verified. Restored the exact text of Entry 067 and Handoff 065 from the
+prior session writes and retained the original hosted result and run
+record. The recovered preflight JSON matches its recorded checksum.
+The log records 285/285 matches in 95 scenarios, measured AVX512_SKX,
+210 tests with two optional skips, and all checks passing. This is the
+bounded software preparation result for one hosted runtime. See
+[Entry 068](RESEARCH_LAB_NOTEBOOK.md#entry-068--2026-12-06--stage-b-software-acceptance-and-issue-56-continuity)
+and the [recovery note](ABLATION_RUNTIME_ASSESSMENT.md#issue-56-evidence-recovery-and-merged-status).
+
+Proposed D-031 scopes public-safe literature and software to one
+canonical repository and keeps restricted provenance private. The
+private PR #1 structural review at `5cc04c0` does not approve
+literature disclosure or acceptance of claims. Antigravity prepares
+the public-safe package separately. ChatGPT and the Researcher review
+the staged package and the Researcher authorizes disclosure before
+Codex adds it and opens the single combined draft PR. This checkpoint
+is local. Stage B remains locked pending exact private manifest and
+provenance review, a real trusted verifier and approval of whole-workbook
+byte/hash/XML access versus selected numeric decoding. Protect Exp6,
+Exp8 and Exp5's fixed evaluator. No further runtime work or real
+archive preparation was performed.
+
+[Issue #56 documentation handoff](https://github.com/batuzunoglu/scientific-experiment-selection/issues/56#issuecomment-7467020240).
+
+## Checkpoint 067 — 2026-12-06 — Issue #56 combined draft at review
+
+Codex integrated the disclosure-corrected [Literature Review 001 package](../literature/review-001/README.md)
+and the local continuity records from merged main `86e9225` under
+[Issue #56](https://github.com/batuzunoglu/scientific-experiment-selection/issues/56#issuecomment-7467077072).
+The verified staging snapshot `b33c0d3` added only 26 literature files.
+The public draft retains the immutable historical report, separate
+corrections, verifier and exact checksums. Entries 067–068 and Handoffs
+065–066 retain the hosted evidence and its recovery limits. Entry 069
+and the D-031 approval checkpoint record the public integration and
+canonical workflow. The package records agent claim checks and structural
+review. Independent scientific acceptance remains pending.
+ChatGPT and the Researcher review the one combined draft. No merge is
+authorized. The next scientific decision is actual Stage B authorization
+under the exact private manifest, trusted verifier and explicit access
+model, with Exp6, Exp8 and the Exp5 fixed evaluator protected.

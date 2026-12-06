@@ -224,3 +224,95 @@ recorded after execution in Issue #55 and a separate append-only local
 follow-up to preserve the tested remote head. No second hosted attempt is
 authorized. A mismatch would leave the check failed and prompt review of
 a verified runner or a separately authorized canonical input artifact.
+
+## Hosted result — attempt 1 at bee4e61
+
+[Hosted run 47607809173, attempt 1](https://github.com/batuzunoglu/scientific-experiment-selection/actions/runs/47607809173/attempts/1)
+was the one pull-request run authorized by the final brief. The run
+metadata records head `bee4e61cb5529396dfafa49fe856323fb1c8c849`,
+event `pull_request`, one attempt and success. The preflight report
+matched **285/285 archived role hashes** across **95/95 scenarios**:
+source 95/95, acquisition 95/95, and evaluator 95/95. The retained
+JSON records no digest differences. Its expected digest map and
+generator/archive SHA-256 values agree with the local archived-reference
+run. The existing strict test and its diagnostic regression passed.
+The unchanged suite ran 210 tests in 72.456 s, with two optional
+plotting skips and zero failures. The fixed B-arm smoke check also
+passed, and the separate reporting and research-notebook checks passed.
+
+The runtime was Ubuntu 26.04 image `20261129.15.1`, x86-64 Linux Azure
+kernel 7.0.0-1020, glibc 2.43, Intel Xeon Platinum 8573C, family 6,
+model 207, stepping 2. CPython 3.12.16 was built with GCC 15.2.0.
+Its executable SHA-256 was
+`b41931ede07c48874a96d435155f3c1691cc5bf6e0d1104370c28ad8eb3f8532`.
+The hashed NumPy core extension matched the local candidate
+`e6241082eaab01d0f68b2b661522ecb9d5d2160915104df8b112cc161dfa18b4`.
+NumPy 2.2.6 directly reported AVX512_SKX for float64 `exp` via
+`numpy.lib.introspect.opt_func_info`. This was measured by the
+runtime API. Enabled features included AVX2, AVX512F, AVX512BW,
+AVX512CD, AVX512DQ, AVX512VL and AVX512_SKX. The scalar witness returned
+`0x1.60c9871cc961dp-8`. Dependency and thread settings matched the
+workflow pins. The logged OpenBLAS 0.3.29 and 0.3.28 and libgomp pools each
+reported one thread. CPU and numerical library architecture reports
+remain distinct observations.
+
+The completed job log was retained through
+`gh run view 47607809173 --repo batuzunoglu/scientific-experiment-selection --attempt 1 --log`.
+Run API metadata fixed the checked head and attempt number. The sandboxed
+metadata request initially failed with a network connection error.
+The approved network path succeeded. The extracted JSON was decoded
+from that log and checked row by row for 285 unique keys, reference
+digest equality, individual observed/expected equality and correct
+role totals. Exact file identities:
+
+| Evidence | SHA-256 |
+| --- | --- |
+| Full hosted synthetic-logistic log | `944f69662861d641769157c26fba083767f6d6cf54b8a7b2f8ae220dc76a1bb4` |
+| Exact preflight JSON extracted from the log | `e58dde9ba1bbda3c987e1d938fa7e222d2253385777602fdaabbe37f2b907d93` |
+
+This certifies input compatibility on the observed hosted runner and
+the result of the existing tests there. It does not certify every
+future runner behind the release label, the dispatch of historical
+failed runners, or exact checkpoint reproduction for all 95 scenarios.
+The original historical evidence and results remain intact. This
+observed-result follow-up is local and the public-safe evidence is
+reported in Issue #55 so draft PR #54 stays at the verified head with
+no additional CI attempt. The Researcher and ChatGPT own the review.
+
+## Issue #56 evidence recovery and merged status
+
+2026-12-06. The preceding hosted-result section is preserved verbatim
+from the prior session's original write. It records its prior local
+review state. The [Researcher's merge handoff](https://github.com/batuzunoglu/scientific-experiment-selection/issues/55#issuecomment-7451519952)
+and [review 6208374027](https://github.com/batuzunoglu/scientific-experiment-selection/pull/54#pullrequestreview-6208374027)
+establish the accepted software scope at merged main
+`86e922577d42314841d937effef46a77700d84a3`. The historical result
+remains one hosted observation. No Actions execution was triggered
+for recovery.
+
+The previous temporary checkout was absent. The run-level and job-level
+`gh run view --log` retrievals of run 47607809173 and job 145950326036
+both returned empty files. The successful read-only fallback was:
+
+```bash
+gh api repos/batuzunoglu/scientific-experiment-selection/actions/jobs/145950326036/logs > hosted-job-api.log
+git show 86e922577d42314841d937effef46a77700d84a3:docs/results/multi_scenario/summary.json
+```
+
+The downloaded job API log is 529,506 bytes, 7,797 lines, with SHA-256
+`630e88cb53d6dc2dedd3e1a450ee16bde95494129132ffdcb95fecf204cf8ecd`.
+It is a distinct format from the old CLI-decorated full log whose
+original checksum is recorded above. Those formatted bytes were
+not recovered. The verification script stripped timestamp prefixes
+from the job API log, decoded the preflight object, preserved its
+original JSON text and final newline, and compared the expected and
+actual `(regime, seed, role)` maps against the pinned archive summary.
+The first local extraction command had a Python syntax error and the
+corrected extractor completed. All 285 digest pairs matched. The
+extracted JSON SHA-256 is exactly
+`e58dde9ba1bbda3c987e1d938fa7e222d2253385777602fdaabbe37f2b907d93`,
+as in the original handoff. The recovered log verifies the reported
+dispatch, 210 tests, two skips and zero failures. The recovery log,
+extracted JSON, exact local verification script and hashes are retained
+in the local evidence directory outside the diff. No benchmark or
+preflight was rerun.

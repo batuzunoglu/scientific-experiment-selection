@@ -53,3 +53,18 @@ Researcher-confirmed operational continuation (D-028, Entry 058): Antigravity ma
 ## GitHub-first task delegation (D-029)
 
 The coordinator writes a single scoped, non-sensitive task brief in the relevant Issue or a linked versioned document before delegation. Include owner/reviewer, current PR/branch, targeted source sections, allowed inputs, exact deliverables, restrictions, approval status and stop gate. Link existing decisions and protocols instead of restating them. The latest relevant Issue comment points to the active brief; preserve superseded briefs as history. Give the researcher a short instruction such as: `Start the assigned task in Issue #50 at the linked brief. Fetch PR #51's current branch, follow AGENTS.md, load the targeted records, and stop at its review gate.` The task owner acknowledges the rules commit and scope, retrieves only relevant sections, and expands if evidence or conflicts require it. Do not use long duplicated chat prompts by default; if GitHub is unavailable, state the blocker and provide the minimum safe fallback. The researcher still initiates the task and controls approvals. Full notebook, decisions, reproducibility, failures and source evidence remain mandatory; token savings are a goal, not a measured outcome.
+
+## Canonical public research repository (D-031)
+
+Shareable software and disclosure-approved literature use distinct paths in
+this repository. The controlled private archive retains restricted data,
+unredacted originals when needed, and archival provenance. A literature
+owner stages only the scoped package in an isolated worktree. The reviewer
+checks the exact artifact, and the Researcher authorizes disclosure with
+any required corrections. The sole shared-notebook writer verifies the
+staging parent and scope, copies approved files without importing private
+history, records corrections in an append-only notebook entry, and opens
+one combined draft for review. Preserve original text or mark approved
+redactions, keep errata separate, and distinguish evidence depth, agent
+checks and independent scientific acceptance. Publication approval does not
+authorize measured-data access, modeling, Stage B execution, or merge.
