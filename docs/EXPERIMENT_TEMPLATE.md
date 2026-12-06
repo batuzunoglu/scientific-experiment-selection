@@ -250,3 +250,25 @@ pdftoppm -r 82 -png docs/figures/adaptive_ablation/metrics-and-tfa-by-regime.pdf
   manifest local. [Entry 060](RESEARCH_LAB_NOTEBOOK.md#entry-060--2026-12-05--stage-a-follow-up)
   records negative results and unresolved evidence. ChatGPT and Researcher
   review before separate commit/push or Stage B approval.
+
+## Run record — Issue #53 Stage B preparation (2026-12-05)
+
+- **Question and evidence kind.** Verify the proposed execution guard and frozen
+  descriptive diagnostics using fabricated software fixtures. No observed
+  laboratory result, new simulation or fitting.
+- **Authority and base.** Issue #53, D-030 and PR #51 review 6200948884.
+  Codex on local `feature/stage-b-qc-guard` from `9cefe63`.
+  Python 3.13.13, standard library and deterministic fixtures without seeds.
+- **Commands and scope.** The [implementation record](STAGE_B_QC_GUARD.md#verification-commands)
+  gives the targeted fixture, audit, reconciliation and notebook commands.
+  Fixtures exercise fabricated 205-record metadata and deliberately faulty
+  approvals, provenance, workbooks, paths and selected cells. Test metrics
+  use constant or linear fabricated arrays.
+- **Observed.** Twenty-five Stage B fixture, six audit parser, three reconciliation
+  and fifteen notebook workflow tests passed. See Entry 063 for
+  the initial missing implementation and the two failed checks exposed and
+  fixed during boundary testing. Historical ablation CI failed then passed
+  on rerun. No current benchmark recurrence was tested.
+- **Gate.** No actual archive or metadata access, real proof, new label or
+  exclusion, or change to role/split. Technical/scientific reviewer decisions
+  and real access approval remain pending. Exp8 remains locked.

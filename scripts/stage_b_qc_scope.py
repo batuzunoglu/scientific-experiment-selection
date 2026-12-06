@@ -102,60 +102,121 @@ def verify_frozen_manifest(frozen, regenerated):
     require(frozen == regenerated, "Frozen Stage B file and well membership changed.")
 
 
-def read_selected_workbook(book, wells):
-    """Synthetic-tested decoder proposal. Caller is responsible for separate access approval."""
+def _header_values(book, headers):
+    shared_member = "xl/sharedStrings.xml"
+    labels = {}
+    shared = {}
+    for well, header in headers.items():
+        kind = header.get("t")
+        require(header.find(NS + "f") is None and kind in {"s", "inlineStr", "str"},
+                "A selected well header has an unsupported type or formula.")
+        if kind == "inlineStr":
+            inline = header.findall(NS + "is")
+            require(len(inline) == 1 and header.find(NS + "v") is None, "Malformed inline well header.")
+            labels[well] = "".join(t.text or "" for t in inline[0].iter(NS + "t"))
+        else:
+            values = header.findall(NS + "v")
+            require(len(values) == 1 and values[0].text is not None and not len(values[0])
+                    and header.find(NS + "is") is None, "Malformed selected well header.")
+            value = values[0].text
+            if kind == "s":
+                require(re.fullmatch(r"[0-9]+", value), "Malformed shared well-header index.")
+                try:
+                    shared[well] = int(value)
+                except ValueError:
+                    raise AuditError("Malformed shared well-header index.") from None
+            else:
+                labels[well] = value
+
+    if shared:
+        require(book.namelist().count(shared_member) == 1, "Missing or duplicate shared well-header storage.")
+        requested = set(shared.values())
+        strings = {}
+        with book.open(shared_member) as stream:
+            parser = ET.iterparse(stream, events=("start", "end"))
+            _, root = next(parser)
+            require(root.tag == NS + "sst", "Malformed shared well-header storage.")
+            index = 0
+            for event, item in parser:
+                if event == "end" and item.tag == NS + "si":
+                    if index in requested:
+                        strings[index] = "".join(t.text or "" for t in item.iter(NS + "t"))
+                    item.clear()
+                    index += 1
+                    if strings.keys() == requested:
+                        break
+        require(strings.keys() == requested, "Selected well headers reference missing shared strings.")
+        labels.update({well: strings[index] for well, index in shared.items()})
+    require(all(well == label for well, label in labels.items()),
+            "A selected well header differs from historical routing.")
+
+
+def selected_payloads(book, wells):
+    """Preflight selected workbook structure and retain undecoded cell strings."""
     require(bool(wells) and set(wells) <= set(WELLS), "Invalid proposed well membership.")
     columns = {_column(i): well for i, well in enumerate(WELLS, 3) if well in wells}
+    names = Counter(book.namelist())
+    require(names["xl/workbook.xml"] == names["xl/_rels/workbook.xml.rels"] == 1,
+            "Missing or duplicate workbook routing metadata.")
     member = worksheet_members(book, ("Sheet1",))["Sheet1"]
+    require(names[member] == 1, "Missing or duplicate selected worksheet member.")
     root = ET.fromstring(book.read(member))
+    sheet_data = root.findall(NS + "sheetData")
+    require(root.tag == NS + "worksheet" and len(sheet_data) == 1, "Malformed selected worksheet.")
     selected = {}
-    for entry in root.iter(NS + "c"):
-        ref = re.fullmatch(r"([A-Z]+)([1-9][0-9]*)", entry.get("r", ""))
-        if not ref or ref[1] not in columns.keys() | {"A"}:
-            continue
-        column, row_text = ref.groups()
-        row = int(row_text)
-        if column == "A" and row == 1:
-            continue
-        require(row <= 177 and (column, row) not in selected, "Selected cell is duplicate or out of range.")
-        selected[column, row] = entry
+    allowed_columns = columns.keys() | {"A"}
+    for xml_row in sheet_data[0].findall(NS + "row"):
+        for entry in xml_row.findall(NS + "c"):
+            address = entry.get("r", "")
+            prefix = re.match(r"[A-Z]+", address)
+            if not prefix or prefix[0] not in allowed_columns:
+                continue
+            ref = re.fullmatch(r"([A-Z]+)([1-9][0-9]*)", address)
+            require(ref and ref[2] == xml_row.get("r"), "Malformed selected cell coordinate.")
+            column, row_text = ref.groups()
+            row = int(row_text)
+            if column == "A" and row == 1:
+                continue
+            require(row <= 177 and (column, row) not in selected, "Selected cell is duplicate or out of range.")
+            selected[column, row] = entry
 
-    headers = [selected.get((col, 1)) for col in columns]
-    require(all(header is not None for header in headers), "A selected well header is missing.")
-    header_strings = {}
-    ids = {int(header.findtext(NS + "v")) for header in headers if header.get("t") == "s"}
-    if ids:
-        with book.open("xl/sharedStrings.xml") as stream:
-            for index, (_, item) in enumerate(filter(lambda event: event[1].tag == NS + "si",
-                                                     ET.iterparse(stream, events=("end",)))):
-                if index in ids:
-                    header_strings[index] = "".join(t.text or "" for t in item.iter(NS + "t"))
-                item.clear()
-                if header_strings.keys() == ids:
-                    break
-        require(header_strings.keys() == ids, "Selected well headers reference missing shared strings.")
-    for header, well in zip(headers, columns.values()):
-        require(header.find(NS + "f") is None, "A selected well header contains a formula.")
-        label = header.findtext(NS + "v")
-        if header.get("t") == "s":
-            label = header_strings[int(label)]
-        elif header.get("t") == "inlineStr":
-            label = "".join(t.text or "" for t in header.iter(NS + "t"))
-        require(label == well, "A selected well header differs from historical routing.")
-
-    def numeric_vector(column):
-        vector = []
+    headers = {well: selected.get((col, 1)) for col, well in columns.items()}
+    require(all(header is not None for header in headers.values()), "A selected well header is missing.")
+    _header_values(book, headers)
+    payloads = {}
+    for col in ("A", *columns):
+        values = []
         for row in range(2, 178):
-            entry = selected.get((column, row))
+            entry = selected.get((col, row))
             require(entry is not None and entry.get("t") in (None, "n") and entry.find(NS + "f") is None,
                     "Missing or nonnumeric selected cell.")
-            try:
-                value = float(entry.findtext(NS + "v"))
-            except (TypeError, ValueError):
-                raise AuditError("A selected cell is not numeric.") from None
-            require(math.isfinite(value), "A selected value is not finite.")
-            vector.append(value)
-        return tuple(vector)
+            value = entry.findall(NS + "v")
+            require(len(value) == 1 and value[0].text is not None and not len(value[0]),
+                    "Missing or malformed selected numeric payload.")
+            values.append(value[0].text)
+        payloads[col] = values
+    return payloads["A"], {well: payloads[col] for col, well in columns.items()}
 
-    require(numeric_vector("A") == GRID, "The selected wavelength grid differs from the protocol.")
-    return {well: numeric_vector(col) for col, well in columns.items()}
+
+def _numeric_vector(values):
+    try:
+        vector = tuple(float(value) for value in values)
+    except (TypeError, ValueError):
+        raise AuditError("A selected cell is not numeric.") from None
+    require(all(math.isfinite(value) for value in vector), "A selected value is not finite.")
+    return vector
+
+
+def verify_selected_grid(values):
+    require(_numeric_vector(values) == GRID, "The selected wavelength grid differs from the protocol.")
+
+
+def decode_selected_wells(payloads):
+    return {well: _numeric_vector(values) for well, values in payloads.items()}
+
+
+def read_selected_workbook(book, wells):
+    """Decode a scoped worksheet; caller is responsible for access approval."""
+    grid, payloads = selected_payloads(book, wells)
+    verify_selected_grid(grid)
+    return decode_selected_wells(payloads)

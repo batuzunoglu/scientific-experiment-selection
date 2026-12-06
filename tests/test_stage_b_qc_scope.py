@@ -80,3 +80,45 @@ class ScopedWorkbookTests(unittest.TestCase):
         self.assertIsNone(scope.proposed_role(sample, set()))
         sample["master_composition_ppm"] = sample["master_composition_ppm"][:-1] + ',"PFNA":"2"}'
         self.assertEqual(scope.proposed_role(sample, set()), "complete mixture development")
+
+    def test_selected_structure_is_checked_before_any_numeric_conversion(self):
+        from unittest.mock import patch
+        from test_stage_b_qc_guard import workbook
+
+        selected = [{"well": "A1", "column": "C"}]
+        for problem in ("missing cell", "duplicate cell", "wrong header"):
+            fixture = BytesIO(workbook(selected, problem=problem))
+            with self.subTest(problem=problem), ZipFile(fixture) as book:
+                with patch.object(scope, "float", create=True, side_effect=AssertionError("premature decode")):
+                    with self.assertRaises(scope.AuditError):
+                        scope.read_selected_workbook(book, {"A1"})
+
+    def test_rejects_nonnumeric_header_typed_as_boolean_even_with_matching_text(self):
+        fixture = BytesIO()
+        selected_book(fixture)
+        with ZipFile(fixture) as original:
+            sheet = original.read("xl/worksheets/sheet1.xml")
+        header = b'<c r="C1" t="inlineStr"><is><t>A1</t></is></c>'
+        self.assertIn(header, sheet)
+        altered = BytesIO()
+        package(altered, {"Sheet1": sheet.decode().replace(
+            header.decode(), '<c r="C1" t="b"><v>A1</v></c>')})
+        with ZipFile(altered) as book, self.assertRaisesRegex(scope.AuditError, "header"):
+            scope.read_selected_workbook(book, {"A1"})
+
+    def test_decodes_only_the_referenced_shared_header(self):
+        fixture = BytesIO()
+        selected_book(fixture)
+        replacement = BytesIO()
+        with ZipFile(fixture) as source, ZipFile(replacement, "w") as target:
+            for name in source.namelist():
+                payload = source.read(name)
+                if name == "xl/worksheets/sheet1.xml":
+                    payload = payload.replace(b'<c r="C1" t="inlineStr"><is><t>A1</t></is></c>',
+                                              b'<c r="C1" t="s"><v>1</v></c>')
+                if name == "xl/sharedStrings.xml":
+                    payload = (b'<sst xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main">'
+                               b'<si><t>decoy text</t></si><si><t>A1</t></si></sst>')
+                target.writestr(name, payload)
+        with ZipFile(replacement) as book:
+            self.assertEqual(scope.read_selected_workbook(book, {"A1"}), {"A1": (0.125,) * 176})

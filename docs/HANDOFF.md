@@ -886,3 +886,32 @@ decision on Stage B. Exp8 remains locked and no merge is authorized.
 ## Checkpoint 060 — 2026-12-05 — Stage A acceptance and successor task handoff
 
 ChatGPT documentation owner · D-030 / Entry 062 · Researcher explicitly authorized Stage A acceptance and PR #51 merge after checks. Reviewed tracked evidence at `b671409` and three successful CI runs; private sources and local targeted runs not independently repeated. [Scientific/technical review](https://github.com/batuzunoglu/scientific-experiment-selection/pull/51#pullrequestreview-6200948884). Accept documentary findings only; 201 plan-supported zeros remain execution-unconfirmed, QC roles unchanged, 0/12 matched blanks. Next: verify this documentation head CI, integrate PR #51 preserving history, then open separate GitHub-first briefs for Codex synthetic-only Stage B wrapper and Antigravity public-literature primary-source verification in the private archive. Record actual merge and task links in Issue handoff. Private PR #1 remains open. Stage B raw access unapproved; Exp8 locked, Exp6 and Exp5 evaluator protected, no new models or experiments. No concurrent public notebook writers.
+
+## Checkpoint 061 — 2026-12-05 — Stage B guard at synthetic-only review
+
+Codex · [Issue #53](https://github.com/batuzunoglu/scientific-experiment-selection/issues/53) ·
+local `feature/stage-b-qc-guard` from `9cefe63`. The
+[implementation record](STAGE_B_QC_GUARD.md) and Entry 063 describe the
+default-deny authorization boundary, whole-workbook hashing versus selected
+numeric decoding, pinned scope/provenance and the frozen diagnostics. Added
+the guard and diagnostics, updated the worksheet preflight and extended
+synthetic fixture coverage. All 49 targeted tests passed, including 25
+Stage B, six audit, three reconciliation and fifteen notebook workflow tests.
+The reported historical ablation CI failure and successful rerun are
+preserved, with no benchmark rerun or change in this task. No real approval,
+private metadata or actual spectrum access. Next owner Researcher and
+ChatGPT for technical/scientific review. Local-only and uncommitted. The
+205-record scope needs separate raw-access and execution approval.
+
+## Checkpoint 062 — 2026-12-05 — Issue #53 integration for draft review
+
+Codex · [Integration brief](https://github.com/batuzunoglu/scientific-experiment-selection/issues/53#issuecomment-7450914330) ·
+`feature/stage-b-qc-guard` from `9cefe63`. The Researcher authorized publication
+of the guard, diagnostics, synthetic tests and records to a draft PR for
+review. [Entry 064](RESEARCH_LAB_NOTEBOOK.md#entry-064--2026-12-05--issue-53-integration-preflight-for-review)
+and the [implementation record](STAGE_B_QC_GUARD.md) document scope and
+provenance. All 49 targeted fixture and workflow tests passed locally.
+Historical PR #51 CI failure and rerun evidence remain recorded in Entry 063.
+The Researcher and ChatGPT review the authorization boundary and proposed
+diagnostics before any real access decision. Exp8 remains locked. Stage B
+execution and merge remain outside the authorized gate.

@@ -2205,3 +2205,127 @@ Exp8 access or Stage B execution. No merge is authorized.
 **Alternatives and rationale.** Keeping Stage A open until spectral execution would mix the accepted metadata audit with a new authorization and risk scope creep. Merge the completed bounded audit, preserving commit history, and assign the remaining authorization-wrapper work in a separate branch/Issue. Use fabricated fixtures only to prove that the execution boundary binds exact private manifest membership, archive root, file digest, worksheet and selected columns; fail closed before raw decoding on mismatches. Explicit researcher review must distinguish whole authorized workbook byte access/hash and XML traversal from selected-well numerical decoding, particularly for excluded evaluator columns. The proposed 205-record limit remains unapproved for execution. Literature verification in the private archive is separate from bibliography checking and cannot establish novelty by itself. Use separate owners/worktrees and no concurrent public notebook edits.
 
 **Actions and limits.** This documentation checkpoint records approval before merge, not a claim of completed merge. GitHub merge and successor Issue links will be recorded in PR/Issue handoffs after verification. No scientific test, source read, model fit, simulation or experiment performed in this checkpoint. Exp8 locked; Exp6 external-test and Exp5 fixed evaluator protected; no label, QC, role or split change; Issue #48 deferred. Stage B raw access and execution require a separate explicit researcher decision after technical review. D-030 records the integration decision.
+
+## Entry 063 — 2026-12-05 — Synthetic-only Stage B QC guard preparation
+
+**Question, authority and sources.** Can the proposed QC execution boundary
+fail closed before selected-well decoding and reproduce the frozen diagnostic
+definitions without accessing an actual archive? Issue #53 was assigned to
+Codex, with the Researcher and ChatGPT reviewing. The canonical rules and
+isolated local branch `feature/stage-b-qc-guard` start at fetched main
+`9cefe634df221850425caffa0961a9ba07342c88`. D-026 and D-030, Entries 056
+and 060–062, Handoff 060, and PR #51 review 6200948884 establish scientific
+limits, proposed denominators and access requirements. The Stage A report
+establishes the expected groups, pair counts and blank-evidence gap. No
+external scientific literature or actual private sources were used.
+
+**Alternatives and rationale.** Count-only equality permits same-count
+substitution. Exact-byte SHA-256 pins for the manifest and provenance instead
+bind membership, worksheet/columns, workbook path and digest references,
+reconciliation identity and each evidence-based match to the Researcher's
+claim. No configured authorizer or real proof is shipped. A separate trusted
+verifier must authenticate the versioned purpose, access model, approved root
+and pins. Source provenance includes reviewed Exp4 nominal group links because
+the Stage A manifest has no recipe vectors. Conditional blank links require
+references for formulation, lot, timing and preparation on both plates. The
+wrapper authenticates claims and does not adjudicate physical evidence.
+The current documented blank evidence remains 0/12.
+
+Using a lexical path check alone would follow symlinks. The boundary instead
+opens the absolute root and descendants with no-follow, descriptor-relative
+traversal, checks regular files and verifies all workbook digests before
+worksheet parsing. It parses the same immutable byte snapshots that were
+hashed. All selected workbook structures and wavelength grids are checked
+before any well is numerically decoded. Excluded column tags and values may
+exist in the whole workbook bytes and structural XML. Their numeric payloads
+are never extracted into arrays. This access distinction still needs separate
+researcher approval. Exp8 stays locked, Exp6 stays external-test, Exp5 fixed
+evaluation stays excluded and the 205-record scope is unapproved for real
+execution.
+
+**Frozen proposal and interpretation.** Reused the 176-point grid
+350–700 nm at 2 nm increments. Raw RMS compares all 176 values, the
+wavelength-wise median supplies each nominal group's center, signed
+trapezoidal area spans 350–700 nm in recorded absorbance units × nm,
+and the baseline summary averages the 26 channels at 650–700 nm. Use
+within-group technical-pair counts `C(n,2)`, equal weight per definable
+group median, and between-group expected denominators 45/18/12/6/253
+for the predeclared contrasts. The full and include-only diagnostics preserve
+review flags and compare jointly valid groups/pairs. Blank matched residuals
+compare the sample shift to the include-status reagent-blank median shift
+only on explicitly evidenced pairs. The same-pairs raw shift is a comparison
+control. The [implementation record](STAGE_B_QC_GUARD.md) specifies formulas,
+input schemas, assumptions and redaction. Technical replicates, reused
+group pairs and shared blanks do not supply independent observations.
+
+**Observed software verification.** Python 3.13.13 with the standard library.
+All test inputs are deterministic fabricated fixtures with no random seed.
+Initial targeted discovery failed on the missing guard/diagnostics modules.
+After the first implementation, two adversarial fixture cases showed that a
+boolean-typed header was accepted and a missing selected value was detected
+after wavelength decoding began. Hardened eligible header typing and separated
+structural preflight, grid checking and numeric well decoding. The final
+Stage B targeted command passed 25 tests, including malformed/missing/duplicate
+cells, wrong grid/digest, symlink and traversal denials, equivocal approvals and
+membership, synthetic positive shared-header support and negative blank evidence.
+The audit parser (6), reconciliation (3) and notebook workflow (15) tests
+also passed, giving 49 targeted tests. Whitespace, disclosure, exact changed
+paths and byte-prefix history checks passed. Exact commands and code scope
+are in the implementation record and run template.
+
+Historical run 47486852913 showed a failed synthetic-logistic first attempt
+and later success in GitHub run metadata. Issue #53 reports the failure was
+an intermittent ablation reproduction assertion. The filtered failed-log
+query did not recover the assertion text. No recurrence was tested locally
+because the broad fitting/benchmark suite was outside this assignment. The
+ablation assertion, benchmarks and CI workflows remain intact.
+
+**Files, limitations and next decision.** Added guard and diagnostics
+modules, two synthetic test modules and the implementation record. Updated
+the worksheet scope parser and its synthetic tests, and appended notebook,
+handoff, experiment run record and state/index updates. The verified
+properties are software fixture results only. Actual archive files,
+private metadata, the real manifest and real approvals were not opened,
+hashed or created. No real spectral result, preprocessing choice, exclusion,
+fit, simulation or experiment was produced. No code is committed or pushed.
+ChatGPT and the Researcher review the boundary and scientific diagnostics.
+Any public integration and any real execution require their separate gates.
+
+## Entry 064 — 2026-12-05 — Issue #53 integration preflight for review
+
+The Researcher authorized public-safe integration for review under
+[Issue #53 comment 7450914330](https://github.com/batuzunoglu/scientific-experiment-selection/issues/53#issuecomment-7450914330).
+Codex remains the writing owner on `feature/stage-b-qc-guard`, at canonical
+rules head `9cefe634df221850425caffa0961a9ba07342c88` before integration.
+Fetched main matched that base. ChatGPT and the Researcher own the technical
+and scientific review. This authorization follows the local-only checkpoint
+in Entry 063 and covers a feature-branch commit and draft PR for review.
+D-026 and D-030 still govern the data and scientific scope.
+
+Reviewed the complete proposed diff: the guard, two diagnostic/scope modules,
+three fabricated-fixture test modules and six documentation files. The approval
+boundary requires a trusted verifier, matching exact-byte pins and approved
+archive semantics. The code contains synthetic claims and fixtures only,
+with no real approval, keys, inputs, manifests, private paths or source digests.
+Selected-well decoding and the frozen descriptive metrics remain as recorded
+in Entry 063. The [implementation record](STAGE_B_QC_GUARD.md) lists the
+changed files, formulas, reference sources, limitations and runnable commands.
+Private literature and research records outside the scoped code worktree
+were not accessed.
+
+On Python 3.13.13 the four targeted commands passed 25 Stage B, six audit
+parser, three metadata reconciliation and fifteen notebook tests. The earlier
+failed fixture checks remain recorded in Entry 063. Historical PR #51
+synthetic-logistic CI run 47486852913 failed on its first attempt and passed
+on rerun. Issue #53 attributes the first failure to an intermittent ablation
+reproduction assertion. The failed-log query did not independently retrieve
+the assertion text. Integration performed no local ablation rerun or benchmark
+change. Existing CI remains in place. No scientific simulations, measurements,
+model fits, actual archive access, or Stage B execution took place during
+local integration checks.
+
+Publication is limited to public-safe code, fixtures and records. Preserve
+previous notebook, handoff, decisions and run-record bytes. The 205-record
+proposal and the whole-workbook access model still require explicit approval
+before real execution. Exp8 remains locked. Stop at ChatGPT and Researcher
+review. No merge authorization.
