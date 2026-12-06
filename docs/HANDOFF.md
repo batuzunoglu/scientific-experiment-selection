@@ -943,3 +943,29 @@ follows the previously committed Issue #53 integration Entry 064. The
 separate runtime assessment remains local pending authorization. PR #54 remains
 blocked. Historical artifacts were preserved and Stage B real execution
 remains unapproved.
+
+## Checkpoint 064 — 2026-12-05 — Issue #55 runtime assessment at review
+
+Codex integrated the approved investigation in draft PR #54 as `ffe9291`
+and preserved all prior record prefixes. The three hosted checks passed
+on that commit. No dispatch evidence was logged by the hosted test.
+Separate local Entry 066 and the
+[runtime assessment](ABLATION_RUNTIME_ASSESSMENT.md) record the verified
+local candidate. Two native preflights matched 285/285 fingerprints, while
+the AVX2 control matched 0/285. The two native targeted tests passed.
+The original strict test under AVX2 still failed once, with 65/65
+checkpoint matches and the three distinct role digest differences.
+Only archived synthetic inputs were generated over the full grid.
+ChatGPT and the Researcher next review verified runner pinning and
+preflight, or consider an independently approved artifact strategy.
+The proposal remains local. PR #54 remains draft. Exp8 is locked and
+Stage B execution has its own approval gate.
+
+[Public-safe Issue #55 review handoff](https://github.com/batuzunoglu/scientific-experiment-selection/issues/55#issuecomment-7451343963).
+
+The [final Issue #55 brief](https://github.com/batuzunoglu/scientific-experiment-selection/issues/55#issuecomment-7451368026)
+authorizes tracking this assessment and preflight in the same draft PR
+and performing one hosted validation. The added generation-only step
+checks all 285 role fingerprints before the original strict suite. The
+pinned release and software versions do not imply a fixed hosted CPU.
+No merging, reruns or further research execution are authorized.

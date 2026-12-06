@@ -298,3 +298,31 @@ pdftoppm -r 82 -png docs/figures/adaptive_ablation/metrics-and-tfa-by-regime.pdf
   PR #54. ChatGPT and the Researcher review the separate local runner
   assessment before any CI integration.
   Preserve historical bytes and exact comparison. No real execution approval.
+
+## Run record — Issue #55 candidate reproducibility runtime (2026-12-05)
+
+- **Question and evidence kind.** Exact input reproduction for the 95
+  existing synthetic Issue #41 scenarios. Generation only for the grid.
+  Existing strict `control`/101 checkpoint test as downstream control.
+- **Authority and provenance.** Issue #55 comment 7451221965, D-025,
+  D-030 and diagnostic integration `ffe9291` on draft PR #54. Frozen
+  archived file and generator SHA-256 verified. Seeds 101–105.
+- **Runnable record.** [Runtime assessment and exact commands](ABLATION_RUNTIME_ASSESSMENT.md#exact-commands-and-outcomes)
+  identify the fresh environment, exact software versions, installed
+  binaries, numerical settings and two NumPy float64 `exp` dispatch paths.
+- **Observed.** Native AVX512_SKX matched all 285 hashes in two independent
+  processes and passed both targeted tests. AVX2 failed the preflight with
+  all 285 mismatches and failed the unchanged target assertion with no
+  checkpoint field mismatch. Hosted checks passed on the investigation
+  commit, without full-grid preflight or recorded dispatch.
+- **Gate.** Local notebook Entry 066 and prototype only. Review the exact
+  runner proposal and remaining hosted uncertainty before CI integration.
+  Keep earlier results, same comparison rules, and separate approval
+  boundaries for fixture changes and real research execution.
+
+The final Issue #55 brief authorizes publication of this record and one
+hosted verification under the
+[bounded workflow integration](ABLATION_RUNTIME_ASSESSMENT.md#bounded-hosted-validation-integration).
+The original strict suite remains downstream of the exact preflight.
+Keep the tested PR head and record the observed hosted runtime, per-role
+matches and test outcome at review.

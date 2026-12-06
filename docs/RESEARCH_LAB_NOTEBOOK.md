@@ -2422,3 +2422,81 @@ Integration verification on the same pinned local interpreter exercised all
 probe commands reproduced the strict native pass and expected masked failure,
 and the four fresh traces yielded the same comparison output as the local
 investigation. No new benchmark grid was fitted.
+
+## Entry 066 — 2026-12-05 — Issue #55 canonical runtime assessment at review
+
+**Question, authority and provenance.** Can a provisioned local runtime
+generate the exact archived synthetic inputs for the complete exposed
+Issue #41 grid before strict reproduction tests? Under the Researcher's
+[Issue #55 delegation](https://github.com/batuzunoglu/scientific-experiment-selection/issues/55#issuecomment-7451221965),
+Codex integrated prior local causal diagnosis as Entry 065 in draft PR #54
+at `ffe9291bb82af7596fb009b3d505747c1c4268a1`. This subsequent assessment is
+local only. The same AGENTS.md rules at the pinned PR head apply. D-025
+and D-030, the generator and Issue #41 reference hashes in the ablation
+module, and Entry 065 constrain the comparison. The
+[runtime assessment](ABLATION_RUNTIME_ASSESSMENT.md) records exact commands,
+settings, interpreter and NumPy binary hashes, package/wheel metadata,
+observed runtime, primary technical documentation sources, positive and
+negative attempts, and alternatives. There was no external scientific
+literature or measured data.
+
+**Frozen comparison and alternatives.** Compare all three fingerprints
+for each of the existing 19 regimes and frozen seeds 101–105 using the
+existing generator, serialization and checksum-verified reference.
+The endpoint criterion is exact equality for every archived role hash.
+No fitting in the matrix preflight. The existing `control`/101 regression
+test is the downstream strict checkpoint control. A model name, package
+version or dispatch label alone cannot establish exact compatibility.
+The evaluated candidate is native dispatch in a fresh CPython 3.12.14
+Linux x86-64 environment with the existing five binary package version
+pins and one-thread settings. Disabling only the available features that
+selected AVX2 supplied the planned negative control.
+
+**Observed.** Native float64 NumPy `exp` reported AVX512_SKX. Two independent
+native processes had identical report bytes and matched 285/285 hashes
+across 95/95 scenarios. AVX2 matched 0/285 across 0/95 scenarios. The
+preflight fails on a mismatch and records the expected and observed
+digest for every role. Both targeted native tests passed. The original
+strict negative test still failed once under AVX2 with three role digest
+differences and zero checkpoint field differences among 65 comparisons.
+The initial absent-script check, exact masked mismatch, and network
+metadata retry are documented in the separate run record. The
+investigation commit's hosted checks were green on the first attempt.
+Hosted synthetic-logistic executed 210 tests with two skips. It did not
+run the prototype or identify NumPy CPU dispatch.
+
+**Decision and limits.** This verifies a local reference-matching runtime
+for archived inputs. No broad grid of trajectories was re-evaluated.
+A controlled compatible runner is a candidate for later workflow
+configuration, with verified interpreter/wheel artifacts, explicit
+numerical settings and exact preflight in the same environment as the
+required test. A canonical digest-verified input artifact or a separately
+reviewed portability check is an alternate path if hosting cannot
+reliably supply that runner. Hosted compatibility and the historical
+hosted root cause remain unverified. The local prototype and this entry
+await ChatGPT and Researcher review. No CI or scientific protocol change,
+reference regeneration, real data access, Exp8 access, Stage B execution
+or merge.
+
+**Authorized integration and hosted comparison.** In the final
+[Issue #55 brief](https://github.com/batuzunoglu/scientific-experiment-selection/issues/55#issuecomment-7451368026)
+the researcher authorized the preflight and Entry 066 integration into
+draft PR #54 plus one hosted validation attempt. Verified PR #54 at
+`ffe9291bb82af7596fb009b3d505747c1c4268a1` and main at
+`9cefe634df221850425caffa0961a9ba07342c88`. Entry 065 and all earlier
+notebook, handoff and run-record bytes remain intact. The only workflow
+change is in `.github/workflows/synthetic-logistic.yml`: pin Ubuntu release
+label, CPython 3.12.16, existing dependency versions from binary wheels
+and numerical settings, and require the generation-only exact preflight
+before the existing strict test. No unsupported CPU features are requested.
+The report records the observed CPU, actual NumPy dispatch when available,
+all role digest pairs and provenance. Local integration verification
+reproduced 285/285 with native AVX512_SKX and 0/285 with masked AVX2,
+with three digest differences and all 65 checkpoints still matching in
+the standalone negative test. Exact commands, the local workflow-parse
+correction and the difference between documented pins and runtime
+observations are in the runtime assessment. The one hosted attempt is
+separate from the prior local experiments and the prior successful
+run 47606921939. Review gate remains in force.
+The local full suite exercised 210 tests with zero failures and two
+optional plotting skips under the candidate numerical settings.
