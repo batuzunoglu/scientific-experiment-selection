@@ -2921,3 +2921,85 @@ check, targeted historical reads and accurate current state. Preserve Entry
 coequal individual-PFAS tasks using existing Issue #21 and LOGO infrastructure.
 Exact baseline protocol and measured access/fitting need one scoped approval.
 No new data disclosure or merge authorization inferred.
+
+## Entry 073 — 2026-12-08 — Exp3 coequal baseline approval and pre-fit freeze
+
+**Question and authority.** In charter Phase 1, compare the same historical
+2 × 2 preprocessing/feature design for six-class nominal identity and
+separate known-identity concentration regression. Absolute amplitude can
+carry concentration information, and neither area normalization nor
+Compact8 is presumed beneficial for either task. D-008/D-010/D-012,
+Entry 005 and the feasibility reassessment D-026/Entries 055–056 control.
+D-034/Entry 072 defer D-033 and return to these coequal objectives.
+The Researcher explicitly approved the exact [Issue #21 protocol](https://github.com/batuzunoglu/scientific-experiment-selection/issues/21#issuecomment-7533705431),
+one measured execution, and aggregate-only public reporting in existing
+draft PR #59. Codex owns this execution from reviewed head `49fba50`.
+ChatGPT and the Researcher review. Earlier binary and Stage B work and
+the remaining charter phases are preserved.
+
+**Pinned inputs and procedural scope.** Used the original local Phase A
+candidate metadata and the existing eligibility validator. It found
+70 primary candidates and 18 intact nominal groups. Compared the
+exact eligible records with the reviewed Exp3 source registration,
+matching well/column, condition, historical role/partition, source use
+and QC. Workbook digest references agreed across the Phase A metadata,
+reviewed registration and controlled archive checksum index. Preserve
+the two D-016 exclusions, the D-017 shared-solution grouping and false
+physical verification, preparation independence and source training
+authorization flags. D-020 governs provisional label use. The researcher
+approved this execution separately. The exact registered Exp3 path was
+present locally. The pre-fit metadata check did not read the workbook.
+The runner reuses descriptor-relative no-symlink reads and hashes the
+single approved workbook before Sheet1 structure and recorded
+350–700 nm, 2 nm grid verification, followed by numeric decoding of
+wavelength and exactly the 70 selected wells. No other workbook or
+protected evaluator is in scope. Exact hashes and host paths stay private.
+
+**Frozen design.** A Raw/Full, B Raw/Compact8, C Area/Full and D
+Area/Compact8 reuse the versioned implementation: 176 channels for
+Full, historical eight features for Compact8, and per-spectrum signed
+380–580 nm trapezoid normalization with the existing validity checks
+for C/D. Alternative arms remain separate, with no offset, blank
+subtraction or parameter search. D-019 uses the same existing 18
+deterministic LOGO folds for all arms and both tasks. With `N`
+training wells in `G` training groups, well weight is `N/(G*n_g)`.
+StandardScaler fits only on the weighted training rows. For identity,
+use all 17 groups and the pinned six-class multinomial L2 logistic
+model (`C=1`, lbfgs, `tol=1e-4`, `max_iter=5000`, intercept,
+`class_weight=None`, `random_state=0`, no warm start). Pool OOF
+predictions with one unit of total weight per held-out group. Primary
+balanced accuracy averages six class recalls. Also report macro-F1,
+recall, weighted confusion and condition accuracy. Uniform chance
+`1/6` is descriptive.
+
+For known-identity concentration each fold trains a weighted Ridge
+(`alpha=1`, SVD, intercept) only on the held-out analyte's other
+two conditions, with the same train-only scaler and a fold-local
+condition-weighted mean comparator. Primary MAE averages
+within-condition absolute errors over 18 conditions. RMSE is the square
+root of the mean of their mean squared errors. Signed error is
+prediction minus nominal ppm. Report species and level summaries,
+distinguishing 10 ppm interpolation from 5/20 ppm extrapolation.
+No clipping. This is a two-calibration-level exploratory comparison.
+There are 72 planned logistic and 72 Ridge fits. A failed arm/task is
+incomplete, with explicit error and fit coverage. No group is dropped
+for comparative scoring. No independent-well or overlapping-fold
+intervals, model selection or beyond-Exp3 claim.
+
+**Implementation and pre-run verification.** Added
+`scientific_experiment_selection/exp3_coequal.py`,
+`scripts/plot_exp3_coequal.py` and `tests/test_exp3_coequal.py`.
+Reused existing eligibility, scoped workbook reader, LOGO,
+representation implementation and numeric model settings. The first
+fabricated-fixture run failed because the new module was absent.
+After implementation, the seven focused tests passed, including
+exact roster rejections, group isolation, weighted scaler, pooled
+metrics, and invalid-arm handling. The existing eligibility (11),
+LOGO (14) and scoped worksheet (11) tests passed. The aggregate
+reporting command generated both figure families and source tables
+from fabricated fixture outputs. The interpreter was Python 3.12.14
+with the five exact logistic package pins and matplotlib 3.10.7.
+The measured command, full provenance and observed outcomes are
+recorded separately after execution. The implementation and numerical
+choices are frozen before the first measured fit. No external
+literature was consulted for this protocol execution.

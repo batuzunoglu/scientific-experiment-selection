@@ -375,3 +375,25 @@ Resume the original individual-PFAS baseline using existing grouping/LOGO and
 four representations; exact protocol and measured access/fit await one scoped
 researcher decision. No new execution, disclosure, protected-role change or merge
 authorized by this correction. [Audit review](https://github.com/batuzunoglu/scientific-experiment-selection/pull/59#pullrequestreview-6233402673).
+
+## D-035 — 2026-12-08 Approved Exp3 coequal measured baseline
+
+The Researcher explicitly approved the exact Issue #21 protocol in the
+launch, including one scoped measured run and public-safe aggregate
+reporting in draft PR #59. This is charter Phase 1 under D-008/D-010/D-012,
+with six-class identity classification and separate known-identity
+concentration regression. D-034 leaves the unexecuted D-033 proposal
+deferred. The Phase A eligibility roster and Stage B registration must
+agree exactly for the 70 Exp3 primary wells in 18 shared-solution groups.
+D-016/D-017/D-019/D-020 exclusions, labels, roles and provenance flags
+stand. Access covers only the one registered Exp3 workbook and its
+selected numeric data. Exp4–Exp8 and evaluators stay outside this run.
+
+Use the four unchanged A/B/C/D representations, 18 deterministic LOGO
+folds per arm/task, condition-equal fitting and fold-local weighted
+scaling. Use fixed multinomial Logistic Regression for identity and
+separate known-analyte Ridge with two training concentrations and a
+training-mean reference for concentration. Keep all outcomes and
+failures. The protocol grants no tuning, new transformations, public
+release of private artifacts, prospective validation, preprocessing
+selection or merge. [Approved protocol](https://github.com/batuzunoglu/scientific-experiment-selection/issues/21#issuecomment-7533705431)
