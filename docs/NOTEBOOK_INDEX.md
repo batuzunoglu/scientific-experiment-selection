@@ -2,7 +2,7 @@
 
 The full [Research Lab Notebook](RESEARCH_LAB_NOTEBOOK.md) remains the append-only source of truth. This navigation guide is intentionally short and is not a replacement for exact methods, approvals or findings.
 
-## Topic map (historical through Entry 069)
+## Topic map (historical through Entry 071)
 | Topic | Notebook entries | Decision / other source |
 | --- | --- | --- |
 | Research goals, two analytical tasks, raw controls, documentation rules | 001–006 | D-008, D-010–013; PROJECT_CHARTER.md |
@@ -37,6 +37,8 @@ The full [Research Lab Notebook](RESEARCH_LAB_NOTEBOOK.md) remains the append-on
 | Bounded hosted compatibility verification, preserved Issue #55 record | 067 | Run 47607809173 attempt 1; ABLATION_RUNTIME_ASSESSMENT.md; HANDOFF 065 |
 | Stage B software acceptance and proposed canonical repository governance | 068 | Issue #56; D-031 (proposed); HANDOFF 066 |
 | Public literature integration and canonical repository workflow | 069 | Issue #56; D-031 approval checkpoint; literature/INDEX.md; HANDOFF 067 |
+| Stage B preparation, procedural authorization, private archival completion | 070 | Issue #58; D-032; HANDOFF 068 |
+| Exp3 source-only binary representation proposal | 071 | Issue #58; D-033 (proposed); EXP3_SOURCE_ONLY_PREPROCESSING_PROPOSAL.md; HANDOFF 068 |
 
 The topic map need not duplicate every later entry. Use the live heading index below to locate newer entries, including any correction or superseding decision. Task owners may add a compact topic row when a new research milestone begins.
 

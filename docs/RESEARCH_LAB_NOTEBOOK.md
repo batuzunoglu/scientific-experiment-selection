@@ -2731,3 +2731,157 @@ CSV CRLF line endings and Markdown hard breaks in four byte-identical
 archive files. Those bytes and checksums were preserved. Staged
 disclosure checks found neither the removed literal identifier nor
 the private-only locators.
+
+## Entry 070 — 2026-12-07 — Stage B preparation, procedural authorization and private archival completion
+
+**Question, scope and authority.** This entry records the progression
+from preparation to completed private QC, then to a public-safe review
+record. The Researcher launched the
+[Issue #58 documentation milestone](https://github.com/batuzunoglu/scientific-experiment-selection/issues/58#issuecomment-7503044157).
+Codex is the sole documentation owner, with ChatGPT and the Researcher
+reviewing. Canonical rules and frozen code are at public main
+`39d88cc02768bcb0a7450fe935b8dd978e4359b1`. PR #57 merged and
+Issue #56 closed. The original Literature Review 001 and its separate
+verification records merged in the controlled literature archive.
+The public-safe version remains in public main. Archival and disclosure
+approval remain distinct from scientific claim acceptance.
+[Integration](https://github.com/batuzunoglu/scientific-experiment-selection/pull/57) ·
+[Controlled archival milestone](https://github.com/batuzunoglu/scientific-experiment-selection/issues/58#issuecomment-7467427537)
+
+**Preparation and exact scope.** Antigravity regenerated the Stage A
+proposal from the authorized metadata and prepared the private packet.
+Before any raw access, Codex verified packet checksums, independently
+regenerated the exact candidate and checked historical role, worksheet,
+QC and workbook registration metadata. This established byte equality
+to the reviewed candidate, with the original independent Stage A
+frozen bytes unavailable. The append-only private addendum distinguished
+the fixed Exp5 evaluator from separate All6 QC, within-group pair totals
+from between-group denominators, and the specific acquisition contrast
+to which the documentary blank support applies. It narrowed figures
+to the frozen returned aggregates. It implemented an offline verifier
+whose fixture tests exercised fail-closed OpenSSH rejection and a
+mocked success. Later Antigravity reported a real positive disposable
+OpenSSH fixture test under the then-applicable plan. No real researcher
+signature was created or claimed. The explicit Researcher decision
+approved the regenerated 205-record candidate, including 180 sample and
+25 blank records and retention of all four review flags. It approved
+full and include-only descriptive analysis, exactly four registered
+workbooks and aggregate-only figures. These counts specify the approved
+scope. The Researcher authorized whole-workbook bytes and hashing,
+structural XML including excluded-column structure/text, and numeric
+decoding only of the wavelength column and selected wells. Exp6 and
+Exp8 remained outside access, and both Exp5 excluded sets stayed
+outside numeric decoding.
+[Preparation handoff](https://github.com/batuzunoglu/scientific-experiment-selection/issues/58#issuecomment-7468665513) ·
+[Exact scope approval](https://github.com/batuzunoglu/scientific-experiment-selection/issues/58#issuecomment-7468863255)
+
+**Revision and execution.** D-032 records the Researcher-approved
+replacement of SSH signing with procedural approval for one run.
+Alternatives considered were the historical signed adapter and a
+minimal trusted procedural caller under recorded approval. The
+Researcher chose the latter to proceed directly with the science.
+Antigravity owned execution. The original signed path remains
+default-deny, and no always-true verifier or simulated signature was
+used on real inputs. The procedural runner depends on the trusted
+caller and researcher-recorded scope. It retains exact candidate
+digests and the validated read/diagnostic core, including path checks,
+no-follow descriptor-relative reads, all workbook checksums,
+worksheet/header/grid checks and selected decoding. It has no
+cryptographic approval authentication or OS sandbox guarantee. When
+the workbooks were absent from the metadata sparse checkout, the
+Researcher specifically approved retrieval of the four exact registered
+paths. Antigravity reported that the targeted fabricated tests passed,
+the scoped retrieval was used and the authorized QC ran once. The
+execution report, aggregate JSON/CSV, figure code and four aggregate
+figure families remain in the controlled archive. The exact invocation
+transcript was unavailable in the reviewed run record. No later model,
+threshold, relabeling, outlier decision or blank correction was approved.
+[Procedural authority](https://github.com/batuzunoglu/scientific-experiment-selection/issues/58#issuecomment-7470665917) ·
+[Exact retrieval authority](https://github.com/batuzunoglu/scientific-experiment-selection/issues/58#issuecomment-7470862511) ·
+[Execution handoff](https://github.com/batuzunoglu/scientific-experiment-selection/issues/58#issuecomment-7470941639)
+
+**Independent review, private errata and release boundary.** The
+independent reviewer verified aggregate/export consistency and reviewed
+the frozen scope and interpretation. The Researcher gave conditional
+private archival approval. Private result PR #3 merged into its reviewed
+private base. In this documentation task Codex verified the merged
+result-only scope and all 20 archived checksum entries using
+`sha256sum --check --strict --quiet SHA256SUMS` in the result directory.
+A first checksum attempt from the parent resolved paths incorrectly.
+From the result directory it passed. A read-only aggregate JSON check
+independently confirmed the two paired-change versus maximum
+interpretations, distinct group-median versus individual technical-pair
+spread, and undefined matched residual status. The private errata were
+appended without altering original results. They also clarify the
+validated recorded wavelength spacing and the distinction between
+reported environment/fixture commands and missing exact invocation.
+No measured workbook, raw array, evaluator, fixture suite, figure
+render or QC rerun was accessed or executed in this task. Preserved
+agent-reported checks and the earlier independent review are attributed
+as such. Min–max ranges are descriptive. Technical dependence,
+provisional chemistry and nominal matches limit interpretation. Raw
+RMS does not establish batch equivalence. Keep measured values,
+aggregate sources, figure files and restricted identifiers private.
+[Private archive status and disclosure gate](https://github.com/batuzunoglu/scientific-experiment-selection/issues/58#issuecomment-7470991240)
+
+**Publication record and next gate.** The archived figure families
+cover repeatability and review-flag sensitivity, raw nominal contrast
+distances, signed area and long-wavelength baseline summaries, and
+blank support. The Researcher targets Nature as an aspirational venue.
+Keep evidence as part of each substantive milestone: informative
+nonredundant figures, aggregate CSV/JSON, plotting code and versions,
+vector PDF and high-resolution PNG, English captions, units,
+denominators, correctly described spread or approved uncertainty,
+negative results and limitations. Figures from sensitive data stay
+private until separately disclosure-approved. The next scientific
+decision is the bounded proposal in Entry 071. No further QC or
+infrastructure work is authorized.
+
+## Entry 071 — 2026-12-07 — Proposed Exp3 source-only representation comparison
+
+**Question, evidence and alternatives.** Can a fixed tail-offset or
+historical area transform change held-out nominal TFA discrimination
+within Exp3 under the established binary learner? Reviewed private
+Stage B repeatability, contrast and scale diagnostics and their
+independent review. They motivate tests of additive offset and
+amplitude sensitivity, without demonstrating predictive benefit or
+external transfer. The baseline window and signed QC area are
+distinct summaries. D-012 and the versioned implementation define
+the historical 380–580 nm Area/Full normalizer. The per-spectrum
+650–700 nm offset is an original hypothesis proposed here. Raw/Full
+remains the fixed comparator and there is no supported matched-blank
+arm. Alternatives of a combined transform, fitted spectral
+references, or evaluator-based selection would obscure interpretation
+or expose the held-out data. No external literature search or new
+measured analysis was performed.
+
+**Protocol and rationale.** D-033 and the
+[complete proposal](EXP3_SOURCE_ONLY_PREPROCESSING_PROPOSAL.md) specify
+one Exp3 workbook, private source-only eligibility, 70 previously
+eligible provisional-label wells in 18 shared-solution groups,
+existing exclusions and verification before any data access or fit.
+The 18 folds hold out one whole condition each and use identical
+members across three Full-spectrum arms. The training-only weighted
+scaler and fixed L2 logistic classifier retain the binary benchmark
+configuration. Each training condition contributes the same weight.
+Pool out-of-fold correctness within condition and then within class
+before balanced accuracy. Keep paired changes, valid denominators,
+incomplete arms and non-improvement. Technical wells and overlapping
+fits do not furnish independent uncertainty estimates. A separately
+authorized prospective route uses documented independent preparations
+in new batches and a sealed evaluator. Later adaptive selection would
+use disjoint acquisition and evaluator preparations under matched
+budgets. Fixed Exp5 evaluator, Exp6 and Exp8 stay protected.
+Six-class identity, concentration, numerical RL, tool-using and
+RL-trained SLM and hybrid arms remain in the approved D-008 roadmap.
+
+**Status and verification.** This is a design record, before
+preregistration approval. No new measured sample access, estimator fit, score, transformation
+choice or prospective lab action was authorized or performed here. Review the exact manifest, decision
+rules and approval scope before proceeding. Publication evidence
+and stop criteria are specified in the proposal.
+
+Documentation verification used `git diff --check` and
+`env PYTHONDONTWRITEBYTECODE=1 python3 -m unittest discover -s tests -p test_research_notebook_gate.py -q`
+(15 tests passed). Checked scope, dated entry numbering, prior record
+byte prefixes, public disclosure exclusions and proposal links.

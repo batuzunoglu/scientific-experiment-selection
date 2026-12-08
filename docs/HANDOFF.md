@@ -1031,3 +1031,24 @@ ChatGPT and the Researcher review the one combined draft. No merge is
 authorized. The next scientific decision is actual Stage B authorization
 under the exact private manifest, trusted verifier and explicit access
 model, with Exp6, Exp8 and the Exp5 fixed evaluator protected.
+
+## Checkpoint 068 — 2026-12-07 — Stage B archived and Exp3 protocol at review
+
+Codex is the sole public documentation owner from `39d88cc` under
+[Issue #58](https://github.com/batuzunoglu/scientific-experiment-selection/issues/58#issuecomment-7503044157).
+PR #57 merged, Issue #56 closed and the earlier literature archive
+merge is recorded. D-032 and Entry 070 record exact scope approval,
+the procedural authorization revision, Antigravity's one reported
+run, the independent review and private archival merge. The private
+errata preserve original artifacts. Codex verified all 20 result
+checksums and the caption fields from the existing aggregates. The
+exact invocation transcript remains unavailable. Measured values
+and figures remain under disclosure review.
+
+Entry 071 and D-033 record the [Exp3-only protocol proposal](EXP3_SOURCE_ONLY_PREPROCESSING_PROPOSAL.md).
+ChatGPT and the Researcher next review the matched LOGO comparison,
+provisional inputs, and the separate prospective evaluation route
+and approval gates. No fitting, preprocessing choice, evaluator
+access, new data, or merge is authorized here. Exp6, Exp8 and the
+fixed Exp5 evaluator remain protected. Preserve the approved charter
+and the manuscript-ready publication evidence expectation.

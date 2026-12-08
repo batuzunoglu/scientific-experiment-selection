@@ -315,3 +315,46 @@ literature package and accompanying documentation for draft review.
 Independent claim acceptance, private archive merger, Stage B access and
 execution, and public PR merge remain separate decisions. Entry 069 and
 Handoff 067 record the exact staging scope, transformations and evidence.
+
+## D-032 — 2026-12-07 Issue #58 bounded procedural authorization for the completed Stage B run
+
+The Researcher approved the exact regenerated Stage B candidate and
+the explicit four-workbook access model. The archived Stage A copy
+was unavailable for a historical byte comparison. Authorization covered
+reading and hashing the complete approved workbook byte streams and
+traversing their structural XML, with numeric decoding limited to the
+wavelength column and the approved selected well cells. The four review
+flags, full and include-only reporting, frozen descriptive QC, and
+aggregate-only figures were preserved. Exp6 and Exp8 remained outside
+access, and the fixed Exp5 evaluator and separate All6 QC group remained
+excluded from numeric decoding. [Scientific and access approval](https://github.com/batuzunoglu/scientific-experiment-selection/issues/58#issuecomment-7468863255)
+
+The Researcher subsequently replaced the signing prerequisite for
+this run with explicit recorded approval and a trusted procedural
+caller. The caller retained exact manifest/provenance byte digests,
+path confinement, no-symlink descriptor-relative reads, workbook
+checksums, structure/header/grid checks and selected-cell decoding.
+The original signed path remains default-deny. Procedural approval
+depends on the trusted caller and recorded scope, with no issuer
+authentication or OS sandbox guarantee. Antigravity was the sole
+execution owner and used the separately authorized exact-file retrieval
+for one bounded run. This approval was used for that run. Scientifically
+reviewed use, public disclosure, and later access or fitting require
+their own decisions. [Procedural revision](https://github.com/batuzunoglu/scientific-experiment-selection/issues/58#issuecomment-7470665917) ·
+[Scoped retrieval](https://github.com/batuzunoglu/scientific-experiment-selection/issues/58#issuecomment-7470862511) ·
+[Private archival acceptance](https://github.com/batuzunoglu/scientific-experiment-selection/issues/58#issuecomment-7470991240)
+
+## D-033 — 2026-12-07 Proposed Exp3 source-only binary representation comparison
+
+For Researcher and ChatGPT review, compare the fixed condition-weighted
+Raw/Full binary TFA Logistic Regression with two predefined Full-spectrum
+alternatives under the existing shared-solution Exp3 LOGO split.
+The [proposal](EXP3_SOURCE_ONLY_PREPROCESSING_PROPOSAL.md) freezes the
+candidate arms, pooled condition-weighted scoring, eligibility and
+failure rules before any score is seen. Keep historical labels and
+roles, protected evaluators, and the approved D-008 roadmap. Review
+the exact private Exp3 manifest, access purpose, estimator protocol and
+fit authority before implementation or a measured run. Prospective
+independent preparations and any later adaptive selection each require
+separate approval. This is a proposed protocol, with no selected
+preprocessing, fitting or laboratory authorization.

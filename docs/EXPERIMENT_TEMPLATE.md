@@ -341,3 +341,25 @@ matches and test outcome at review.
 - **Gate.** Review local Entry 067 and Issue #55 handoff. The single
   runner's success does not guarantee future hardware availability.
   The tested PR remains draft and no additional CI run was triggered.
+
+## Run record — Issue #58 bounded Stage B QC and review continuity (2026-12-07)
+
+- **Evidence kind and provenance.** One completed measured descriptive
+  QC run by Antigravity, followed by conditional private archival
+  approval. Public guard/diagnostics `39d88cc`. Exact metadata and
+  measured results remain in the controlled private archive.
+- **Authority.** D-032 and the
+  [procedural approval](https://github.com/batuzunoglu/scientific-experiment-selection/issues/58#issuecomment-7470665917)
+  retained the exact approved scope and the validated read and
+  descriptive algorithms. The historical signature mechanism remains
+  preserved. No real signature was used.
+- **Commands and evidence.** Archived environment and fixture/plot
+  commands are recorded privately. The exact measured invocation
+  transcript was unavailable. Codex verified the existing archive
+  checksum manifest and read existing aggregate fields to prepare an
+  append-only caption/provenance erratum. No measured rerun, model
+  fitting or figure generation took place during this review.
+- **Status.** [Entry 070](RESEARCH_LAB_NOTEBOOK.md#entry-070--2026-12-07--stage-b-preparation-procedural-authorization-and-private-archival-completion)
+  records the scope, evidence limits and figure requirements. Public
+  results disclosure and the proposed next experiment are separate
+  decisions.
