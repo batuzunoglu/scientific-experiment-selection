@@ -3003,3 +3003,101 @@ The measured command, full provenance and observed outcomes are
 recorded separately after execution. The implementation and numerical
 choices are frozen before the first measured fit. No external
 literature was consulted for this protocol execution.
+
+
+## Entry 074 — 2026-12-08 — Observed Exp3 coequal baseline at scientific review
+
+**Question, alternatives and approval.** Would removing absorbance scale
+with area normalization or using Compact8 in place of Full change the
+descriptive results for six-class identity and separate known-identity
+concentration regression? The four arms retain the Raw/Full reference and
+cross preprocessing and representation under the same held-out conditions.
+Entry 073 details the design under D-008/D-010/D-012, D-016/017/019/020 and
+D-035. Code froze before fitting at `8eb0303ac8c78d15a8b1ece84a05b9cfe5273f03`.
+D-026 and Entries 055–056 support an exploratory within-Exp3 scope.
+Stage B Entry 070 supplies the source registration and workbook provenance.
+No external literature was used for this execution. The Researcher approved
+the exact protocol, one measured fit execution and this aggregate report.
+Codex executed the run. Researcher and ChatGPT review.
+[Issue #21 protocol](https://github.com/batuzunoglu/scientific-experiment-selection/issues/21#issuecomment-7533705431)
+
+**Run and provenance.** The measured invocation began at 22:59:53 UTC on
+2026-12-08 and exited 0. The runner verified the registered Exp3 workbook
+digest and workbook/grid contract, then decoded wavelength and the 70
+eligible numeric spectra. The eligible records matched the reviewed
+registration at exact well and column level. The 18 nominal shared-solution
+conditions, two primary exclusions and historical roles and provisional
+flags were carried forward. No other raw workbook or protected evaluator
+was accessed. Python 3.12.14 ran NumPy 2.2.6, SciPy 1.15.3, scikit-learn 1.7.2,
+joblib 1.5.2 and threadpoolctl 3.6.0. The numerical thread limit was 1.
+Logistic seed and process hash seed were 0. Ridge and the mean reference
+are deterministic in this protocol. Fully resolved arguments, input
+hashes, environment, exact fold assignments, fit diagnostics, detailed
+outputs and the checksum manifest are in the controlled data archive.
+The public command shape below substitutes the restricted values.
+
+```bash
+PYTHONDONTWRITEBYTECODE=1 PYTHONHASHSEED=0 OPENBLAS_NUM_THREADS=1 \
+OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 "$PYTHON" \
+  -m scientific_experiment_selection.exp3_coequal \
+  --archive "$EXP3_ARCHIVE" --candidate "$EXP3_CANDIDATE" \
+  --candidate-sha256 "$EXP3_CANDIDATE_SHA256" \
+  --registration "$EXP3_REGISTRATION" --registration-sha256 "$EXP3_REGISTRATION_SHA256" \
+  --workbook-sha256 "$EXP3_WORKBOOK_SHA256" --output "$PRIVATE_OUTPUT" --approved
+python -m scripts.plot_exp3_coequal \
+  docs/results/exp3-coequal-2026-12-08/aggregate.json "$REPORT_OUTPUT"
+```
+
+**Measured results.** All 72 logistic and 72 Ridge fits completed.
+Each arm/task scored 70 technical wells across 18 held-out conditions
+with no preprocessing or fit failures. The pooled metrics weight the
+18 conditions equally. The mean reference signed error is zero after
+pooling, with large opposite signed errors at the endpoints.
+
+| Representation | Identity balanced accuracy | Macro-F1 | Ridge MAE (ppm) | RMSE (ppm) | Signed error (ppm) |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| A Raw/Full | 0.069444 | 0.066349 | 2.102302 | 4.080258 | −0.368989 |
+| B Raw/Compact8 | 0.000000 | 0.000000 | 2.471044 | 3.322722 | −1.142737 |
+| C Area/Full | 0.236111 | 0.234657 | 1.778170 | 3.790065 | −0.030304 |
+| D Area/Compact8 | 0.000000 | 0.000000 | 3.064543 | 4.325795 | −1.654194 |
+| Fold-local mean | — | — | 8.333333 | 9.354143 | 0.000000 |
+
+Area/Full had the highest identity balanced accuracy and lowest
+concentration MAE, including at each nominal level. Both Compact8 arms
+made zero correct identity predictions. Raw/Compact8 had the lowest
+concentration RMSE. Every Ridge arm beat the training mean on pooled
+MAE and RMSE, had its largest level-specific MAE at 20 ppm and
+underpredicted 20 ppm on average. The 10 ppm folds interpolate and
+5/20 ppm folds extrapolate. [Figures, captions and numerical tables](EXP3_COEQUAL_BASELINE_RESULTS.md)
+
+**Verification and attempts.** Before measuring, the test for the missing
+runner failed as expected and all seven focused tests then passed on fabricated
+fixtures. The eligibility (11), LOGO (14) and scoped worksheet (11) tests and
+fabricated reporting smoke test passed. An independent post-run calculation
+checked exact validation and training membership, weight sums, one
+score per held-out well per arm/task, the confusion matrix, balanced accuracy,
+macro-F1, concentration metrics and mean reference using the 144 saved folds.
+It verified the four CSV table counts without opening the workbook or refitting.
+The initial `python -m unittest discover -s tests -q` process exited with status
+143 without test output. A verbose retry, `python -m unittest discover -s tests -v`
+under the same pinned environment and single-thread settings, passed all
+223 tests. The source of the first interruption was undetermined. No code or
+measured fit changed for the retry. After plot inspection, the reporting script
+adjusted the zero score markers and the concentration legend position.
+Replotting with matplotlib 3.10.7 reproduced all four source CSVs byte for byte.
+Both final one-page PDFs were rendered using `pdftoppm -png -singlefile
+-scale-to 1250` and visually checked. Both figure families include 300 dpi PNGs.
+The 15 notebook-gate tests also passed via
+`python3 -m unittest discover -s tests -p test_research_notebook_gate.py -q`.
+Public artifact checks matched the archived aggregate bytes and excluded
+private input locations, digests and per-well fields. A prefix check verified
+that prior notebook, decision, run, handoff and claims records were preserved.
+
+**Limitations and next decision.** Class recalls combine three conditions per
+species. Overlapping training folds and shared-solution replicates do not
+support independent-well or overlapping-fold confidence intervals. The uniform
+1/6 identity reference is descriptive. Concentration uses supplied nominal identity
+and two calibration levels per fold. Joint identification and quantification,
+independent-batch transfer and mixtures remain untested. The Researcher and
+ChatGPT review the observed results and claim limits in draft PR #59. Further
+measured work or merge requires separate approval.

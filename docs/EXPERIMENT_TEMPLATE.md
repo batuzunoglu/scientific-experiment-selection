@@ -363,3 +363,25 @@ matches and test outcome at review.
   records the scope, evidence limits and figure requirements. Public
   results disclosure and the proposed next experiment are separate
   decisions.
+
+
+## Run record — Exp3 coequal measured baselines (Issue #21, 2026-12-08)
+
+- **Data and run.** One registered Exp3 workbook, 70 provisional wells,
+  18 nominal shared-solution conditions, two existing primary exclusions.
+  The controlled archive contains the exact run arguments, verified input
+  hashes, fold and fit provenance, runtime versions and artifact checksums.
+  Fitted code frozen at `8eb0303ac8c78d15a8b1ece84a05b9cfe5273f03`.
+- **Design.** Four fixed representations and 18 LOGO folds per arm/task.
+  Logistic Regression identity uses all 17 other conditions. Known-identity
+  Ridge uses the other two levels for that species. Train-only weighted
+  scaling and condition-equal scores in both tasks. Fold-local mean reference
+  for concentration. Logistic and process hash seeds were 0.
+- **Commands and outcome.** Entry 074 and the results report give the public
+  measured command shape and runnable aggregate-only reporting command.
+  72 Logistic Regression and 72 Ridge fits completed. Independent fold and
+  score verification passed without refitting. All 223 tests passed on local
+  retry. Results are measured, with fabricated fixtures used for testing.
+  [Methods, commands and aggregate results](EXP3_COEQUAL_BASELINE_RESULTS.md)
+- **Status.** Observed within-Exp3 results at draft PR #59 scientific review.
+  Identity is descriptive and known-identity concentration exploratory.

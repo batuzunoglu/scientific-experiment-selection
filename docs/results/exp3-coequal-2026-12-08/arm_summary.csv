@@ -1,0 +1,9 @@
+arm,task,status,expected_fits,completed_fits,scored_conditions,scored_wells,failure,balanced_accuracy,macro_f1,mae_ppm,rmse_ppm
+A,identity,complete,18,18,18,70,,0.06944444444444445,0.06634920634920635,,
+A,concentration,complete,18,18,18,70,,,,2.1023015765979562,4.080258204378496
+B,identity,complete,18,18,18,70,,0.0,0.0,,
+B,concentration,complete,18,18,18,70,,,,2.4710441100436076,3.3227220698232793
+C,identity,complete,18,18,18,70,,0.2361111111111111,0.2346574668413749,,
+C,concentration,complete,18,18,18,70,,,,1.7781703518684129,3.7900645827560857
+D,identity,complete,18,18,18,70,,0.0,0.0,,
+D,concentration,complete,18,18,18,70,,,,3.064543119958841,4.325794844648276

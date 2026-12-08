@@ -82,7 +82,7 @@ def identity_plot(plt, data, target):
                    label="Balanced accuracy" if pos == 0 else None)
         ax.scatter(metrics["macro_f1"], pos + .12, marker="s", c="#c46a33", label="Macro-F1" if pos == 0 else None)
         recalls[pos] = [metrics["recall"][species] for species in SPECIES]
-    ax.set(xlim=(0, 1.04), xlabel="Condition-weighted score", title="A  Pooled out-of-fold scores")
+    ax.set(xlim=(-.035, 1.04), xlabel="Condition-weighted score", title="A  Pooled out-of-fold scores")
     ax.set_yticks(range(len(ARMS)), [LABELS[a] for a in ARMS])
     ax.invert_yaxis()
     ax.legend(loc="lower right", fontsize=8)
@@ -116,7 +116,7 @@ def concentration_plot(plt, data, target):
     ax.set(xlabel="Condition-equal error (ppm)", title="A  Pooled out-of-fold errors")
     ax.set_yticks(range(5), [LABELS[a] for a in (*ARMS, "mean")])
     ax.invert_yaxis()
-    ax.legend(loc="lower right", fontsize=8)
+    ax.legend(loc="upper right", fontsize=8)
     bias.axhline(0, color="#67737a", ls=":", lw=1)
     bias.set_xticks(range(3), ["5\nExtrapolation", "10\nInterpolation", "20\nExtrapolation"])
     bias.set(ylabel="Mean prediction − nominal (ppm)", title="B  Signed error by held-out level")

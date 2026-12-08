@@ -397,3 +397,9 @@ training-mean reference for concentration. Keep all outcomes and
 failures. The protocol grants no tuning, new transformations, public
 release of private artifacts, prospective validation, preprocessing
 selection or merge. [Approved protocol](https://github.com/batuzunoglu/scientific-experiment-selection/issues/21#issuecomment-7533705431)
+
+Execution checkpoint (2026-12-08). The single approved execution
+completed 72 identity fits and 72 known-identity concentration fits
+with all 18 groups scored in each arm/task. Entry 074 records the
+outcomes and limitations. Researcher and ChatGPT review the
+[aggregate results](EXP3_COEQUAL_BASELINE_RESULTS.md) in draft PR #59.

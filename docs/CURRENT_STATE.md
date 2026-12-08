@@ -1,6 +1,6 @@
 # Current research state
 
-Updated 2026-12-08. Navigation only; read the complete charter and decision register before substantive research. D-034 / Entry 072 correct the previous snapshot.
+Updated 2026-12-08. Navigation only. Read the complete charter and decision register before substantive research. D-034 / Entry 072 correct the previous snapshot.
 
 ## Approved objectives
 - Charter, D-008/D-010/D-012: Phase 1 has two coequal initial tasks: six-class single-PFAS identity and separate known-identity concentration regression. Compare Raw/Full, Raw/Compact8, Area/Full and Area/Compact8; no universal winner established.
@@ -12,10 +12,11 @@ Updated 2026-12-08. Navigation only; read the complete charter and decision regi
 - D-022/023/025: synthetic-only binary V1 with Raw/Full; 475 trajectories/6175 checkpoints, 14 all-ceiling regimes; ablation 760/9880 including earlier trajectories. TFA-first + Coverage reproduced most V1 advantage. Preserve null/adverse results. V1 is neither RL nor Bayesian EIG, and nominal Coverage is not optimized DoE. Unit costs are proxies. [Ablation](results/adaptive_ablation/). D-026 defers Issue #48.
 - Stage A (D-026/030, PR #51): provisional six-class development feasible; known-identity concentration exploratory with three levels; mixture development limited, component calibration insufficient; 201 planned zeros not execution-confirmed. Matched reagent blank residuals undefined. [Feasibility](DATASET_FEASIBILITY_AUDIT.md).
 - Stage B (D-032, Entry 070): completed once, 205 selected records, archived privately with errata; exact measured invocation unavailable. No matched-blank/batch-equivalence claim. Do not rerun. PR #57 literature package integrated; original and verification private, claim limits retained. PR #54 runtime preflight matched 285/285 fingerprints in tested environment, not full-grid fit reproduction.
+- Exp3 coequal baselines (D-035, Entries 073–074). One approved measured run, 70 wells in 18 LOGO groups, all 144 fits complete. Area/Full led six-class balanced accuracy (0.2361) and known-identity MAE (1.778 ppm). Both Compact8 identity arms scored zero. Raw/Compact8 had the lowest concentration RMSE (3.323 ppm). Results are within-Exp3 and descriptive. [Results and figures](EXP3_COEQUAL_BASELINE_RESULTS.md)
 
-## Next scientific decision — Phase 1
+## Scientific review gate — Phase 1
 - D-033 / Entry 071 binary preprocessing proposal is deferred, unapproved and not run. It prematurely returned to the old pilot after D-026 feasibility reassessment. Preserve historical proposal and review.
-- Return to coequal individual-PFAS tasks: existing Exp3-only LOGO and four representations, fixed multinomial LR and separate known-identity Ridge as previously proposed in Issue #21. Freeze exact protocol and obtain one scoped researcher access/fit approval. No new scientific execution authorized by this snapshot.
+- Researcher and ChatGPT review the two Exp3 baseline tasks in draft PR #59. Review the adverse identity results, the concentration error trade-off and the limits on manuscript use. Further measured runs, method choices and merge require separate approval.
 - Mixtures and blank-informed selection remain feasibility questions; do not repurpose protected roles. Prospective independent preparations/batches are needed for transfer claims.
 
 ## Boundaries

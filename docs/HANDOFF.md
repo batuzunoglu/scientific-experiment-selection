@@ -1064,3 +1064,24 @@ substantive work; targeted historical reads. Next scientific task: scoped
 Exp3-only baseline comparison in Issue #21 after exact protocol/access/fit
 approval. No further QC, signing or infrastructure task. No measured access,
 fitting, private disclosure or merge. Agents remain stopped until assigned.
+
+
+## Checkpoint 070 — 2026-12-08 — Exp3 coequal measured baselines at review
+
+Codex execution owner. The Researcher and ChatGPT next review draft PR #59.
+D-035 and Entries 073–074 record exact approval, pre-fit freeze at `8eb0303`
+and the one observed run. The selected Exp3 roster matched its registration.
+All four arms and both tasks used all 18 LOGO groups (70 technical wells).
+All 144 fits completed. Area/Full led identity balanced accuracy (0.2361)
+and known-identity MAE (1.778 ppm). Both Compact8 identity arms scored
+zero. Raw/Compact8 had the lowest concentration RMSE (3.323 ppm). Treat
+these as within-Exp3 results with provisional labels and two calibration
+levels per concentration fold. [Results and figures](EXP3_COEQUAL_BASELINE_RESULTS.md)
+
+Changed the dedicated Exp3 runner, aggregate plot/report script, focused
+fabricated tests, public figures and numerical tables, and research records
+including the claims ledger. The full local suite passed 223 tests after an
+interrupted initial test process. Independent checks verified the saved folds
+and metrics. Detailed run evidence, checksums, logs and code snapshots are
+retained in the controlled archive. Further measured work and merge require
+separate approval.

@@ -1,0 +1,1923 @@
+{
+  "kind": "measured",
+  "experiment": "Exp3",
+  "well_count": 70,
+  "group_count": 18,
+  "mean_reference": {
+    "conditions": 18,
+    "mae_ppm": 8.333333333333334,
+    "rmse_ppm": 9.354143466934854,
+    "mean_signed_error_ppm": 0.0,
+    "condition_summaries": [
+      {
+        "species": "TFA",
+        "nominal_ppm": 5,
+        "wells": 4,
+        "mae_ppm": 10.0,
+        "mse_ppm2": 100.0,
+        "mean_signed_error_ppm": 10.0,
+        "design": "extrapolation"
+      },
+      {
+        "species": "TFA",
+        "nominal_ppm": 10,
+        "wells": 4,
+        "mae_ppm": 2.5,
+        "mse_ppm2": 6.25,
+        "mean_signed_error_ppm": 2.5,
+        "design": "interpolation"
+      },
+      {
+        "species": "TFA",
+        "nominal_ppm": 20,
+        "wells": 4,
+        "mae_ppm": 12.5,
+        "mse_ppm2": 156.25,
+        "mean_signed_error_ppm": -12.5,
+        "design": "extrapolation"
+      },
+      {
+        "species": "PFPA",
+        "nominal_ppm": 5,
+        "wells": 4,
+        "mae_ppm": 10.0,
+        "mse_ppm2": 100.0,
+        "mean_signed_error_ppm": 10.0,
+        "design": "extrapolation"
+      },
+      {
+        "species": "PFPA",
+        "nominal_ppm": 10,
+        "wells": 4,
+        "mae_ppm": 2.5,
+        "mse_ppm2": 6.25,
+        "mean_signed_error_ppm": 2.5,
+        "design": "interpolation"
+      },
+      {
+        "species": "PFPA",
+        "nominal_ppm": 20,
+        "wells": 4,
+        "mae_ppm": 12.5,
+        "mse_ppm2": 156.25,
+        "mean_signed_error_ppm": -12.5,
+        "design": "extrapolation"
+      },
+      {
+        "species": "PFBA",
+        "nominal_ppm": 5,
+        "wells": 4,
+        "mae_ppm": 10.0,
+        "mse_ppm2": 100.0,
+        "mean_signed_error_ppm": 10.0,
+        "design": "extrapolation"
+      },
+      {
+        "species": "PFBA",
+        "nominal_ppm": 10,
+        "wells": 4,
+        "mae_ppm": 2.5,
+        "mse_ppm2": 6.25,
+        "mean_signed_error_ppm": 2.5,
+        "design": "interpolation"
+      },
+      {
+        "species": "PFBA",
+        "nominal_ppm": 20,
+        "wells": 4,
+        "mae_ppm": 12.5,
+        "mse_ppm2": 156.25,
+        "mean_signed_error_ppm": -12.5,
+        "design": "extrapolation"
+      },
+      {
+        "species": "PFHxA",
+        "nominal_ppm": 5,
+        "wells": 4,
+        "mae_ppm": 10.0,
+        "mse_ppm2": 100.0,
+        "mean_signed_error_ppm": 10.0,
+        "design": "extrapolation"
+      },
+      {
+        "species": "PFHxA",
+        "nominal_ppm": 10,
+        "wells": 2,
+        "mae_ppm": 2.5,
+        "mse_ppm2": 6.25,
+        "mean_signed_error_ppm": 2.5,
+        "design": "interpolation"
+      },
+      {
+        "species": "PFHxA",
+        "nominal_ppm": 20,
+        "wells": 4,
+        "mae_ppm": 12.5,
+        "mse_ppm2": 156.25,
+        "mean_signed_error_ppm": -12.5,
+        "design": "extrapolation"
+      },
+      {
+        "species": "PFOA",
+        "nominal_ppm": 5,
+        "wells": 4,
+        "mae_ppm": 10.0,
+        "mse_ppm2": 100.0,
+        "mean_signed_error_ppm": 10.0,
+        "design": "extrapolation"
+      },
+      {
+        "species": "PFOA",
+        "nominal_ppm": 10,
+        "wells": 4,
+        "mae_ppm": 2.5,
+        "mse_ppm2": 6.25,
+        "mean_signed_error_ppm": 2.5,
+        "design": "interpolation"
+      },
+      {
+        "species": "PFOA",
+        "nominal_ppm": 20,
+        "wells": 4,
+        "mae_ppm": 12.5,
+        "mse_ppm2": 156.25,
+        "mean_signed_error_ppm": -12.5,
+        "design": "extrapolation"
+      },
+      {
+        "species": "PFNA",
+        "nominal_ppm": 5,
+        "wells": 4,
+        "mae_ppm": 10.0,
+        "mse_ppm2": 100.0,
+        "mean_signed_error_ppm": 10.0,
+        "design": "extrapolation"
+      },
+      {
+        "species": "PFNA",
+        "nominal_ppm": 10,
+        "wells": 4,
+        "mae_ppm": 2.5,
+        "mse_ppm2": 6.25,
+        "mean_signed_error_ppm": 2.5,
+        "design": "interpolation"
+      },
+      {
+        "species": "PFNA",
+        "nominal_ppm": 20,
+        "wells": 4,
+        "mae_ppm": 12.5,
+        "mse_ppm2": 156.25,
+        "mean_signed_error_ppm": -12.5,
+        "design": "extrapolation"
+      }
+    ],
+    "by_species": {
+      "TFA": {
+        "conditions": 3,
+        "mae_ppm": 8.333333333333334,
+        "rmse_ppm": 9.354143466934854,
+        "mean_signed_error_ppm": 0.0
+      },
+      "PFPA": {
+        "conditions": 3,
+        "mae_ppm": 8.333333333333334,
+        "rmse_ppm": 9.354143466934854,
+        "mean_signed_error_ppm": 0.0
+      },
+      "PFBA": {
+        "conditions": 3,
+        "mae_ppm": 8.333333333333334,
+        "rmse_ppm": 9.354143466934854,
+        "mean_signed_error_ppm": 0.0
+      },
+      "PFHxA": {
+        "conditions": 3,
+        "mae_ppm": 8.333333333333334,
+        "rmse_ppm": 9.354143466934854,
+        "mean_signed_error_ppm": 0.0
+      },
+      "PFOA": {
+        "conditions": 3,
+        "mae_ppm": 8.333333333333334,
+        "rmse_ppm": 9.354143466934854,
+        "mean_signed_error_ppm": 0.0
+      },
+      "PFNA": {
+        "conditions": 3,
+        "mae_ppm": 8.333333333333334,
+        "rmse_ppm": 9.354143466934854,
+        "mean_signed_error_ppm": 0.0
+      }
+    },
+    "by_nominal_ppm": {
+      "5": {
+        "conditions": 6,
+        "mae_ppm": 10.0,
+        "rmse_ppm": 10.0,
+        "mean_signed_error_ppm": 10.0,
+        "design": "extrapolation"
+      },
+      "10": {
+        "conditions": 6,
+        "mae_ppm": 2.5,
+        "rmse_ppm": 2.5,
+        "mean_signed_error_ppm": 2.5,
+        "design": "interpolation"
+      },
+      "20": {
+        "conditions": 6,
+        "mae_ppm": 12.5,
+        "rmse_ppm": 12.5,
+        "mean_signed_error_ppm": -12.5,
+        "design": "extrapolation"
+      }
+    }
+  },
+  "arms": {
+    "A": {
+      "identity": {
+        "planned_fits": 18,
+        "completed_fits": 18,
+        "scored_conditions": 18,
+        "scored_wells": 70,
+        "status": "complete",
+        "failure": null,
+        "metrics": {
+          "balanced_accuracy": 0.06944444444444445,
+          "macro_f1": 0.06634920634920635,
+          "recall": {
+            "TFA": 0.08333333333333333,
+            "PFPA": 0.0,
+            "PFBA": 0.0,
+            "PFHxA": 0.0,
+            "PFOA": 0.16666666666666666,
+            "PFNA": 0.16666666666666666
+          },
+          "confusion": {
+            "TFA": {
+              "TFA": 0.25,
+              "PFPA": 2.25,
+              "PFBA": 0.25,
+              "PFHxA": 0.25,
+              "PFOA": 0.0,
+              "PFNA": 0.0
+            },
+            "PFPA": {
+              "TFA": 1.75,
+              "PFPA": 0.0,
+              "PFBA": 0.0,
+              "PFHxA": 0.75,
+              "PFOA": 0.5,
+              "PFNA": 0.0
+            },
+            "PFBA": {
+              "TFA": 0.0,
+              "PFPA": 0.0,
+              "PFBA": 0.0,
+              "PFHxA": 2.0,
+              "PFOA": 1.0,
+              "PFNA": 0.0
+            },
+            "PFHxA": {
+              "TFA": 0.0,
+              "PFPA": 0.0,
+              "PFBA": 1.75,
+              "PFHxA": 0.0,
+              "PFOA": 0.25,
+              "PFNA": 1.0
+            },
+            "PFOA": {
+              "TFA": 0.0,
+              "PFPA": 0.0,
+              "PFBA": 0.75,
+              "PFHxA": 0.0,
+              "PFOA": 0.5,
+              "PFNA": 1.75
+            },
+            "PFNA": {
+              "TFA": 0.25,
+              "PFPA": 0.0,
+              "PFBA": 0.0,
+              "PFHxA": 0.5,
+              "PFOA": 1.75,
+              "PFNA": 0.5
+            }
+          },
+          "conditions": [
+            {
+              "species": "TFA",
+              "nominal_ppm": 5,
+              "wells": 4,
+              "accuracy": 0.0
+            },
+            {
+              "species": "TFA",
+              "nominal_ppm": 10,
+              "wells": 4,
+              "accuracy": 0.25
+            },
+            {
+              "species": "TFA",
+              "nominal_ppm": 20,
+              "wells": 4,
+              "accuracy": 0.0
+            },
+            {
+              "species": "PFPA",
+              "nominal_ppm": 5,
+              "wells": 4,
+              "accuracy": 0.0
+            },
+            {
+              "species": "PFPA",
+              "nominal_ppm": 10,
+              "wells": 4,
+              "accuracy": 0.0
+            },
+            {
+              "species": "PFPA",
+              "nominal_ppm": 20,
+              "wells": 4,
+              "accuracy": 0.0
+            },
+            {
+              "species": "PFBA",
+              "nominal_ppm": 5,
+              "wells": 4,
+              "accuracy": 0.0
+            },
+            {
+              "species": "PFBA",
+              "nominal_ppm": 10,
+              "wells": 4,
+              "accuracy": 0.0
+            },
+            {
+              "species": "PFBA",
+              "nominal_ppm": 20,
+              "wells": 4,
+              "accuracy": 0.0
+            },
+            {
+              "species": "PFHxA",
+              "nominal_ppm": 5,
+              "wells": 4,
+              "accuracy": 0.0
+            },
+            {
+              "species": "PFHxA",
+              "nominal_ppm": 10,
+              "wells": 2,
+              "accuracy": 0.0
+            },
+            {
+              "species": "PFHxA",
+              "nominal_ppm": 20,
+              "wells": 4,
+              "accuracy": 0.0
+            },
+            {
+              "species": "PFOA",
+              "nominal_ppm": 5,
+              "wells": 4,
+              "accuracy": 0.0
+            },
+            {
+              "species": "PFOA",
+              "nominal_ppm": 10,
+              "wells": 4,
+              "accuracy": 0.25
+            },
+            {
+              "species": "PFOA",
+              "nominal_ppm": 20,
+              "wells": 4,
+              "accuracy": 0.25
+            },
+            {
+              "species": "PFNA",
+              "nominal_ppm": 5,
+              "wells": 4,
+              "accuracy": 0.25
+            },
+            {
+              "species": "PFNA",
+              "nominal_ppm": 10,
+              "wells": 4,
+              "accuracy": 0.25
+            },
+            {
+              "species": "PFNA",
+              "nominal_ppm": 20,
+              "wells": 4,
+              "accuracy": 0.0
+            }
+          ]
+        }
+      },
+      "concentration": {
+        "planned_fits": 18,
+        "completed_fits": 18,
+        "scored_conditions": 18,
+        "scored_wells": 70,
+        "status": "complete",
+        "failure": null,
+        "metrics": {
+          "conditions": 18,
+          "mae_ppm": 2.1023015765979562,
+          "rmse_ppm": 4.080258204378496,
+          "mean_signed_error_ppm": -0.3689894881281298,
+          "condition_summaries": [
+            {
+              "species": "TFA",
+              "nominal_ppm": 5,
+              "wells": 4,
+              "mae_ppm": 0.7498560557822733,
+              "mse_ppm2": 0.637585645848453,
+              "mean_signed_error_ppm": -0.7498560557822733,
+              "design": "extrapolation"
+            },
+            {
+              "species": "TFA",
+              "nominal_ppm": 10,
+              "wells": 4,
+              "mae_ppm": 0.5300253087413167,
+              "mse_ppm2": 0.3045192917583681,
+              "mean_signed_error_ppm": 0.5300253087413167,
+              "design": "interpolation"
+            },
+            {
+              "species": "TFA",
+              "nominal_ppm": 20,
+              "wells": 4,
+              "mae_ppm": 1.4874377200984554,
+              "mse_ppm2": 2.344033106681683,
+              "mean_signed_error_ppm": -0.5108235032177522,
+              "design": "extrapolation"
+            },
+            {
+              "species": "PFPA",
+              "nominal_ppm": 5,
+              "wells": 4,
+              "mae_ppm": 1.7316583957583656,
+              "mse_ppm2": 7.64488310263425,
+              "mean_signed_error_ppm": -1.7316583957583656,
+              "design": "extrapolation"
+            },
+            {
+              "species": "PFPA",
+              "nominal_ppm": 10,
+              "wells": 4,
+              "mae_ppm": 1.4755701861485382,
+              "mse_ppm2": 5.938966602122382,
+              "mean_signed_error_ppm": 1.136110448503795,
+              "design": "interpolation"
+            },
+            {
+              "species": "PFPA",
+              "nominal_ppm": 20,
+              "wells": 4,
+              "mae_ppm": 10.485851097730896,
+              "mse_ppm2": 188.9049025368406,
+              "mean_signed_error_ppm": 2.393490468454645,
+              "design": "extrapolation"
+            },
+            {
+              "species": "PFBA",
+              "nominal_ppm": 5,
+              "wells": 4,
+              "mae_ppm": 1.01829084864973,
+              "mse_ppm2": 1.5836616878704077,
+              "mean_signed_error_ppm": -1.01829084864973,
+              "design": "extrapolation"
+            },
+            {
+              "species": "PFBA",
+              "nominal_ppm": 10,
+              "wells": 4,
+              "mae_ppm": 2.95070372507739,
+              "mse_ppm2": 9.052452102776902,
+              "mean_signed_error_ppm": 1.635460006105629,
+              "design": "interpolation"
+            },
+            {
+              "species": "PFBA",
+              "nominal_ppm": 20,
+              "wells": 4,
+              "mae_ppm": 2.778976761662318,
+              "mse_ppm2": 18.063912087436282,
+              "mean_signed_error_ppm": -2.778976761662318,
+              "design": "extrapolation"
+            },
+            {
+              "species": "PFHxA",
+              "nominal_ppm": 5,
+              "wells": 4,
+              "mae_ppm": 1.3491629017856592,
+              "mse_ppm2": 1.8459884658908998,
+              "mean_signed_error_ppm": -1.3491629017856592,
+              "design": "extrapolation"
+            },
+            {
+              "species": "PFHxA",
+              "nominal_ppm": 10,
+              "wells": 2,
+              "mae_ppm": 1.7527969210626564,
+              "mse_ppm2": 5.23994340151061,
+              "mean_signed_error_ppm": 1.7527969210626564,
+              "design": "interpolation"
+            },
+            {
+              "species": "PFHxA",
+              "nominal_ppm": 20,
+              "wells": 4,
+              "mae_ppm": 1.839205315139778,
+              "mse_ppm2": 4.019264596307932,
+              "mean_signed_error_ppm": -1.839205315139778,
+              "design": "extrapolation"
+            },
+            {
+              "species": "PFOA",
+              "nominal_ppm": 5,
+              "wells": 4,
+              "mae_ppm": 0.4333378110755035,
+              "mse_ppm2": 0.23961125987670198,
+              "mean_signed_error_ppm": 0.09626395624877304,
+              "design": "extrapolation"
+            },
+            {
+              "species": "PFOA",
+              "nominal_ppm": 10,
+              "wells": 4,
+              "mae_ppm": 1.1520617787476097,
+              "mse_ppm2": 1.6401258236110707,
+              "mean_signed_error_ppm": 0.7775333356990122,
+              "design": "interpolation"
+            },
+            {
+              "species": "PFOA",
+              "nominal_ppm": 20,
+              "wells": 4,
+              "mae_ppm": 4.709472209771871,
+              "mse_ppm2": 45.419392156076384,
+              "mean_signed_error_ppm": -3.343265344415897,
+              "design": "extrapolation"
+            },
+            {
+              "species": "PFNA",
+              "nominal_ppm": 5,
+              "wells": 4,
+              "mae_ppm": 1.0172435594233482,
+              "mse_ppm2": 1.428246574891955,
+              "mean_signed_error_ppm": -1.0172435594233482,
+              "design": "extrapolation"
+            },
+            {
+              "species": "PFNA",
+              "nominal_ppm": 10,
+              "wells": 4,
+              "mae_ppm": 0.8773846184102321,
+              "mse_ppm2": 1.6042922172130192,
+              "mean_signed_error_ppm": 0.8773846184102321,
+              "design": "interpolation"
+            },
+            {
+              "species": "PFNA",
+              "nominal_ppm": 20,
+              "wells": 4,
+              "mae_ppm": 1.502393163697275,
+              "mse_ppm2": 3.761345599816599,
+              "mean_signed_error_ppm": -1.502393163697275,
+              "design": "extrapolation"
+            }
+          ],
+          "by_species": {
+            "TFA": {
+              "conditions": 3,
+              "mae_ppm": 0.9224396948740151,
+              "rmse_ppm": 1.0466037206584773,
+              "mean_signed_error_ppm": -0.24355141675290293
+            },
+            "PFPA": {
+              "conditions": 3,
+              "mae_ppm": 4.5643598932125995,
+              "rmse_ppm": 8.215610187149771,
+              "mean_signed_error_ppm": 0.5993141737333582
+            },
+            "PFBA": {
+              "conditions": 3,
+              "mae_ppm": 2.249323778463146,
+              "rmse_ppm": 3.093004250351837,
+              "mean_signed_error_ppm": -0.7206025347354731
+            },
+            "PFHxA": {
+              "conditions": 3,
+              "mae_ppm": 1.6470550459960311,
+              "rmse_ppm": 1.923988605623696,
+              "mean_signed_error_ppm": -0.4785237652875936
+            },
+            "PFOA": {
+              "conditions": 3,
+              "mae_ppm": 2.0982905998649946,
+              "rmse_ppm": 3.970689664678927,
+              "mean_signed_error_ppm": -0.8231560174893705
+            },
+            "PFNA": {
+              "conditions": 3,
+              "mae_ppm": 1.1323404471769518,
+              "rmse_ppm": 1.504868143938373,
+              "mean_signed_error_ppm": -0.547417368236797
+            }
+          },
+          "by_nominal_ppm": {
+            "5": {
+              "conditions": 6,
+              "mae_ppm": 1.0499249287458132,
+              "rmse_ppm": 1.4933171541355321,
+              "mean_signed_error_ppm": -0.9616579675251006,
+              "design": "extrapolation"
+            },
+            "10": {
+              "conditions": 6,
+              "mae_ppm": 1.4564237563646238,
+              "rmse_ppm": 1.990824763717806,
+              "mean_signed_error_ppm": 1.1182184397537736,
+              "design": "interpolation"
+            },
+            "20": {
+              "conditions": 6,
+              "mae_ppm": 3.8005560446834323,
+              "rmse_ppm": 6.614540171510533,
+              "mean_signed_error_ppm": -1.2635289366130624,
+              "design": "extrapolation"
+            }
+          }
+        }
+      }
+    },
+    "B": {
+      "identity": {
+        "planned_fits": 18,
+        "completed_fits": 18,
+        "scored_conditions": 18,
+        "scored_wells": 70,
+        "status": "complete",
+        "failure": null,
+        "metrics": {
+          "balanced_accuracy": 0.0,
+          "macro_f1": 0.0,
+          "recall": {
+            "TFA": 0.0,
+            "PFPA": 0.0,
+            "PFBA": 0.0,
+            "PFHxA": 0.0,
+            "PFOA": 0.0,
+            "PFNA": 0.0
+          },
+          "confusion": {
+            "TFA": {
+              "TFA": 0.0,
+              "PFPA": 2.0,
+              "PFBA": 1.0,
+              "PFHxA": 0.0,
+              "PFOA": 0.0,
+              "PFNA": 0.0
+            },
+            "PFPA": {
+              "TFA": 1.25,
+              "PFPA": 0.0,
+              "PFBA": 1.0,
+              "PFHxA": 0.5,
+              "PFOA": 0.0,
+              "PFNA": 0.25
+            },
+            "PFBA": {
+              "TFA": 0.0,
+              "PFPA": 0.75,
+              "PFBA": 0.0,
+              "PFHxA": 1.0,
+              "PFOA": 0.25,
+              "PFNA": 1.0
+            },
+            "PFHxA": {
+              "TFA": 0.0,
+              "PFPA": 0.0,
+              "PFBA": 1.5,
+              "PFHxA": 0.0,
+              "PFOA": 0.5,
+              "PFNA": 1.0
+            },
+            "PFOA": {
+              "TFA": 0.0,
+              "PFPA": 0.0,
+              "PFBA": 0.75,
+              "PFHxA": 0.0,
+              "PFOA": 0.0,
+              "PFNA": 2.25
+            },
+            "PFNA": {
+              "TFA": 0.0,
+              "PFPA": 0.0,
+              "PFBA": 0.25,
+              "PFHxA": 0.0,
+              "PFOA": 2.75,
+              "PFNA": 0.0
+            }
+          },
+          "conditions": [
+            {
+              "species": "TFA",
+              "nominal_ppm": 5,
+              "wells": 4,
+              "accuracy": 0.0
+            },
+            {
+              "species": "TFA",
+              "nominal_ppm": 10,
+              "wells": 4,
+              "accuracy": 0.0
+            },
+            {
+              "species": "TFA",
+              "nominal_ppm": 20,
+              "wells": 4,
+              "accuracy": 0.0
+            },
+            {
+              "species": "PFPA",
+              "nominal_ppm": 5,
+              "wells": 4,
+              "accuracy": 0.0
+            },
+            {
+              "species": "PFPA",
+              "nominal_ppm": 10,
+              "wells": 4,
+              "accuracy": 0.0
+            },
+            {
+              "species": "PFPA",
+              "nominal_ppm": 20,
+              "wells": 4,
+              "accuracy": 0.0
+            },
+            {
+              "species": "PFBA",
+              "nominal_ppm": 5,
+              "wells": 4,
+              "accuracy": 0.0
+            },
+            {
+              "species": "PFBA",
+              "nominal_ppm": 10,
+              "wells": 4,
+              "accuracy": 0.0
+            },
+            {
+              "species": "PFBA",
+              "nominal_ppm": 20,
+              "wells": 4,
+              "accuracy": 0.0
+            },
+            {
+              "species": "PFHxA",
+              "nominal_ppm": 5,
+              "wells": 4,
+              "accuracy": 0.0
+            },
+            {
+              "species": "PFHxA",
+              "nominal_ppm": 10,
+              "wells": 2,
+              "accuracy": 0.0
+            },
+            {
+              "species": "PFHxA",
+              "nominal_ppm": 20,
+              "wells": 4,
+              "accuracy": 0.0
+            },
+            {
+              "species": "PFOA",
+              "nominal_ppm": 5,
+              "wells": 4,
+              "accuracy": 0.0
+            },
+            {
+              "species": "PFOA",
+              "nominal_ppm": 10,
+              "wells": 4,
+              "accuracy": 0.0
+            },
+            {
+              "species": "PFOA",
+              "nominal_ppm": 20,
+              "wells": 4,
+              "accuracy": 0.0
+            },
+            {
+              "species": "PFNA",
+              "nominal_ppm": 5,
+              "wells": 4,
+              "accuracy": 0.0
+            },
+            {
+              "species": "PFNA",
+              "nominal_ppm": 10,
+              "wells": 4,
+              "accuracy": 0.0
+            },
+            {
+              "species": "PFNA",
+              "nominal_ppm": 20,
+              "wells": 4,
+              "accuracy": 0.0
+            }
+          ]
+        }
+      },
+      "concentration": {
+        "planned_fits": 18,
+        "completed_fits": 18,
+        "scored_conditions": 18,
+        "scored_wells": 70,
+        "status": "complete",
+        "failure": null,
+        "metrics": {
+          "conditions": 18,
+          "mae_ppm": 2.4710441100436076,
+          "rmse_ppm": 3.3227220698232793,
+          "mean_signed_error_ppm": -1.1427366417502274,
+          "condition_summaries": [
+            {
+              "species": "TFA",
+              "nominal_ppm": 5,
+              "wells": 4,
+              "mae_ppm": 0.42768879340329224,
+              "mse_ppm2": 0.21068855401752634,
+              "mean_signed_error_ppm": 0.42768879340329224,
+              "design": "extrapolation"
+            },
+            {
+              "species": "TFA",
+              "nominal_ppm": 10,
+              "wells": 4,
+              "mae_ppm": 0.22355182001126161,
+              "mse_ppm2": 0.056456841483625744,
+              "mean_signed_error_ppm": -0.22355182001126161,
+              "design": "interpolation"
+            },
+            {
+              "species": "TFA",
+              "nominal_ppm": 20,
+              "wells": 4,
+              "mae_ppm": 1.254939335119201,
+              "mse_ppm2": 1.8270969309418277,
+              "mean_signed_error_ppm": 1.254939335119201,
+              "design": "extrapolation"
+            },
+            {
+              "species": "PFPA",
+              "nominal_ppm": 5,
+              "wells": 4,
+              "mae_ppm": 1.0995626988227767,
+              "mse_ppm2": 1.7341087895276592,
+              "mean_signed_error_ppm": 1.0802047022301262,
+              "design": "extrapolation"
+            },
+            {
+              "species": "PFPA",
+              "nominal_ppm": 10,
+              "wells": 4,
+              "mae_ppm": 1.5319955338357203,
+              "mse_ppm2": 4.089828416561248,
+              "mean_signed_error_ppm": 0.3550101069985332,
+              "design": "interpolation"
+            },
+            {
+              "species": "PFPA",
+              "nominal_ppm": 20,
+              "wells": 4,
+              "mae_ppm": 7.684912777813544,
+              "mse_ppm2": 69.05985379278643,
+              "mean_signed_error_ppm": -7.684912777813544,
+              "design": "extrapolation"
+            },
+            {
+              "species": "PFBA",
+              "nominal_ppm": 5,
+              "wells": 4,
+              "mae_ppm": 3.7042003849109206,
+              "mse_ppm2": 14.137791524655215,
+              "mean_signed_error_ppm": -3.7042003849109206,
+              "design": "extrapolation"
+            },
+            {
+              "species": "PFBA",
+              "nominal_ppm": 10,
+              "wells": 4,
+              "mae_ppm": 2.47832304020782,
+              "mse_ppm2": 6.437001320431032,
+              "mean_signed_error_ppm": 2.47832304020782,
+              "design": "interpolation"
+            },
+            {
+              "species": "PFBA",
+              "nominal_ppm": 20,
+              "wells": 4,
+              "mae_ppm": 4.039687368146123,
+              "mse_ppm2": 18.323327901476844,
+              "mean_signed_error_ppm": -4.039687368146123,
+              "design": "extrapolation"
+            },
+            {
+              "species": "PFHxA",
+              "nominal_ppm": 5,
+              "wells": 4,
+              "mae_ppm": 0.8105575855452085,
+              "mse_ppm2": 0.7872543707360855,
+              "mean_signed_error_ppm": -0.8105575855452085,
+              "design": "extrapolation"
+            },
+            {
+              "species": "PFHxA",
+              "nominal_ppm": 10,
+              "wells": 2,
+              "mae_ppm": 1.4102301822760674,
+              "mse_ppm2": 2.5838644298647355,
+              "mean_signed_error_ppm": 1.4102301822760674,
+              "design": "interpolation"
+            },
+            {
+              "species": "PFHxA",
+              "nominal_ppm": 20,
+              "wells": 4,
+              "mae_ppm": 4.955479419115928,
+              "mse_ppm2": 24.783759839643118,
+              "mean_signed_error_ppm": -4.955479419115928,
+              "design": "extrapolation"
+            },
+            {
+              "species": "PFOA",
+              "nominal_ppm": 5,
+              "wells": 4,
+              "mae_ppm": 3.1582650134734025,
+              "mse_ppm2": 10.80393343233651,
+              "mean_signed_error_ppm": -3.1582650134734025,
+              "design": "extrapolation"
+            },
+            {
+              "species": "PFOA",
+              "nominal_ppm": 10,
+              "wells": 4,
+              "mae_ppm": 3.2518174664029846,
+              "mse_ppm2": 11.833372682299032,
+              "mean_signed_error_ppm": 3.2518174664029846,
+              "design": "interpolation"
+            },
+            {
+              "species": "PFOA",
+              "nominal_ppm": 20,
+              "wells": 4,
+              "mae_ppm": 4.823802006054688,
+              "mse_ppm2": 24.781957035784657,
+              "mean_signed_error_ppm": -4.823802006054688,
+              "design": "extrapolation"
+            },
+            {
+              "species": "PFNA",
+              "nominal_ppm": 5,
+              "wells": 4,
+              "mae_ppm": 0.6536356837742825,
+              "mse_ppm2": 0.48217742873435065,
+              "mean_signed_error_ppm": -0.495293405513181,
+              "design": "extrapolation"
+            },
+            {
+              "species": "PFNA",
+              "nominal_ppm": 10,
+              "wells": 4,
+              "mae_ppm": 1.0485213911580713,
+              "mse_ppm2": 1.6914402546646512,
+              "mean_signed_error_ppm": 0.9899000831557814,
+              "design": "interpolation"
+            },
+            {
+              "species": "PFNA",
+              "nominal_ppm": 20,
+              "wells": 4,
+              "mae_ppm": 1.9216234807136416,
+              "mse_ppm2": 5.104761613288009,
+              "mean_signed_error_ppm": -1.9216234807136416,
+              "design": "extrapolation"
+            }
+          ],
+          "by_species": {
+            "TFA": {
+              "conditions": 3,
+              "mae_ppm": 0.6353933161779183,
+              "rmse_ppm": 0.8355122832615887,
+              "mean_signed_error_ppm": 0.4863587695037439
+            },
+            "PFPA": {
+              "conditions": 3,
+              "mae_ppm": 3.438823670157347,
+              "rmse_ppm": 4.996124864962021,
+              "mean_signed_error_ppm": -2.0832326561949617
+            },
+            "PFBA": {
+              "conditions": 3,
+              "mae_ppm": 3.4074035977549544,
+              "rmse_ppm": 3.600838825725801,
+              "mean_signed_error_ppm": -1.755188237616408
+            },
+            "PFHxA": {
+              "conditions": 3,
+              "mae_ppm": 2.3920890623124014,
+              "rmse_ppm": 3.0634881339329483,
+              "mean_signed_error_ppm": -1.4519356074616898
+            },
+            "PFOA": {
+              "conditions": 3,
+              "mae_ppm": 3.744628161977025,
+              "rmse_ppm": 3.9757289960634976,
+              "mean_signed_error_ppm": -1.576749851041702
+            },
+            "PFNA": {
+              "conditions": 3,
+              "mae_ppm": 1.2079268518819986,
+              "rmse_ppm": 1.5576027838409263,
+              "mean_signed_error_ppm": -0.4756722676903471
+            }
+          },
+          "by_nominal_ppm": {
+            "5": {
+              "conditions": 6,
+              "mae_ppm": 1.6423183599883138,
+              "rmse_ppm": 2.1662546056887892,
+              "mean_signed_error_ppm": -1.110070482301549,
+              "design": "extrapolation"
+            },
+            "10": {
+              "conditions": 6,
+              "mae_ppm": 1.6574065723153208,
+              "rmse_ppm": 2.1091848324769265,
+              "mean_signed_error_ppm": 1.376954843171654,
+              "design": "interpolation"
+            },
+            "20": {
+              "conditions": 6,
+              "mae_ppm": 4.113407397827188,
+              "rmse_ppm": 4.896950702800007,
+              "mean_signed_error_ppm": -3.695094286120787,
+              "design": "extrapolation"
+            }
+          }
+        }
+      }
+    },
+    "C": {
+      "identity": {
+        "planned_fits": 18,
+        "completed_fits": 18,
+        "scored_conditions": 18,
+        "scored_wells": 70,
+        "status": "complete",
+        "failure": null,
+        "metrics": {
+          "balanced_accuracy": 0.2361111111111111,
+          "macro_f1": 0.2346574668413749,
+          "recall": {
+            "TFA": 0.4166666666666667,
+            "PFPA": 0.4166666666666667,
+            "PFBA": 0.08333333333333333,
+            "PFHxA": 0.0,
+            "PFOA": 0.3333333333333333,
+            "PFNA": 0.16666666666666666
+          },
+          "confusion": {
+            "TFA": {
+              "TFA": 1.25,
+              "PFPA": 1.5,
+              "PFBA": 0.25,
+              "PFHxA": 0.0,
+              "PFOA": 0.0,
+              "PFNA": 0.0
+            },
+            "PFPA": {
+              "TFA": 1.0,
+              "PFPA": 1.25,
+              "PFBA": 0.5,
+              "PFHxA": 0.0,
+              "PFOA": 0.25,
+              "PFNA": 0.0
+            },
+            "PFBA": {
+              "TFA": 0.0,
+              "PFPA": 0.25,
+              "PFBA": 0.25,
+              "PFHxA": 1.5,
+              "PFOA": 1.0,
+              "PFNA": 0.0
+            },
+            "PFHxA": {
+              "TFA": 0.0,
+              "PFPA": 0.0,
+              "PFBA": 1.75,
+              "PFHxA": 0.0,
+              "PFOA": 0.25,
+              "PFNA": 1.0
+            },
+            "PFOA": {
+              "TFA": 0.0,
+              "PFPA": 0.0,
+              "PFBA": 0.75,
+              "PFHxA": 0.25,
+              "PFOA": 1.0,
+              "PFNA": 1.0
+            },
+            "PFNA": {
+              "TFA": 0.0,
+              "PFPA": 0.25,
+              "PFBA": 0.25,
+              "PFHxA": 0.25,
+              "PFOA": 1.75,
+              "PFNA": 0.5
+            }
+          },
+          "conditions": [
+            {
+              "species": "TFA",
+              "nominal_ppm": 5,
+              "wells": 4,
+              "accuracy": 0.75
+            },
+            {
+              "species": "TFA",
+              "nominal_ppm": 10,
+              "wells": 4,
+              "accuracy": 0.5
+            },
+            {
+              "species": "TFA",
+              "nominal_ppm": 20,
+              "wells": 4,
+              "accuracy": 0.0
+            },
+            {
+              "species": "PFPA",
+              "nominal_ppm": 5,
+              "wells": 4,
+              "accuracy": 0.25
+            },
+            {
+              "species": "PFPA",
+              "nominal_ppm": 10,
+              "wells": 4,
+              "accuracy": 1.0
+            },
+            {
+              "species": "PFPA",
+              "nominal_ppm": 20,
+              "wells": 4,
+              "accuracy": 0.0
+            },
+            {
+              "species": "PFBA",
+              "nominal_ppm": 5,
+              "wells": 4,
+              "accuracy": 0.0
+            },
+            {
+              "species": "PFBA",
+              "nominal_ppm": 10,
+              "wells": 4,
+              "accuracy": 0.25
+            },
+            {
+              "species": "PFBA",
+              "nominal_ppm": 20,
+              "wells": 4,
+              "accuracy": 0.0
+            },
+            {
+              "species": "PFHxA",
+              "nominal_ppm": 5,
+              "wells": 4,
+              "accuracy": 0.0
+            },
+            {
+              "species": "PFHxA",
+              "nominal_ppm": 10,
+              "wells": 2,
+              "accuracy": 0.0
+            },
+            {
+              "species": "PFHxA",
+              "nominal_ppm": 20,
+              "wells": 4,
+              "accuracy": 0.0
+            },
+            {
+              "species": "PFOA",
+              "nominal_ppm": 5,
+              "wells": 4,
+              "accuracy": 0.0
+            },
+            {
+              "species": "PFOA",
+              "nominal_ppm": 10,
+              "wells": 4,
+              "accuracy": 0.75
+            },
+            {
+              "species": "PFOA",
+              "nominal_ppm": 20,
+              "wells": 4,
+              "accuracy": 0.25
+            },
+            {
+              "species": "PFNA",
+              "nominal_ppm": 5,
+              "wells": 4,
+              "accuracy": 0.25
+            },
+            {
+              "species": "PFNA",
+              "nominal_ppm": 10,
+              "wells": 4,
+              "accuracy": 0.25
+            },
+            {
+              "species": "PFNA",
+              "nominal_ppm": 20,
+              "wells": 4,
+              "accuracy": 0.0
+            }
+          ]
+        }
+      },
+      "concentration": {
+        "planned_fits": 18,
+        "completed_fits": 18,
+        "scored_conditions": 18,
+        "scored_wells": 70,
+        "status": "complete",
+        "failure": null,
+        "metrics": {
+          "conditions": 18,
+          "mae_ppm": 1.7781703518684129,
+          "rmse_ppm": 3.7900645827560857,
+          "mean_signed_error_ppm": -0.030304309478113196,
+          "condition_summaries": [
+            {
+              "species": "TFA",
+              "nominal_ppm": 5,
+              "wells": 4,
+              "mae_ppm": 0.21326035664639686,
+              "mse_ppm2": 0.07846420932585553,
+              "mean_signed_error_ppm": -0.08532744214816468,
+              "design": "extrapolation"
+            },
+            {
+              "species": "TFA",
+              "nominal_ppm": 10,
+              "wells": 4,
+              "mae_ppm": 0.3236908142612034,
+              "mse_ppm2": 0.11174243306309076,
+              "mean_signed_error_ppm": 0.12973128552661262,
+              "design": "interpolation"
+            },
+            {
+              "species": "TFA",
+              "nominal_ppm": 20,
+              "wells": 4,
+              "mae_ppm": 0.649421410258177,
+              "mse_ppm2": 0.6573779025467271,
+              "mean_signed_error_ppm": -0.5183053844551369,
+              "design": "extrapolation"
+            },
+            {
+              "species": "PFPA",
+              "nominal_ppm": 5,
+              "wells": 4,
+              "mae_ppm": 1.8289333762441449,
+              "mse_ppm2": 3.6996630568632423,
+              "mean_signed_error_ppm": 0.4655400794197102,
+              "design": "extrapolation"
+            },
+            {
+              "species": "PFPA",
+              "nominal_ppm": 10,
+              "wells": 4,
+              "mae_ppm": 1.4133043461004595,
+              "mse_ppm2": 6.197411078974224,
+              "mean_signed_error_ppm": 1.1878311350336075,
+              "design": "interpolation"
+            },
+            {
+              "species": "PFPA",
+              "nominal_ppm": 20,
+              "wells": 4,
+              "mae_ppm": 9.467451122807244,
+              "mse_ppm2": 184.5635286222642,
+              "mean_signed_error_ppm": 3.667480427592192,
+              "design": "extrapolation"
+            },
+            {
+              "species": "PFBA",
+              "nominal_ppm": 5,
+              "wells": 4,
+              "mae_ppm": 0.5589256304584178,
+              "mse_ppm2": 0.5382292458883837,
+              "mean_signed_error_ppm": -0.5589256304584178,
+              "design": "extrapolation"
+            },
+            {
+              "species": "PFBA",
+              "nominal_ppm": 10,
+              "wells": 4,
+              "mae_ppm": 1.3726507743509573,
+              "mse_ppm2": 2.3394155180700165,
+              "mean_signed_error_ppm": 0.2442782875236813,
+              "design": "interpolation"
+            },
+            {
+              "species": "PFBA",
+              "nominal_ppm": 20,
+              "wells": 4,
+              "mae_ppm": 2.8649489006137987,
+              "mse_ppm2": 11.240649633389339,
+              "mean_signed_error_ppm": -2.8649489006137987,
+              "design": "extrapolation"
+            },
+            {
+              "species": "PFHxA",
+              "nominal_ppm": 5,
+              "wells": 4,
+              "mae_ppm": 0.1438344433121599,
+              "mse_ppm2": 0.02421034354281062,
+              "mean_signed_error_ppm": -0.05848380180298074,
+              "design": "extrapolation"
+            },
+            {
+              "species": "PFHxA",
+              "nominal_ppm": 10,
+              "wells": 2,
+              "mae_ppm": 1.399678438421926,
+              "mse_ppm2": 3.408609027261739,
+              "mean_signed_error_ppm": 1.2039556870078307,
+              "design": "interpolation"
+            },
+            {
+              "species": "PFHxA",
+              "nominal_ppm": 20,
+              "wells": 4,
+              "mae_ppm": 1.0477821936469889,
+              "mse_ppm2": 1.9135552545706442,
+              "mean_signed_error_ppm": -1.0477821936469889,
+              "design": "extrapolation"
+            },
+            {
+              "species": "PFOA",
+              "nominal_ppm": 5,
+              "wells": 4,
+              "mae_ppm": 1.4249043921159097,
+              "mse_ppm2": 2.693848034784561,
+              "mean_signed_error_ppm": -1.4249043921159097,
+              "design": "extrapolation"
+            },
+            {
+              "species": "PFOA",
+              "nominal_ppm": 10,
+              "wells": 4,
+              "mae_ppm": 1.5078684306850847,
+              "mse_ppm2": 2.4668441393679723,
+              "mean_signed_error_ppm": 1.0990734694560804,
+              "design": "interpolation"
+            },
+            {
+              "species": "PFOA",
+              "nominal_ppm": 20,
+              "wells": 4,
+              "mae_ppm": 4.786129099153278,
+              "mse_ppm2": 33.0108272991017,
+              "mean_signed_error_ppm": -1.5016733063400132,
+              "design": "extrapolation"
+            },
+            {
+              "species": "PFNA",
+              "nominal_ppm": 5,
+              "wells": 4,
+              "mae_ppm": 0.6968688690739184,
+              "mse_ppm2": 1.114278474763472,
+              "mean_signed_error_ppm": -0.33565499031468304,
+              "design": "extrapolation"
+            },
+            {
+              "species": "PFNA",
+              "nominal_ppm": 10,
+              "wells": 4,
+              "mae_ppm": 0.7832474177771349,
+              "mse_ppm2": 1.050825935315189,
+              "mean_signed_error_ppm": 0.16341344683629178,
+              "design": "interpolation"
+            },
+            {
+              "species": "PFNA",
+              "nominal_ppm": 20,
+              "wells": 4,
+              "mae_ppm": 1.524166317704232,
+              "mse_ppm2": 3.4531315372239786,
+              "mean_signed_error_ppm": -0.31077534710595067,
+              "design": "extrapolation"
+            }
+          ],
+          "by_species": {
+            "TFA": {
+              "conditions": 3,
+              "mae_ppm": 0.3954575270552591,
+              "rmse_ppm": 0.5315338010373606,
+              "mean_signed_error_ppm": -0.15796718035889631
+            },
+            "PFPA": {
+              "conditions": 3,
+              "mae_ppm": 4.236562948383949,
+              "rmse_ppm": 8.051099360917565,
+              "mean_signed_error_ppm": 1.77361721401517
+            },
+            "PFBA": {
+              "conditions": 3,
+              "mae_ppm": 1.5988417684743912,
+              "rmse_ppm": 2.169354312335642,
+              "mean_signed_error_ppm": -1.0598654145161783
+            },
+            "PFHxA": {
+              "conditions": 3,
+              "mae_ppm": 0.8637650251270249,
+              "rmse_ppm": 1.334962499520142,
+              "mean_signed_error_ppm": 0.032563230519287036
+            },
+            "PFOA": {
+              "conditions": 3,
+              "mae_ppm": 2.5729673073180908,
+              "rmse_ppm": 3.567049176058283,
+              "mean_signed_error_ppm": -0.6091680763332809
+            },
+            "PFNA": {
+              "conditions": 3,
+              "mae_ppm": 1.0014275348517618,
+              "rmse_ppm": 1.3684828518353989,
+              "mean_signed_error_ppm": -0.16100563019478065
+            }
+          },
+          "by_nominal_ppm": {
+            "5": {
+              "conditions": 6,
+              "mae_ppm": 0.8111211779751579,
+              "rmse_ppm": 1.1653821522836993,
+              "mean_signed_error_ppm": -0.3329593629034076,
+              "design": "extrapolation"
+            },
+            "10": {
+              "conditions": 6,
+              "mae_ppm": 1.133406703599461,
+              "rmse_ppm": 1.6111511480952696,
+              "mean_signed_error_ppm": 0.6713805518973507,
+              "design": "interpolation"
+            },
+            "20": {
+              "conditions": 6,
+              "mae_ppm": 3.3899831740306197,
+              "rmse_ppm": 6.256184543435087,
+              "mean_signed_error_ppm": -0.4293341174282827,
+              "design": "extrapolation"
+            }
+          }
+        }
+      }
+    },
+    "D": {
+      "identity": {
+        "planned_fits": 18,
+        "completed_fits": 18,
+        "scored_conditions": 18,
+        "scored_wells": 70,
+        "status": "complete",
+        "failure": null,
+        "metrics": {
+          "balanced_accuracy": 0.0,
+          "macro_f1": 0.0,
+          "recall": {
+            "TFA": 0.0,
+            "PFPA": 0.0,
+            "PFBA": 0.0,
+            "PFHxA": 0.0,
+            "PFOA": 0.0,
+            "PFNA": 0.0
+          },
+          "confusion": {
+            "TFA": {
+              "TFA": 0.0,
+              "PFPA": 2.0,
+              "PFBA": 1.0,
+              "PFHxA": 0.0,
+              "PFOA": 0.0,
+              "PFNA": 0.0
+            },
+            "PFPA": {
+              "TFA": 1.25,
+              "PFPA": 0.0,
+              "PFBA": 0.75,
+              "PFHxA": 0.5,
+              "PFOA": 0.25,
+              "PFNA": 0.25
+            },
+            "PFBA": {
+              "TFA": 0.0,
+              "PFPA": 0.75,
+              "PFBA": 0.0,
+              "PFHxA": 1.0,
+              "PFOA": 0.25,
+              "PFNA": 1.0
+            },
+            "PFHxA": {
+              "TFA": 0.0,
+              "PFPA": 0.0,
+              "PFBA": 1.0,
+              "PFHxA": 0.0,
+              "PFOA": 1.0,
+              "PFNA": 1.0
+            },
+            "PFOA": {
+              "TFA": 0.0,
+              "PFPA": 0.0,
+              "PFBA": 0.75,
+              "PFHxA": 0.0,
+              "PFOA": 0.0,
+              "PFNA": 2.25
+            },
+            "PFNA": {
+              "TFA": 0.0,
+              "PFPA": 0.0,
+              "PFBA": 0.75,
+              "PFHxA": 0.0,
+              "PFOA": 2.25,
+              "PFNA": 0.0
+            }
+          },
+          "conditions": [
+            {
+              "species": "TFA",
+              "nominal_ppm": 5,
+              "wells": 4,
+              "accuracy": 0.0
+            },
+            {
+              "species": "TFA",
+              "nominal_ppm": 10,
+              "wells": 4,
+              "accuracy": 0.0
+            },
+            {
+              "species": "TFA",
+              "nominal_ppm": 20,
+              "wells": 4,
+              "accuracy": 0.0
+            },
+            {
+              "species": "PFPA",
+              "nominal_ppm": 5,
+              "wells": 4,
+              "accuracy": 0.0
+            },
+            {
+              "species": "PFPA",
+              "nominal_ppm": 10,
+              "wells": 4,
+              "accuracy": 0.0
+            },
+            {
+              "species": "PFPA",
+              "nominal_ppm": 20,
+              "wells": 4,
+              "accuracy": 0.0
+            },
+            {
+              "species": "PFBA",
+              "nominal_ppm": 5,
+              "wells": 4,
+              "accuracy": 0.0
+            },
+            {
+              "species": "PFBA",
+              "nominal_ppm": 10,
+              "wells": 4,
+              "accuracy": 0.0
+            },
+            {
+              "species": "PFBA",
+              "nominal_ppm": 20,
+              "wells": 4,
+              "accuracy": 0.0
+            },
+            {
+              "species": "PFHxA",
+              "nominal_ppm": 5,
+              "wells": 4,
+              "accuracy": 0.0
+            },
+            {
+              "species": "PFHxA",
+              "nominal_ppm": 10,
+              "wells": 2,
+              "accuracy": 0.0
+            },
+            {
+              "species": "PFHxA",
+              "nominal_ppm": 20,
+              "wells": 4,
+              "accuracy": 0.0
+            },
+            {
+              "species": "PFOA",
+              "nominal_ppm": 5,
+              "wells": 4,
+              "accuracy": 0.0
+            },
+            {
+              "species": "PFOA",
+              "nominal_ppm": 10,
+              "wells": 4,
+              "accuracy": 0.0
+            },
+            {
+              "species": "PFOA",
+              "nominal_ppm": 20,
+              "wells": 4,
+              "accuracy": 0.0
+            },
+            {
+              "species": "PFNA",
+              "nominal_ppm": 5,
+              "wells": 4,
+              "accuracy": 0.0
+            },
+            {
+              "species": "PFNA",
+              "nominal_ppm": 10,
+              "wells": 4,
+              "accuracy": 0.0
+            },
+            {
+              "species": "PFNA",
+              "nominal_ppm": 20,
+              "wells": 4,
+              "accuracy": 0.0
+            }
+          ]
+        }
+      },
+      "concentration": {
+        "planned_fits": 18,
+        "completed_fits": 18,
+        "scored_conditions": 18,
+        "scored_wells": 70,
+        "status": "complete",
+        "failure": null,
+        "metrics": {
+          "conditions": 18,
+          "mae_ppm": 3.064543119958841,
+          "rmse_ppm": 4.325794844648276,
+          "mean_signed_error_ppm": -1.6541944170855203,
+          "condition_summaries": [
+            {
+              "species": "TFA",
+              "nominal_ppm": 5,
+              "wells": 4,
+              "mae_ppm": 0.26441205570403437,
+              "mse_ppm2": 0.11942871530197405,
+              "mean_signed_error_ppm": 0.26441205570403437,
+              "design": "extrapolation"
+            },
+            {
+              "species": "TFA",
+              "nominal_ppm": 10,
+              "wells": 4,
+              "mae_ppm": 0.2023475154651826,
+              "mse_ppm2": 0.041622572909943256,
+              "mean_signed_error_ppm": 0.09886724643127343,
+              "design": "interpolation"
+            },
+            {
+              "species": "TFA",
+              "nominal_ppm": 20,
+              "wells": 4,
+              "mae_ppm": 1.5309115955285328,
+              "mse_ppm2": 2.4429130403890364,
+              "mean_signed_error_ppm": 0.7501072186868374,
+              "design": "extrapolation"
+            },
+            {
+              "species": "PFPA",
+              "nominal_ppm": 5,
+              "wells": 4,
+              "mae_ppm": 1.400672828501592,
+              "mse_ppm2": 4.902500454929142,
+              "mean_signed_error_ppm": -0.7792936582064574,
+              "design": "extrapolation"
+            },
+            {
+              "species": "PFPA",
+              "nominal_ppm": 10,
+              "wells": 4,
+              "mae_ppm": 1.4691988679387462,
+              "mse_ppm2": 6.706934645213557,
+              "mean_signed_error_ppm": 1.4691988679387462,
+              "design": "interpolation"
+            },
+            {
+              "species": "PFPA",
+              "nominal_ppm": 20,
+              "wells": 4,
+              "mae_ppm": 8.485032551572802,
+              "mse_ppm2": 72.22007232298922,
+              "mean_signed_error_ppm": -8.485032551572802,
+              "design": "extrapolation"
+            },
+            {
+              "species": "PFBA",
+              "nominal_ppm": 5,
+              "wells": 4,
+              "mae_ppm": 3.532440767772287,
+              "mse_ppm2": 13.614588735080954,
+              "mean_signed_error_ppm": -3.532440767772287,
+              "design": "extrapolation"
+            },
+            {
+              "species": "PFBA",
+              "nominal_ppm": 10,
+              "wells": 4,
+              "mae_ppm": 2.6504816384373555,
+              "mse_ppm2": 7.841959966764935,
+              "mean_signed_error_ppm": 2.6504816384373555,
+              "design": "interpolation"
+            },
+            {
+              "species": "PFBA",
+              "nominal_ppm": 20,
+              "wells": 4,
+              "mae_ppm": 6.051283275109566,
+              "mse_ppm2": 36.996849078713616,
+              "mean_signed_error_ppm": -6.051283275109566,
+              "design": "extrapolation"
+            },
+            {
+              "species": "PFHxA",
+              "nominal_ppm": 5,
+              "wells": 4,
+              "mae_ppm": 1.3264471017396553,
+              "mse_ppm2": 1.7606242315399807,
+              "mean_signed_error_ppm": 1.3264471017396553,
+              "design": "extrapolation"
+            },
+            {
+              "species": "PFHxA",
+              "nominal_ppm": 10,
+              "wells": 2,
+              "mae_ppm": 1.072231697908287,
+              "mse_ppm2": 2.0437198245781776,
+              "mean_signed_error_ppm": 1.072231697908287,
+              "design": "interpolation"
+            },
+            {
+              "species": "PFHxA",
+              "nominal_ppm": 20,
+              "wells": 4,
+              "mae_ppm": 11.598753289124076,
+              "mse_ppm2": 134.62878663156826,
+              "mean_signed_error_ppm": -11.598753289124076,
+              "design": "extrapolation"
+            },
+            {
+              "species": "PFOA",
+              "nominal_ppm": 5,
+              "wells": 4,
+              "mae_ppm": 1.807703642920921,
+              "mse_ppm2": 3.7931671011613943,
+              "mean_signed_error_ppm": -1.807703642920921,
+              "design": "extrapolation"
+            },
+            {
+              "species": "PFOA",
+              "nominal_ppm": 10,
+              "wells": 4,
+              "mae_ppm": 2.4651256628007916,
+              "mse_ppm2": 7.262505607117342,
+              "mean_signed_error_ppm": 2.4651256628007916,
+              "design": "interpolation"
+            },
+            {
+              "species": "PFOA",
+              "nominal_ppm": 20,
+              "wells": 4,
+              "mae_ppm": 5.016432462594951,
+              "mse_ppm2": 26.030218134054014,
+              "mean_signed_error_ppm": -5.016432462594951,
+              "design": "extrapolation"
+            },
+            {
+              "species": "PFNA",
+              "nominal_ppm": 5,
+              "wells": 4,
+              "mae_ppm": 1.9301543302519413,
+              "mse_ppm2": 4.5859586076005225,
+              "mean_signed_error_ppm": -1.9301543302519413,
+              "design": "extrapolation"
+            },
+            {
+              "species": "PFNA",
+              "nominal_ppm": 10,
+              "wells": 4,
+              "mae_ppm": 1.8434349281275368,
+              "mse_ppm2": 3.817278768940731,
+              "mean_signed_error_ppm": 1.8434349281275368,
+              "design": "interpolation"
+            },
+            {
+              "species": "PFNA",
+              "nominal_ppm": 20,
+              "wells": 4,
+              "mae_ppm": 2.5147119477608806,
+              "mse_ppm2": 8.015890244888059,
+              "mean_signed_error_ppm": -2.5147119477608806,
+              "design": "extrapolation"
+            }
+          ],
+          "by_species": {
+            "TFA": {
+              "conditions": 3,
+              "mae_ppm": 0.6658903888992499,
+              "rmse_ppm": 0.9316587945882608,
+              "mean_signed_error_ppm": 0.3711288402740484
+            },
+            "PFPA": {
+              "conditions": 3,
+              "mae_ppm": 3.7849680826710466,
+              "rmse_ppm": 5.286129883103893,
+              "mean_signed_error_ppm": -2.5983757806135044
+            },
+            "PFBA": {
+              "conditions": 3,
+              "mae_ppm": 4.078068560439736,
+              "rmse_ppm": 4.414121195306397,
+              "mean_signed_error_ppm": -2.311080801481499
+            },
+            "PFHxA": {
+              "conditions": 3,
+              "mae_ppm": 4.665810696257339,
+              "rmse_ppm": 6.792965250602676,
+              "mean_signed_error_ppm": -3.0666914964920444
+            },
+            "PFOA": {
+              "conditions": 3,
+              "mae_ppm": 3.0964205894388876,
+              "rmse_ppm": 3.515958420418381,
+              "mean_signed_error_ppm": -1.4530034809050267
+            },
+            "PFNA": {
+              "conditions": 3,
+              "mae_ppm": 2.0961004020467864,
+              "rmse_ppm": 2.339453470466219,
+              "mean_signed_error_ppm": -0.867143783295095
+            }
+          },
+          "by_nominal_ppm": {
+            "5": {
+              "conditions": 6,
+              "mae_ppm": 1.710305121148405,
+              "rmse_ppm": 2.189987360907743,
+              "mean_signed_error_ppm": -1.0764555402846527,
+              "design": "extrapolation"
+            },
+            "10": {
+              "conditions": 6,
+              "mae_ppm": 1.6171367184463166,
+              "rmse_ppm": 2.1491867215889164,
+              "mean_signed_error_ppm": 1.5998900069406652,
+              "design": "interpolation"
+            },
+            "20": {
+              "conditions": 6,
+              "mae_ppm": 5.866187520281802,
+              "rmse_ppm": 6.835382572231567,
+              "mean_signed_error_ppm": -5.486017717912573,
+              "design": "extrapolation"
+            }
+          }
+        }
+      }
+    }
+  }
+}
