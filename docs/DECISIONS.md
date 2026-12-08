@@ -358,3 +358,20 @@ fit authority before implementation or a measured run. Prospective
 independent preparations and any later adaptive selection each require
 separate approval. This is a proposed protocol, with no selected
 preprocessing, fitting or laboratory authorization.
+
+## D-034 — 2026-12-08 Research continuity correction
+
+The Researcher requested necessary prevention of the documented coordinator scope
+error and immediate return to science. Refine D-024/D-029 through AGENTS.md rule 1:
+all agents including ChatGPT read the complete charter and decision register
+before substantive research, current state, latest Issue/PR and relevant complete
+notebook records. Identify phase, target, controlling decisions, motivation and
+deviations before delegation/review. Retain targeted reads of long archives,
+existing CI and append-only records; no new infrastructure or guarantee of
+compliance. D-008/D-010/D-012 coequal identity and concentration goals remain
+controlling; D-026/Entry 055 feasibility-first rationale remains. D-033/Entry 071
+is a historical unexecuted, unapproved proposal, deferred from the next task.
+Resume the original individual-PFAS baseline using existing grouping/LOGO and
+four representations; exact protocol and measured access/fit await one scoped
+researcher decision. No new execution, disclosure, protected-role change or merge
+authorized by this correction. [Audit review](https://github.com/batuzunoglu/scientific-experiment-selection/pull/59#pullrequestreview-6233402673).

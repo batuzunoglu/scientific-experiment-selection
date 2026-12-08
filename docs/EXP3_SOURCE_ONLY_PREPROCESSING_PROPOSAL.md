@@ -1,5 +1,7 @@
 # Exp3 source-only comparison of fixed spectral representations
 
+**Status correction (2026-12-08): DEFERRED / NOT APPROVED / NOT RUN.** Historical proposal below preserved. D-034 and Entry 072 explain why it is not the next task. No fitting authority.
+
 **Proposed for Researcher and ChatGPT review, 2026-12-07.** Codex prepared
 this protocol under [Issue #58](https://github.com/batuzunoglu/scientific-experiment-selection/issues/58#issuecomment-7503044157).
 Separate approval is required for the exact input manifest, measured data

@@ -1052,3 +1052,15 @@ and approval gates. No fitting, preprocessing choice, evaluator
 access, new data, or merge is authorized here. Exp6, Exp8 and the
 fixed Exp5 evaluator remain protected. Preserve the approved charter
 and the manuscript-ready publication evidence expectation.
+
+## Checkpoint 069 — 2026-12-08 — Corrected continuity; resume baseline
+
+ChatGPT documentation owner. D-034 / Entry 072 and PR #59 audit review
+6233402673 supersede the next-task recommendation in Checkpoint 068, not the
+completed Stage B archive. D-033 deferred, unapproved, not run. Restore coequal
+identity/concentration aims D-008/010/012, Exp3 eligibility/grouping/LOGO
+D-016/017/019/020 and feasibility rationale D-026. Full charter/decisions before
+substantive work; targeted historical reads. Next scientific task: scoped
+Exp3-only baseline comparison in Issue #21 after exact protocol/access/fit
+approval. No further QC, signing or infrastructure task. No measured access,
+fitting, private disclosure or merge. Agents remain stopped until assigned.

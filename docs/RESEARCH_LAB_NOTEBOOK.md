@@ -2885,3 +2885,39 @@ Documentation verification used `git diff --check` and
 `env PYTHONDONTWRITEBYTECODE=1 python3 -m unittest discover -s tests -p test_research_notebook_gate.py -q`
 (15 tests passed). Checked scope, dated entry numbering, prior record
 byte prefixes, public disclosure exclusions and proposal links.
+
+## Entry 072 — 2026-12-08 — Scientific continuity audit and coordinator correction
+
+Researcher requested a full historical review and prevention of repeated errors.
+ChatGPT reviewed Entries 001–071, D-001–033, charter, key Issues/PRs, relevant
+methods/source modules, Stage A/B records and PR #59 at 35b6e66. The
+[audit](https://github.com/batuzunoglu/scientific-experiment-selection/pull/59#pullrequestreview-6233402673)
+documents the coordinator's mistake: D-008/010/012 established coequal initial
+identity and concentration tasks; November 9 binary pilot and D-022 were scoped,
+not replacements. D-026/Entry 055 deferred further binary simulation for
+feasibility assessment. ChatGPT's Issue #58 brief 7503044157 prematurely returned
+to binary optimization after Stage A/B. Codex followed that brief; responsibility
+is the coordinator's. Stale CURRENT_STATE framing and inadequate retrieval of
+controlling decisions contributed. CI checks documentation structure, not
+scientific alignment.
+
+Preserve prior binary results, Compact8 failures, exposed Exp5, one positive
+evaluator condition, nonmonotone performance, synthetic ceilings, TFA-first
+near-tie and V1 limitations; 475 original trajectories are included in 760
+ablation trajectories. Entry 052 already corrects Entry 046 ceiling count.
+Nominal Coverage is not optimized DoE; V1 is not RL/EIG; cost proxies not real
+cost. Raw RMS does not establish batch equivalence. Matched blank residuals
+undefined; mixtures have limited recipe/preparation evidence. Keep missing
+original Stage A manifest, exact Stage B invocation, literature errors/errata
+and limitations visible. SSH signing overhead was disproportionate and removed
+by D-032. Audit was not exhaustive code/test or primary-paper revalidation.
+No new raw access, models, experiments, simulations, external search or tests.
+
+Researcher asked December 8 to make necessary prevention changes and return
+promptly to science. D-034 updates the existing workflow, not infrastructure:
+full charter/decisions before substantive task, evidence-linked alignment
+check, targeted historical reads and accurate current state. Preserve Entry
+071 and prior history; D-033 deferred, not approved or run. Return to Phase 1
+coequal individual-PFAS tasks using existing Issue #21 and LOGO infrastructure.
+Exact baseline protocol and measured access/fitting need one scoped approval.
+No new data disclosure or merge authorization inferred.
