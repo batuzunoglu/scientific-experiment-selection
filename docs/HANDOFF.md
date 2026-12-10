@@ -1031,3 +1031,61 @@ ChatGPT and the Researcher review the one combined draft. No merge is
 authorized. The next scientific decision is actual Stage B authorization
 under the exact private manifest, trusted verifier and explicit access
 model, with Exp6, Exp8 and the Exp5 fixed evaluator protected.
+
+## Checkpoint 068 — 2026-12-07 — Stage B archived and Exp3 protocol at review
+
+Codex is the sole public documentation owner from `39d88cc` under
+[Issue #58](https://github.com/batuzunoglu/scientific-experiment-selection/issues/58#issuecomment-7503044157).
+PR #57 merged, Issue #56 closed and the earlier literature archive
+merge is recorded. D-032 and Entry 070 record exact scope approval,
+the procedural authorization revision, Antigravity's one reported
+run, the independent review and private archival merge. The private
+errata preserve original artifacts. Codex verified all 20 result
+checksums and the caption fields from the existing aggregates. The
+exact invocation transcript remains unavailable. Measured values
+and figures remain under disclosure review.
+
+Entry 071 and D-033 record the [Exp3-only protocol proposal](EXP3_SOURCE_ONLY_PREPROCESSING_PROPOSAL.md).
+ChatGPT and the Researcher next review the matched LOGO comparison,
+provisional inputs, and the separate prospective evaluation route
+and approval gates. No fitting, preprocessing choice, evaluator
+access, new data, or merge is authorized here. Exp6, Exp8 and the
+fixed Exp5 evaluator remain protected. Preserve the approved charter
+and the manuscript-ready publication evidence expectation.
+
+## Checkpoint 069 — 2026-12-08 — Corrected continuity; resume baseline
+
+ChatGPT documentation owner. D-034 / Entry 072 and PR #59 audit review
+6233402673 supersede the next-task recommendation in Checkpoint 068, not the
+completed Stage B archive. D-033 deferred, unapproved, not run. Restore coequal
+identity/concentration aims D-008/010/012, Exp3 eligibility/grouping/LOGO
+D-016/017/019/020 and feasibility rationale D-026. Full charter/decisions before
+substantive work; targeted historical reads. Next scientific task: scoped
+Exp3-only baseline comparison in Issue #21 after exact protocol/access/fit
+approval. No further QC, signing or infrastructure task. No measured access,
+fitting, private disclosure or merge. Agents remain stopped until assigned.
+
+
+## Checkpoint 070 — 2026-12-08 — Exp3 coequal measured baselines at review
+
+Codex execution owner. The Researcher and ChatGPT next review draft PR #59.
+D-035 and Entries 073–074 record exact approval, pre-fit freeze at `8eb0303`
+and the one observed run. The selected Exp3 roster matched its registration.
+All four arms and both tasks used all 18 LOGO groups (70 technical wells).
+All 144 fits completed. Area/Full led identity balanced accuracy (0.2361)
+and known-identity MAE (1.778 ppm). Both Compact8 identity arms scored
+zero. Raw/Compact8 had the lowest concentration RMSE (3.323 ppm). Treat
+these as within-Exp3 results with provisional labels and two calibration
+levels per concentration fold. [Results and figures](EXP3_COEQUAL_BASELINE_RESULTS.md)
+
+Changed the dedicated Exp3 runner, aggregate plot/report script, focused
+fabricated tests, public figures and numerical tables, and research records
+including the claims ledger. The full local suite passed 223 tests after an
+interrupted initial test process. Independent checks verified the saved folds
+and metrics. Detailed run evidence, checksums, logs and code snapshots are
+retained in the controlled archive. Further measured work and merge require
+separate approval.
+
+## Checkpoint 071 — 2026-12-09 — Midpoint independent review recorded
+
+ChatGPT documentation owner. Entry 075 / D-036 and [review disposition](reviews/ISSUE60_MIDPOINT_REVIEW.md) retain both reviewers' findings, corrections and disagreements; private PR #7 merged nine original review files unchanged. No scientific pivot or acceptance of new numerical gates. Preserve frozen D-035 outcomes and earlier decisions. Historical exploratory training records and the next-task authorization are being integrated separately. No further fitting or experiment in this documentation milestone.

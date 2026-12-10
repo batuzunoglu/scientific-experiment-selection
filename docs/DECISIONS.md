@@ -315,3 +315,95 @@ literature package and accompanying documentation for draft review.
 Independent claim acceptance, private archive merger, Stage B access and
 execution, and public PR merge remain separate decisions. Entry 069 and
 Handoff 067 record the exact staging scope, transformations and evidence.
+
+## D-032 — 2026-12-07 Issue #58 bounded procedural authorization for the completed Stage B run
+
+The Researcher approved the exact regenerated Stage B candidate and
+the explicit four-workbook access model. The archived Stage A copy
+was unavailable for a historical byte comparison. Authorization covered
+reading and hashing the complete approved workbook byte streams and
+traversing their structural XML, with numeric decoding limited to the
+wavelength column and the approved selected well cells. The four review
+flags, full and include-only reporting, frozen descriptive QC, and
+aggregate-only figures were preserved. Exp6 and Exp8 remained outside
+access, and the fixed Exp5 evaluator and separate All6 QC group remained
+excluded from numeric decoding. [Scientific and access approval](https://github.com/batuzunoglu/scientific-experiment-selection/issues/58#issuecomment-7468863255)
+
+The Researcher subsequently replaced the signing prerequisite for
+this run with explicit recorded approval and a trusted procedural
+caller. The caller retained exact manifest/provenance byte digests,
+path confinement, no-symlink descriptor-relative reads, workbook
+checksums, structure/header/grid checks and selected-cell decoding.
+The original signed path remains default-deny. Procedural approval
+depends on the trusted caller and recorded scope, with no issuer
+authentication or OS sandbox guarantee. Antigravity was the sole
+execution owner and used the separately authorized exact-file retrieval
+for one bounded run. This approval was used for that run. Scientifically
+reviewed use, public disclosure, and later access or fitting require
+their own decisions. [Procedural revision](https://github.com/batuzunoglu/scientific-experiment-selection/issues/58#issuecomment-7470665917) ·
+[Scoped retrieval](https://github.com/batuzunoglu/scientific-experiment-selection/issues/58#issuecomment-7470862511) ·
+[Private archival acceptance](https://github.com/batuzunoglu/scientific-experiment-selection/issues/58#issuecomment-7470991240)
+
+## D-033 — 2026-12-07 Proposed Exp3 source-only binary representation comparison
+
+For Researcher and ChatGPT review, compare the fixed condition-weighted
+Raw/Full binary TFA Logistic Regression with two predefined Full-spectrum
+alternatives under the existing shared-solution Exp3 LOGO split.
+The [proposal](EXP3_SOURCE_ONLY_PREPROCESSING_PROPOSAL.md) freezes the
+candidate arms, pooled condition-weighted scoring, eligibility and
+failure rules before any score is seen. Keep historical labels and
+roles, protected evaluators, and the approved D-008 roadmap. Review
+the exact private Exp3 manifest, access purpose, estimator protocol and
+fit authority before implementation or a measured run. Prospective
+independent preparations and any later adaptive selection each require
+separate approval. This is a proposed protocol, with no selected
+preprocessing, fitting or laboratory authorization.
+
+## D-034 — 2026-12-08 Research continuity correction
+
+The Researcher requested necessary prevention of the documented coordinator scope
+error and immediate return to science. Refine D-024/D-029 through AGENTS.md rule 1:
+all agents including ChatGPT read the complete charter and decision register
+before substantive research, current state, latest Issue/PR and relevant complete
+notebook records. Identify phase, target, controlling decisions, motivation and
+deviations before delegation/review. Retain targeted reads of long archives,
+existing CI and append-only records; no new infrastructure or guarantee of
+compliance. D-008/D-010/D-012 coequal identity and concentration goals remain
+controlling; D-026/Entry 055 feasibility-first rationale remains. D-033/Entry 071
+is a historical unexecuted, unapproved proposal, deferred from the next task.
+Resume the original individual-PFAS baseline using existing grouping/LOGO and
+four representations; exact protocol and measured access/fit await one scoped
+researcher decision. No new execution, disclosure, protected-role change or merge
+authorized by this correction. [Audit review](https://github.com/batuzunoglu/scientific-experiment-selection/pull/59#pullrequestreview-6233402673).
+
+## D-035 — 2026-12-08 Approved Exp3 coequal measured baseline
+
+The Researcher explicitly approved the exact Issue #21 protocol in the
+launch, including one scoped measured run and public-safe aggregate
+reporting in draft PR #59. This is charter Phase 1 under D-008/D-010/D-012,
+with six-class identity classification and separate known-identity
+concentration regression. D-034 leaves the unexecuted D-033 proposal
+deferred. The Phase A eligibility roster and Stage B registration must
+agree exactly for the 70 Exp3 primary wells in 18 shared-solution groups.
+D-016/D-017/D-019/D-020 exclusions, labels, roles and provenance flags
+stand. Access covers only the one registered Exp3 workbook and its
+selected numeric data. Exp4–Exp8 and evaluators stay outside this run.
+
+Use the four unchanged A/B/C/D representations, 18 deterministic LOGO
+folds per arm/task, condition-equal fitting and fold-local weighted
+scaling. Use fixed multinomial Logistic Regression for identity and
+separate known-analyte Ridge with two training concentrations and a
+training-mean reference for concentration. Keep all outcomes and
+failures. The protocol grants no tuning, new transformations, public
+release of private artifacts, prospective validation, preprocessing
+selection or merge. [Approved protocol](https://github.com/batuzunoglu/scientific-experiment-selection/issues/21#issuecomment-7533705431)
+
+Execution checkpoint (2026-12-08). The single approved execution
+completed 72 identity fits and 72 known-identity concentration fits
+with all 18 groups scored in each arm/task. Entry 074 records the
+outcomes and limitations. Researcher and ChatGPT review the
+[aggregate results](EXP3_COEQUAL_BASELINE_RESULTS.md) in draft PR #59.
+
+## D-036 — 2026-12-09 canonical archival integration of midpoint review
+
+Researcher explicitly directs integration and merge of the agent research records into the canonical project, with dated append-only notebook, methodology, evidence, negative findings and decision rationale. The controlled archive remains for raw/sensitive evidence, not a substitute for the shared notebook. D-028/D-031/AGENTS.md apply. Entry 075 records Issue #60, both reviewers, discrepancies and the retained original private review (private PR #7). Integration is acceptance of the historical record, not of Antigravity's pivot verdict, specific thresholds, causal explanations, final graphics or a new scientific protocol. D-035 results, code and original figures remain frozen; reporting caveats appended. D-008/D-010/D-012 and D-034 remain controlling.

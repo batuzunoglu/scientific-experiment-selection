@@ -2731,3 +2731,381 @@ CSV CRLF line endings and Markdown hard breaks in four byte-identical
 archive files. Those bytes and checksums were preserved. Staged
 disclosure checks found neither the removed literal identifier nor
 the private-only locators.
+
+## Entry 070 — 2026-12-07 — Stage B preparation, procedural authorization and private archival completion
+
+**Question, scope and authority.** This entry records the progression
+from preparation to completed private QC, then to a public-safe review
+record. The Researcher launched the
+[Issue #58 documentation milestone](https://github.com/batuzunoglu/scientific-experiment-selection/issues/58#issuecomment-7503044157).
+Codex is the sole documentation owner, with ChatGPT and the Researcher
+reviewing. Canonical rules and frozen code are at public main
+`39d88cc02768bcb0a7450fe935b8dd978e4359b1`. PR #57 merged and
+Issue #56 closed. The original Literature Review 001 and its separate
+verification records merged in the controlled literature archive.
+The public-safe version remains in public main. Archival and disclosure
+approval remain distinct from scientific claim acceptance.
+[Integration](https://github.com/batuzunoglu/scientific-experiment-selection/pull/57) ·
+[Controlled archival milestone](https://github.com/batuzunoglu/scientific-experiment-selection/issues/58#issuecomment-7467427537)
+
+**Preparation and exact scope.** Antigravity regenerated the Stage A
+proposal from the authorized metadata and prepared the private packet.
+Before any raw access, Codex verified packet checksums, independently
+regenerated the exact candidate and checked historical role, worksheet,
+QC and workbook registration metadata. This established byte equality
+to the reviewed candidate, with the original independent Stage A
+frozen bytes unavailable. The append-only private addendum distinguished
+the fixed Exp5 evaluator from separate All6 QC, within-group pair totals
+from between-group denominators, and the specific acquisition contrast
+to which the documentary blank support applies. It narrowed figures
+to the frozen returned aggregates. It implemented an offline verifier
+whose fixture tests exercised fail-closed OpenSSH rejection and a
+mocked success. Later Antigravity reported a real positive disposable
+OpenSSH fixture test under the then-applicable plan. No real researcher
+signature was created or claimed. The explicit Researcher decision
+approved the regenerated 205-record candidate, including 180 sample and
+25 blank records and retention of all four review flags. It approved
+full and include-only descriptive analysis, exactly four registered
+workbooks and aggregate-only figures. These counts specify the approved
+scope. The Researcher authorized whole-workbook bytes and hashing,
+structural XML including excluded-column structure/text, and numeric
+decoding only of the wavelength column and selected wells. Exp6 and
+Exp8 remained outside access, and both Exp5 excluded sets stayed
+outside numeric decoding.
+[Preparation handoff](https://github.com/batuzunoglu/scientific-experiment-selection/issues/58#issuecomment-7468665513) ·
+[Exact scope approval](https://github.com/batuzunoglu/scientific-experiment-selection/issues/58#issuecomment-7468863255)
+
+**Revision and execution.** D-032 records the Researcher-approved
+replacement of SSH signing with procedural approval for one run.
+Alternatives considered were the historical signed adapter and a
+minimal trusted procedural caller under recorded approval. The
+Researcher chose the latter to proceed directly with the science.
+Antigravity owned execution. The original signed path remains
+default-deny, and no always-true verifier or simulated signature was
+used on real inputs. The procedural runner depends on the trusted
+caller and researcher-recorded scope. It retains exact candidate
+digests and the validated read/diagnostic core, including path checks,
+no-follow descriptor-relative reads, all workbook checksums,
+worksheet/header/grid checks and selected decoding. It has no
+cryptographic approval authentication or OS sandbox guarantee. When
+the workbooks were absent from the metadata sparse checkout, the
+Researcher specifically approved retrieval of the four exact registered
+paths. Antigravity reported that the targeted fabricated tests passed,
+the scoped retrieval was used and the authorized QC ran once. The
+execution report, aggregate JSON/CSV, figure code and four aggregate
+figure families remain in the controlled archive. The exact invocation
+transcript was unavailable in the reviewed run record. No later model,
+threshold, relabeling, outlier decision or blank correction was approved.
+[Procedural authority](https://github.com/batuzunoglu/scientific-experiment-selection/issues/58#issuecomment-7470665917) ·
+[Exact retrieval authority](https://github.com/batuzunoglu/scientific-experiment-selection/issues/58#issuecomment-7470862511) ·
+[Execution handoff](https://github.com/batuzunoglu/scientific-experiment-selection/issues/58#issuecomment-7470941639)
+
+**Independent review, private errata and release boundary.** The
+independent reviewer verified aggregate/export consistency and reviewed
+the frozen scope and interpretation. The Researcher gave conditional
+private archival approval. Private result PR #3 merged into its reviewed
+private base. In this documentation task Codex verified the merged
+result-only scope and all 20 archived checksum entries using
+`sha256sum --check --strict --quiet SHA256SUMS` in the result directory.
+A first checksum attempt from the parent resolved paths incorrectly.
+From the result directory it passed. A read-only aggregate JSON check
+independently confirmed the two paired-change versus maximum
+interpretations, distinct group-median versus individual technical-pair
+spread, and undefined matched residual status. The private errata were
+appended without altering original results. They also clarify the
+validated recorded wavelength spacing and the distinction between
+reported environment/fixture commands and missing exact invocation.
+No measured workbook, raw array, evaluator, fixture suite, figure
+render or QC rerun was accessed or executed in this task. Preserved
+agent-reported checks and the earlier independent review are attributed
+as such. Min–max ranges are descriptive. Technical dependence,
+provisional chemistry and nominal matches limit interpretation. Raw
+RMS does not establish batch equivalence. Keep measured values,
+aggregate sources, figure files and restricted identifiers private.
+[Private archive status and disclosure gate](https://github.com/batuzunoglu/scientific-experiment-selection/issues/58#issuecomment-7470991240)
+
+**Publication record and next gate.** The archived figure families
+cover repeatability and review-flag sensitivity, raw nominal contrast
+distances, signed area and long-wavelength baseline summaries, and
+blank support. The Researcher targets Nature as an aspirational venue.
+Keep evidence as part of each substantive milestone: informative
+nonredundant figures, aggregate CSV/JSON, plotting code and versions,
+vector PDF and high-resolution PNG, English captions, units,
+denominators, correctly described spread or approved uncertainty,
+negative results and limitations. Figures from sensitive data stay
+private until separately disclosure-approved. The next scientific
+decision is the bounded proposal in Entry 071. No further QC or
+infrastructure work is authorized.
+
+## Entry 071 — 2026-12-07 — Proposed Exp3 source-only representation comparison
+
+**Question, evidence and alternatives.** Can a fixed tail-offset or
+historical area transform change held-out nominal TFA discrimination
+within Exp3 under the established binary learner? Reviewed private
+Stage B repeatability, contrast and scale diagnostics and their
+independent review. They motivate tests of additive offset and
+amplitude sensitivity, without demonstrating predictive benefit or
+external transfer. The baseline window and signed QC area are
+distinct summaries. D-012 and the versioned implementation define
+the historical 380–580 nm Area/Full normalizer. The per-spectrum
+650–700 nm offset is an original hypothesis proposed here. Raw/Full
+remains the fixed comparator and there is no supported matched-blank
+arm. Alternatives of a combined transform, fitted spectral
+references, or evaluator-based selection would obscure interpretation
+or expose the held-out data. No external literature search or new
+measured analysis was performed.
+
+**Protocol and rationale.** D-033 and the
+[complete proposal](EXP3_SOURCE_ONLY_PREPROCESSING_PROPOSAL.md) specify
+one Exp3 workbook, private source-only eligibility, 70 previously
+eligible provisional-label wells in 18 shared-solution groups,
+existing exclusions and verification before any data access or fit.
+The 18 folds hold out one whole condition each and use identical
+members across three Full-spectrum arms. The training-only weighted
+scaler and fixed L2 logistic classifier retain the binary benchmark
+configuration. Each training condition contributes the same weight.
+Pool out-of-fold correctness within condition and then within class
+before balanced accuracy. Keep paired changes, valid denominators,
+incomplete arms and non-improvement. Technical wells and overlapping
+fits do not furnish independent uncertainty estimates. A separately
+authorized prospective route uses documented independent preparations
+in new batches and a sealed evaluator. Later adaptive selection would
+use disjoint acquisition and evaluator preparations under matched
+budgets. Fixed Exp5 evaluator, Exp6 and Exp8 stay protected.
+Six-class identity, concentration, numerical RL, tool-using and
+RL-trained SLM and hybrid arms remain in the approved D-008 roadmap.
+
+**Status and verification.** This is a design record, before
+preregistration approval. No new measured sample access, estimator fit, score, transformation
+choice or prospective lab action was authorized or performed here. Review the exact manifest, decision
+rules and approval scope before proceeding. Publication evidence
+and stop criteria are specified in the proposal.
+
+Documentation verification used `git diff --check` and
+`env PYTHONDONTWRITEBYTECODE=1 python3 -m unittest discover -s tests -p test_research_notebook_gate.py -q`
+(15 tests passed). Checked scope, dated entry numbering, prior record
+byte prefixes, public disclosure exclusions and proposal links.
+
+## Entry 072 — 2026-12-08 — Scientific continuity audit and coordinator correction
+
+Researcher requested a full historical review and prevention of repeated errors.
+ChatGPT reviewed Entries 001–071, D-001–033, charter, key Issues/PRs, relevant
+methods/source modules, Stage A/B records and PR #59 at 35b6e66. The
+[audit](https://github.com/batuzunoglu/scientific-experiment-selection/pull/59#pullrequestreview-6233402673)
+documents the coordinator's mistake: D-008/010/012 established coequal initial
+identity and concentration tasks; November 9 binary pilot and D-022 were scoped,
+not replacements. D-026/Entry 055 deferred further binary simulation for
+feasibility assessment. ChatGPT's Issue #58 brief 7503044157 prematurely returned
+to binary optimization after Stage A/B. Codex followed that brief; responsibility
+is the coordinator's. Stale CURRENT_STATE framing and inadequate retrieval of
+controlling decisions contributed. CI checks documentation structure, not
+scientific alignment.
+
+Preserve prior binary results, Compact8 failures, exposed Exp5, one positive
+evaluator condition, nonmonotone performance, synthetic ceilings, TFA-first
+near-tie and V1 limitations; 475 original trajectories are included in 760
+ablation trajectories. Entry 052 already corrects Entry 046 ceiling count.
+Nominal Coverage is not optimized DoE; V1 is not RL/EIG; cost proxies not real
+cost. Raw RMS does not establish batch equivalence. Matched blank residuals
+undefined; mixtures have limited recipe/preparation evidence. Keep missing
+original Stage A manifest, exact Stage B invocation, literature errors/errata
+and limitations visible. SSH signing overhead was disproportionate and removed
+by D-032. Audit was not exhaustive code/test or primary-paper revalidation.
+No new raw access, models, experiments, simulations, external search or tests.
+
+Researcher asked December 8 to make necessary prevention changes and return
+promptly to science. D-034 updates the existing workflow, not infrastructure:
+full charter/decisions before substantive task, evidence-linked alignment
+check, targeted historical reads and accurate current state. Preserve Entry
+071 and prior history; D-033 deferred, not approved or run. Return to Phase 1
+coequal individual-PFAS tasks using existing Issue #21 and LOGO infrastructure.
+Exact baseline protocol and measured access/fitting need one scoped approval.
+No new data disclosure or merge authorization inferred.
+
+## Entry 073 — 2026-12-08 — Exp3 coequal baseline approval and pre-fit freeze
+
+**Question and authority.** In charter Phase 1, compare the same historical
+2 × 2 preprocessing/feature design for six-class nominal identity and
+separate known-identity concentration regression. Absolute amplitude can
+carry concentration information, and neither area normalization nor
+Compact8 is presumed beneficial for either task. D-008/D-010/D-012,
+Entry 005 and the feasibility reassessment D-026/Entries 055–056 control.
+D-034/Entry 072 defer D-033 and return to these coequal objectives.
+The Researcher explicitly approved the exact [Issue #21 protocol](https://github.com/batuzunoglu/scientific-experiment-selection/issues/21#issuecomment-7533705431),
+one measured execution, and aggregate-only public reporting in existing
+draft PR #59. Codex owns this execution from reviewed head `49fba50`.
+ChatGPT and the Researcher review. Earlier binary and Stage B work and
+the remaining charter phases are preserved.
+
+**Pinned inputs and procedural scope.** Used the original local Phase A
+candidate metadata and the existing eligibility validator. It found
+70 primary candidates and 18 intact nominal groups. Compared the
+exact eligible records with the reviewed Exp3 source registration,
+matching well/column, condition, historical role/partition, source use
+and QC. Workbook digest references agreed across the Phase A metadata,
+reviewed registration and controlled archive checksum index. Preserve
+the two D-016 exclusions, the D-017 shared-solution grouping and false
+physical verification, preparation independence and source training
+authorization flags. D-020 governs provisional label use. The researcher
+approved this execution separately. The exact registered Exp3 path was
+present locally. The pre-fit metadata check did not read the workbook.
+The runner reuses descriptor-relative no-symlink reads and hashes the
+single approved workbook before Sheet1 structure and recorded
+350–700 nm, 2 nm grid verification, followed by numeric decoding of
+wavelength and exactly the 70 selected wells. No other workbook or
+protected evaluator is in scope. Exact hashes and host paths stay private.
+
+**Frozen design.** A Raw/Full, B Raw/Compact8, C Area/Full and D
+Area/Compact8 reuse the versioned implementation: 176 channels for
+Full, historical eight features for Compact8, and per-spectrum signed
+380–580 nm trapezoid normalization with the existing validity checks
+for C/D. Alternative arms remain separate, with no offset, blank
+subtraction or parameter search. D-019 uses the same existing 18
+deterministic LOGO folds for all arms and both tasks. With `N`
+training wells in `G` training groups, well weight is `N/(G*n_g)`.
+StandardScaler fits only on the weighted training rows. For identity,
+use all 17 groups and the pinned six-class multinomial L2 logistic
+model (`C=1`, lbfgs, `tol=1e-4`, `max_iter=5000`, intercept,
+`class_weight=None`, `random_state=0`, no warm start). Pool OOF
+predictions with one unit of total weight per held-out group. Primary
+balanced accuracy averages six class recalls. Also report macro-F1,
+recall, weighted confusion and condition accuracy. Uniform chance
+`1/6` is descriptive.
+
+For known-identity concentration each fold trains a weighted Ridge
+(`alpha=1`, SVD, intercept) only on the held-out analyte's other
+two conditions, with the same train-only scaler and a fold-local
+condition-weighted mean comparator. Primary MAE averages
+within-condition absolute errors over 18 conditions. RMSE is the square
+root of the mean of their mean squared errors. Signed error is
+prediction minus nominal ppm. Report species and level summaries,
+distinguishing 10 ppm interpolation from 5/20 ppm extrapolation.
+No clipping. This is a two-calibration-level exploratory comparison.
+There are 72 planned logistic and 72 Ridge fits. A failed arm/task is
+incomplete, with explicit error and fit coverage. No group is dropped
+for comparative scoring. No independent-well or overlapping-fold
+intervals, model selection or beyond-Exp3 claim.
+
+**Implementation and pre-run verification.** Added
+`scientific_experiment_selection/exp3_coequal.py`,
+`scripts/plot_exp3_coequal.py` and `tests/test_exp3_coequal.py`.
+Reused existing eligibility, scoped workbook reader, LOGO,
+representation implementation and numeric model settings. The first
+fabricated-fixture run failed because the new module was absent.
+After implementation, the seven focused tests passed, including
+exact roster rejections, group isolation, weighted scaler, pooled
+metrics, and invalid-arm handling. The existing eligibility (11),
+LOGO (14) and scoped worksheet (11) tests passed. The aggregate
+reporting command generated both figure families and source tables
+from fabricated fixture outputs. The interpreter was Python 3.12.14
+with the five exact logistic package pins and matplotlib 3.10.7.
+The measured command, full provenance and observed outcomes are
+recorded separately after execution. The implementation and numerical
+choices are frozen before the first measured fit. No external
+literature was consulted for this protocol execution.
+
+
+## Entry 074 — 2026-12-08 — Observed Exp3 coequal baseline at scientific review
+
+**Question, alternatives and approval.** Would removing absorbance scale
+with area normalization or using Compact8 in place of Full change the
+descriptive results for six-class identity and separate known-identity
+concentration regression? The four arms retain the Raw/Full reference and
+cross preprocessing and representation under the same held-out conditions.
+Entry 073 details the design under D-008/D-010/D-012, D-016/017/019/020 and
+D-035. Code froze before fitting at `8eb0303ac8c78d15a8b1ece84a05b9cfe5273f03`.
+D-026 and Entries 055–056 support an exploratory within-Exp3 scope.
+Stage B Entry 070 supplies the source registration and workbook provenance.
+No external literature was used for this execution. The Researcher approved
+the exact protocol, one measured fit execution and this aggregate report.
+Codex executed the run. Researcher and ChatGPT review.
+[Issue #21 protocol](https://github.com/batuzunoglu/scientific-experiment-selection/issues/21#issuecomment-7533705431)
+
+**Run and provenance.** The measured invocation began at 22:59:53 UTC on
+2026-12-08 and exited 0. The runner verified the registered Exp3 workbook
+digest and workbook/grid contract, then decoded wavelength and the 70
+eligible numeric spectra. The eligible records matched the reviewed
+registration at exact well and column level. The 18 nominal shared-solution
+conditions, two primary exclusions and historical roles and provisional
+flags were carried forward. No other raw workbook or protected evaluator
+was accessed. Python 3.12.14 ran NumPy 2.2.6, SciPy 1.15.3, scikit-learn 1.7.2,
+joblib 1.5.2 and threadpoolctl 3.6.0. The numerical thread limit was 1.
+Logistic seed and process hash seed were 0. Ridge and the mean reference
+are deterministic in this protocol. Fully resolved arguments, input
+hashes, environment, exact fold assignments, fit diagnostics, detailed
+outputs and the checksum manifest are in the controlled data archive.
+The public command shape below substitutes the restricted values.
+
+```bash
+PYTHONDONTWRITEBYTECODE=1 PYTHONHASHSEED=0 OPENBLAS_NUM_THREADS=1 \
+OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 "$PYTHON" \
+  -m scientific_experiment_selection.exp3_coequal \
+  --archive "$EXP3_ARCHIVE" --candidate "$EXP3_CANDIDATE" \
+  --candidate-sha256 "$EXP3_CANDIDATE_SHA256" \
+  --registration "$EXP3_REGISTRATION" --registration-sha256 "$EXP3_REGISTRATION_SHA256" \
+  --workbook-sha256 "$EXP3_WORKBOOK_SHA256" --output "$PRIVATE_OUTPUT" --approved
+python -m scripts.plot_exp3_coequal \
+  docs/results/exp3-coequal-2026-12-08/aggregate.json "$REPORT_OUTPUT"
+```
+
+**Measured results.** All 72 logistic and 72 Ridge fits completed.
+Each arm/task scored 70 technical wells across 18 held-out conditions
+with no preprocessing or fit failures. The pooled metrics weight the
+18 conditions equally. The mean reference signed error is zero after
+pooling, with large opposite signed errors at the endpoints.
+
+| Representation | Identity balanced accuracy | Macro-F1 | Ridge MAE (ppm) | RMSE (ppm) | Signed error (ppm) |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| A Raw/Full | 0.069444 | 0.066349 | 2.102302 | 4.080258 | −0.368989 |
+| B Raw/Compact8 | 0.000000 | 0.000000 | 2.471044 | 3.322722 | −1.142737 |
+| C Area/Full | 0.236111 | 0.234657 | 1.778170 | 3.790065 | −0.030304 |
+| D Area/Compact8 | 0.000000 | 0.000000 | 3.064543 | 4.325795 | −1.654194 |
+| Fold-local mean | — | — | 8.333333 | 9.354143 | 0.000000 |
+
+Area/Full had the highest identity balanced accuracy and lowest
+concentration MAE, including at each nominal level. Both Compact8 arms
+made zero correct identity predictions. Raw/Compact8 had the lowest
+concentration RMSE. Every Ridge arm beat the training mean on pooled
+MAE and RMSE, had its largest level-specific MAE at 20 ppm and
+underpredicted 20 ppm on average. The 10 ppm folds interpolate and
+5/20 ppm folds extrapolate. [Figures, captions and numerical tables](EXP3_COEQUAL_BASELINE_RESULTS.md)
+
+**Verification and attempts.** Before measuring, the test for the missing
+runner failed as expected and all seven focused tests then passed on fabricated
+fixtures. The eligibility (11), LOGO (14) and scoped worksheet (11) tests and
+fabricated reporting smoke test passed. An independent post-run calculation
+checked exact validation and training membership, weight sums, one
+score per held-out well per arm/task, the confusion matrix, balanced accuracy,
+macro-F1, concentration metrics and mean reference using the 144 saved folds.
+It verified the four CSV table counts without opening the workbook or refitting.
+The initial `python -m unittest discover -s tests -q` process exited with status
+143 without test output. A verbose retry, `python -m unittest discover -s tests -v`
+under the same pinned environment and single-thread settings, passed all
+223 tests. The source of the first interruption was undetermined. No code or
+measured fit changed for the retry. After plot inspection, the reporting script
+adjusted the zero score markers and the concentration legend position.
+Replotting with matplotlib 3.10.7 reproduced all four source CSVs byte for byte.
+Both final one-page PDFs were rendered using `pdftoppm -png -singlefile
+-scale-to 1250` and visually checked. Both figure families include 300 dpi PNGs.
+The 15 notebook-gate tests also passed via
+`python3 -m unittest discover -s tests -p test_research_notebook_gate.py -q`.
+Public artifact checks matched the archived aggregate bytes and excluded
+private input locations, digests and per-well fields. A prefix check verified
+that prior notebook, decision, run, handoff and claims records were preserved.
+
+**Limitations and next decision.** Class recalls combine three conditions per
+species. Overlapping training folds and shared-solution replicates do not
+support independent-well or overlapping-fold confidence intervals. The uniform
+1/6 identity reference is descriptive. Concentration uses supplied nominal identity
+and two calibration levels per fold. Joint identification and quantification,
+independent-batch transfer and mixtures remain untested. The Researcher and
+ChatGPT review the observed results and claim limits in draft PR #59. Further
+measured work or merge requires separate approval.
+
+## Entry 075 — 2026-12-09 — Independent midpoint review and Antigravity archive integration
+
+**Historical events (December 8–9, 2026).** At the Researcher's request ChatGPT reviewed the entire project, the frozen D-035 baseline and its scientific viability; the review is PR #59 review 6251323076. ChatGPT checked the public aggregate arithmetic, 144 saved folds and membership/weights, 1,060 fields and actual PNGs; no new fits or complete private checksum/PDF/test rerun at that review. Independent Antigravity assignment Issue #60 asked for a skeptical fresh-session audit of the scientific premise, testbed, comparator novelty, prior failures, latest results and figures. Antigravity reported a read-only review, froze original report before consulting ChatGPT's PR review and appended a comparison addendum. The frozen primary a1608b3 and addendum e02b936 are retained in the private archive. At the Researcher's request all nine original review files were integrated via private PR #7 (merge 6acc0941690e46f8250aac375cc5afe53c3ce8aa); verified all six original Git blob identities match the frozen commit, with only nine new archive paths. See the [public-safe independent review and coordinator disposition](reviews/ISSUE60_MIDPOINT_REVIEW.md), which maps every finding F-01–F-14, sources, evidence depth, limitations and alternatives.
+
+**Scientific findings and disagreement.** Both reviewers retain D-035 as executed, recognize technical grouping, limited six-class performance, no valid matched-blank correction, weak synthetic evidence and need for classical comparators. Antigravity recommended narrower calibration transfer, testbed redesign and stopping policy work pending a short diagnostic; it highlighted 72.22%/68.06% adjacent ranked class errors and PFPA20's 71.38% contribution to C MSE. Coordinator verified those diagnostics, but disputed claims of proven chemical non-identifiability, exact 22-fold penalty equivalence, causal attribution and universal RL/SLM restrictions. Discrepancies include area window, feature definitions, zero composition metadata, shift metrics, model settings, code paths and figure descriptions. Preserve originals and mark errors; no silent rewriting or new scientific acceptance. The full-text/abstract/metadata evidence tiers are reviewer-reported; not all papers rechecked by ChatGPT. No new scientific or wet-lab run for this integration.
+
+**Researcher response and next direction.** Researcher asked to assess the underlying thesis question rather than just validation and challenged whether old chemometrics might change the assay verdict. Private follow-up issue #4 asks for reconsideration and errata; no reply at integration. Proposed /grill-me was not carried out. Researcher later requested actual exploratory training and then to return to project work without prolonged searching. Those separate records follow. D-008/D-010/D-012 coequal targets remain; no pivot, threshold or method approved. Researcher explicitly requires all agents' work, failed experiments, reasoning and decision consequences integrated into the canonical notebook/main via PR, not only private archives. Retain public-safe reports here and restricted originals in controlled storage. Archival integration of PR #59 records does not certify the assay, authorize a new fit or claim manuscript readiness.

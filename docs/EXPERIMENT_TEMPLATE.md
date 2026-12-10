@@ -341,3 +341,47 @@ matches and test outcome at review.
 - **Gate.** Review local Entry 067 and Issue #55 handoff. The single
   runner's success does not guarantee future hardware availability.
   The tested PR remains draft and no additional CI run was triggered.
+
+## Run record — Issue #58 bounded Stage B QC and review continuity (2026-12-07)
+
+- **Evidence kind and provenance.** One completed measured descriptive
+  QC run by Antigravity, followed by conditional private archival
+  approval. Public guard/diagnostics `39d88cc`. Exact metadata and
+  measured results remain in the controlled private archive.
+- **Authority.** D-032 and the
+  [procedural approval](https://github.com/batuzunoglu/scientific-experiment-selection/issues/58#issuecomment-7470665917)
+  retained the exact approved scope and the validated read and
+  descriptive algorithms. The historical signature mechanism remains
+  preserved. No real signature was used.
+- **Commands and evidence.** Archived environment and fixture/plot
+  commands are recorded privately. The exact measured invocation
+  transcript was unavailable. Codex verified the existing archive
+  checksum manifest and read existing aggregate fields to prepare an
+  append-only caption/provenance erratum. No measured rerun, model
+  fitting or figure generation took place during this review.
+- **Status.** [Entry 070](RESEARCH_LAB_NOTEBOOK.md#entry-070--2026-12-07--stage-b-preparation-procedural-authorization-and-private-archival-completion)
+  records the scope, evidence limits and figure requirements. Public
+  results disclosure and the proposed next experiment are separate
+  decisions.
+
+
+## Run record — Exp3 coequal measured baselines (Issue #21, 2026-12-08)
+
+- **Data and run.** One registered Exp3 workbook, 70 provisional wells,
+  18 nominal shared-solution conditions, two existing primary exclusions.
+  The controlled archive contains the exact run arguments, verified input
+  hashes, fold and fit provenance, runtime versions and artifact checksums.
+  Fitted code frozen at `8eb0303ac8c78d15a8b1ece84a05b9cfe5273f03`.
+- **Design.** Four fixed representations and 18 LOGO folds per arm/task.
+  Logistic Regression identity uses all 17 other conditions. Known-identity
+  Ridge uses the other two levels for that species. Train-only weighted
+  scaling and condition-equal scores in both tasks. Fold-local mean reference
+  for concentration. Logistic and process hash seeds were 0.
+- **Commands and outcome.** Entry 074 and the results report give the public
+  measured command shape and runnable aggregate-only reporting command.
+  72 Logistic Regression and 72 Ridge fits completed. Independent fold and
+  score verification passed without refitting. All 223 tests passed on local
+  retry. Results are measured, with fabricated fixtures used for testing.
+  [Methods, commands and aggregate results](EXP3_COEQUAL_BASELINE_RESULTS.md)
+- **Status.** Observed within-Exp3 results at draft PR #59 scientific review.
+  Identity is descriptive and known-identity concentration exploratory.
