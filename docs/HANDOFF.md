@@ -1089,3 +1089,7 @@ separate approval.
 ## Checkpoint 071 — 2026-12-09 — Midpoint independent review recorded
 
 ChatGPT documentation owner. Entry 075 / D-036 and [review disposition](reviews/ISSUE60_MIDPOINT_REVIEW.md) retain both reviewers' findings, corrections and disagreements; private PR #7 merged nine original review files unchanged. No scientific pivot or acceptance of new numerical gates. Preserve frozen D-035 outcomes and earlier decisions. Historical exploratory training records and the next-task authorization are being integrated separately. No further fitting or experiment in this documentation milestone.
+
+## Checkpoint 072 — 2026-12-09 — Exploratory screens integrated; Codex next
+
+Read D-037, Entries 075–080, [independent review](reviews/ISSUE60_MIDPOINT_REVIEW.md), [coordinator report](COORDINATOR_EXPLORATORY_RESULTS.md) and exact controlled archive issue #5 assignment before work. Private PR #6 contains the original five CSVs and prior transient summaries, private PR #7 the immutable Antigravity review. Both archives merged. Canonical public record holds all configuration-level aggregate tables and rationale; restricted original predictions stay private. Exp8 exposed, no further use. Owner Codex for scoped retrospective Exp3/5 pairwise, matched-level identity and known-identity concentration diagnostic, one isolated writer; no new broad search or policy work. Review only after outputs, evidence and notebook update. No requirement to rerun earlier transient screens or await the uncompleted private review follow-up #4.

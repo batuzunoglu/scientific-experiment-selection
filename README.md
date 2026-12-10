@@ -40,7 +40,7 @@ Details: [measured pilot results](docs/MEASURED_PILOT_RESULTS.md), [figure/metho
 
 **Adaptive V1 ablation (D-025, 2026-12-02).** The fixed exposed grid yielded 760 trajectories and 9,880 checkpoints, with exact reproduction of all 475 Issue #41 trajectories. TFA-first + Coverage improved full-window mean BA over Coverage by 4.350 percentage points, essentially matching V1 across the grid. V1’s comparison with Updated LR / Zero Shift varied by regime. The results support exploratory mechanism diagnosis on simulated spectra. [Issue #45](https://github.com/batuzunoglu/scientific-experiment-selection/issues/45) · [Run record](docs/EXPERIMENT_TEMPLATE.md#run-record--adaptive-v1-ablation-issue-45-2026-12-02) · [Exports](docs/results/adaptive_ablation/) · [Figures](docs/figures/adaptive_ablation/)
 
-**Protected data:** Exp8 remains locked; neither outcomes nor spectra are available for method selection or tuning. Exp5 is historically exposed and cannot be made pristine by refitting. Any future validation must distinguish held-out group results, genuinely independent preparations and new batches.
+**Data exposure update (D-037):** Exp8 was evaluated in a researcher-requested exploratory study and is no longer an untouched holdout. Do not use it for further method development. Exp5 is historically exposed and cannot be made pristine by refitting. See the [exploratory research record](docs/COORDINATOR_EXPLORATORY_RESULTS.md) and current scoped diagnostic. Any future validation must distinguish held-out group results, genuinely independent preparations and new batches.
 
 ## Run available synthetic checks / reproduce public figures
 
@@ -95,4 +95,4 @@ MPLCONFIGDIR=/tmp/nes-45-mpl .venv/bin/python -m scientific_experiment_selection
 
 ## Research integrity
 
-Never present synthetic outputs as laboratory measurements or provisional labels as independently verified chemistry. Never choose a policy by repeatedly tuning against the fixed Exp5 evaluator, and never expose Exp8 to model/selector development. Keep original raw files unchanged and private; document permissions and provenance before publishing. Scientific/methodological changes require a dated notebook entry, researcher review and a scoped PR rather than direct pushes to `main`.
+Never present synthetic outputs as laboratory measurements or provisional labels as independently verified chemistry. Never choose a policy by tuning against an evaluator. Exp8 is already exposed and remains excluded from further model/selector development; protect genuinely new final test data. Keep original raw files unchanged and private; document permissions and provenance before publishing. Scientific/methodological changes require a dated notebook entry, researcher review and a scoped PR rather than direct pushes to `main`.

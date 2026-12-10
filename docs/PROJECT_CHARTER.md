@@ -36,3 +36,5 @@ Work begins at [Issue #5](https://github.com/batuzunoglu/scientific-experiment-s
 Document every new substantive methodological decision and observed outcome in the append-only [Research Lab Notebook](RESEARCH_LAB_NOTEBOOK.md), distinguishing approvals, proposals and past experimental evidence.
 
 **Open technical decisions:** exact supervised targets and split approvals; action/state space; reward weights; group/batch independence; simulator reliability; model adaptation procedure; experiment costs and protocols; SLM training feasibility. These are engineering/research choices to test and document, not reasons to drop the committed RL or agent comparison arms.
+
+**Historical split amendment (2026-12-09, D-037):** the above proposed Exp8 final holdout was used in the researcher-requested exploratory evaluation (Entry 077). It is exposed and excluded from further method development; future independent final evaluation requires new preparations/batches. All scientific objectives remain unchanged.

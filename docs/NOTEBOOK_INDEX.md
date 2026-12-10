@@ -2,7 +2,7 @@
 
 The full [Research Lab Notebook](RESEARCH_LAB_NOTEBOOK.md) remains the append-only source of truth. This navigation guide is intentionally short and is not a replacement for exact methods, approvals or findings.
 
-## Topic map (historical through Entry 075)
+## Topic map (historical through Entry 080)
 | Topic | Notebook entries | Decision / other source |
 | --- | --- | --- |
 | Research goals, two analytical tasks, raw controls, documentation rules | 001–006 | D-008, D-010–013; PROJECT_CHARTER.md |
@@ -44,6 +44,11 @@ The full [Research Lab Notebook](RESEARCH_LAB_NOTEBOOK.md) remains the append-on
 | Observed Exp3 coequal baselines at draft review | 074 | Issue #21; PR #59; EXP3_COEQUAL_BASELINE_RESULTS.md; HANDOFF 070 |
 
 | Midpoint independent reviews, errors, scientific disagreement and archive integration | 075 | D-036; Issue #60; reviews/ISSUE60_MIDPOINT_REVIEW.md; HANDOFF 071 |
+
+| Historical PLS-DA reconstruction and Exp3 search | 076 | COORDINATOR_EXPLORATORY_RESULTS.md |
+| Exp8 exploratory evaluation and exposure correction | 077 | D-037; exp8_aggregate.csv |
+| Bidirectional feature screen | 078 | COORDINATOR_EXPLORATORY_RESULTS.md; results/coordinator-exploratory-2026-12-09/ |
+| Scientific reassessment, resumption and canonical integration | 079–080 | D-037; HANDOFF 072; controlled archive issue #5 |
 
 The topic map need not duplicate every later entry. Use the live heading index below to locate newer entries, including any correction or superseding decision. Task owners may add a compact topic row when a new research milestone begins.
 
