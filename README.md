@@ -1,6 +1,6 @@
 # Scientific Experiment Selection
 
-**Project status (2026-12-02).** The retrospective measured pilot and original Adaptive V1 synthetic benchmarks are complete. The Issue #45 mechanism ablation is at the scientific review gate.
+**Project status (2026-12-09).** Phase 1 coequal identity and known-identity concentration baselines have been executed and critically reviewed. See the [current state](docs/CURRENT_STATE.md) and [midpoint review disposition](docs/reviews/ISSUE60_MIDPOINT_REVIEW.md). No validated sensor, selected learner or policy superiority established.
 
 ## Research objective
 
@@ -32,7 +32,7 @@ Details: [measured pilot results](docs/MEASURED_PILOT_RESULTS.md), [figure/metho
 
 ## Current research direction and pending decisions
 
-**Recorded researcher direction.** Logistic Regression remains the primary model family. The Compact8/1-NN comparison is deferred, and the historical Compact8 results remain part of the record. The current review covers synthetic model-adaptive next-experiment selection. [Issue #36](https://github.com/batuzunoglu/scientific-experiment-selection/issues/36)
+**Historical direction (D-021).** Logistic Regression was retained for the initial binary pilot. D-034/D-035 returned to the charter's coequal Phase 1 analytical objectives. No universal representation or learner winner established. [Issue #36](https://github.com/batuzunoglu/scientific-experiment-selection/issues/36)
 
 **First adaptive benchmark (D-022, 2026-12-01).** Adaptive V1, Random (seeds 7, 11, 19), and DoE/Coverage all reached 1.000 balanced accuracy, TFA sensitivity, and specificity at every budget from 0 to 12. This synthetic fixture has one positive held-out condition, and the ceiling at budget zero leaves no room to distinguish policy performance. [Issue #39](https://github.com/batuzunoglu/scientific-experiment-selection/issues/39) · [Run record](docs/EXPERIMENT_TEMPLATE.md#run-record--synthetic-adaptive-selection-v1-2026-12-01) · [Full results](docs/results/adaptive-v1-synthetic.json) · [Performance-versus-budget plots](docs/figures/adaptive_v1/performance-versus-budget.png)
 

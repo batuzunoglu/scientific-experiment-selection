@@ -1085,3 +1085,7 @@ interrupted initial test process. Independent checks verified the saved folds
 and metrics. Detailed run evidence, checksums, logs and code snapshots are
 retained in the controlled archive. Further measured work and merge require
 separate approval.
+
+## Checkpoint 071 — 2026-12-09 — Midpoint independent review recorded
+
+ChatGPT documentation owner. Entry 075 / D-036 and [review disposition](reviews/ISSUE60_MIDPOINT_REVIEW.md) retain both reviewers' findings, corrections and disagreements; private PR #7 merged nine original review files unchanged. No scientific pivot or acceptance of new numerical gates. Preserve frozen D-035 outcomes and earlier decisions. Historical exploratory training records and the next-task authorization are being integrated separately. No further fitting or experiment in this documentation milestone.

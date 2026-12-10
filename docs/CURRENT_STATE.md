@@ -1,6 +1,6 @@
 # Current research state
 
-Updated 2026-12-08. Navigation only. Read the complete charter and decision register before substantive research. D-034 / Entry 072 correct the previous snapshot.
+Updated 2026-12-09. Navigation only. Read the complete charter and decision register before substantive research. D-034 / Entry 072 correct the previous snapshot.
 
 ## Approved objectives
 - Charter, D-008/D-010/D-012: Phase 1 has two coequal initial tasks: six-class single-PFAS identity and separate known-identity concentration regression. Compare Raw/Full, Raw/Compact8, Area/Full and Area/Compact8; no universal winner established.
@@ -16,7 +16,7 @@ Updated 2026-12-08. Navigation only. Read the complete charter and decision regi
 
 ## Scientific review gate — Phase 1
 - D-033 / Entry 071 binary preprocessing proposal is deferred, unapproved and not run. It prematurely returned to the old pilot after D-026 feasibility reassessment. Preserve historical proposal and review.
-- Researcher and ChatGPT review the two Exp3 baseline tasks in draft PR #59. Review the adverse identity results, the concentration error trade-off and the limits on manuscript use. Further measured runs, method choices and merge require separate approval.
+- D-036 / Entry 075 records the independent midpoint review and coordinator corrections. Historical D-035 results are archived, not accepted as reliable chemical identification or final publication figures. [Review disposition](reviews/ISSUE60_MIDPOINT_REVIEW.md). Separate exploratory records and updated holdout status follow in the next integration; no new fit under this archival milestone.
 - Mixtures and blank-informed selection remain feasibility questions; do not repurpose protected roles. Prospective independent preparations/batches are needed for transfer claims.
 
 ## Boundaries

@@ -2,7 +2,7 @@
 
 The full [Research Lab Notebook](RESEARCH_LAB_NOTEBOOK.md) remains the append-only source of truth. This navigation guide is intentionally short and is not a replacement for exact methods, approvals or findings.
 
-## Topic map (historical through Entry 074)
+## Topic map (historical through Entry 075)
 | Topic | Notebook entries | Decision / other source |
 | --- | --- | --- |
 | Research goals, two analytical tasks, raw controls, documentation rules | 001–006 | D-008, D-010–013; PROJECT_CHARTER.md |
@@ -42,6 +42,8 @@ The full [Research Lab Notebook](RESEARCH_LAB_NOTEBOOK.md) remains the append-on
 | Scientific continuity correction and return to coequal baseline tasks | 072 | D-034; PR #59 review 6233402673; HANDOFF 069 |
 | Exp3 coequal protocol approval, eligibility verification and pre-fit freeze | 073 | Issue #21 comment 7533705431; D-035; freeze `8eb0303` |
 | Observed Exp3 coequal baselines at draft review | 074 | Issue #21; PR #59; EXP3_COEQUAL_BASELINE_RESULTS.md; HANDOFF 070 |
+
+| Midpoint independent reviews, errors, scientific disagreement and archive integration | 075 | D-036; Issue #60; reviews/ISSUE60_MIDPOINT_REVIEW.md; HANDOFF 071 |
 
 The topic map need not duplicate every later entry. Use the live heading index below to locate newer entries, including any correction or superseding decision. Task owners may add a compact topic row when a new research milestone begins.
 

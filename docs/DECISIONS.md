@@ -403,3 +403,7 @@ completed 72 identity fits and 72 known-identity concentration fits
 with all 18 groups scored in each arm/task. Entry 074 records the
 outcomes and limitations. Researcher and ChatGPT review the
 [aggregate results](EXP3_COEQUAL_BASELINE_RESULTS.md) in draft PR #59.
+
+## D-036 — 2026-12-09 canonical archival integration of midpoint review
+
+Researcher explicitly directs integration and merge of the agent research records into the canonical project, with dated append-only notebook, methodology, evidence, negative findings and decision rationale. The controlled archive remains for raw/sensitive evidence, not a substitute for the shared notebook. D-028/D-031/AGENTS.md apply. Entry 075 records Issue #60, both reviewers, discrepancies and the retained original private review (private PR #7). Integration is acceptance of the historical record, not of Antigravity's pivot verdict, specific thresholds, causal explanations, final graphics or a new scientific protocol. D-035 results, code and original figures remain frozen; reporting caveats appended. D-008/D-010/D-012 and D-034 remain controlling.
