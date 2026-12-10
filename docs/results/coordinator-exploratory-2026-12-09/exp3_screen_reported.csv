@@ -1,0 +1,92 @@
+representation,model,split,condition_BA,condition_equal_well_BA
+Raw Compact8,Centroid,Balanced3,0.0000,0.0417
+Raw Compact8,Centroid,LOCO,0.2222,0.2361
+Raw Compact8,Centroid,LOGO,0.1111,0.0833
+Raw Compact8,Linear KRR,Balanced3,0.0000,0.0278
+Raw Compact8,Linear KRR,LOCO,0.1667,0.1667
+Raw Compact8,Linear KRR,LOGO,0.0000,0.0000
+Raw Compact8,RBF KRR,Balanced3,0.0000,0.0000
+Raw Compact8,RBF KRR,LOCO,0.1667,0.1806
+Raw Compact8,RBF KRR,LOGO,0.0000,0.0000
+Raw Compact8,PLSDA3,Balanced3,0.0000,0.0278
+Raw Compact8,PLSDA3,LOCO,0.2222,0.1667
+Raw Compact8,PLSDA6,Balanced3,0.0556,0.0833
+Raw Compact8,PLSDA6,LOCO,0.3333,0.2917
+Area Compact8,Centroid,Balanced3,0.0000,0.0417
+Area Compact8,Centroid,LOCO,0.2222,0.2361
+Area Compact8,Centroid,LOGO,0.1111,0.1111
+Area Compact8,Linear KRR,Balanced3,0.0000,0.0139
+Area Compact8,Linear KRR,LOCO,0.2222,0.2361
+Area Compact8,Linear KRR,LOGO,0.0000,0.0000
+Area Compact8,RBF KRR,Balanced3,0.0000,0.0000
+Area Compact8,RBF KRR,LOCO,0.1667,0.1806
+Area Compact8,RBF KRR,LOGO,0.0000,0.0000
+Area Compact8,PLSDA3,Balanced3,0.0000,0.0000
+Area Compact8,PLSDA3,LOCO,0.2222,0.2083
+Area Compact8,PLSDA6,Balanced3,0.1111,0.1389
+Area Compact8,PLSDA6,LOCO,0.3333,0.3472
+Raw Full176,Centroid,Balanced3,0.1667,0.1944
+Raw Full176,Centroid,LOCO,0.3333,0.2361
+Raw Full176,Centroid,LOGO,0.1111,0.0972
+Raw Full176,Linear KRR,Balanced3,0.1667,0.2500
+Raw Full176,Linear KRR,LOCO,0.3889,0.2361
+Raw Full176,Linear KRR,LOGO,0.1111,0.0833
+Raw Full176,RBF KRR,Balanced3,0.0556,0.0972
+Raw Full176,RBF KRR,LOCO,0.1667,0.1806
+Raw Full176,RBF KRR,LOGO,0.0556,0.0972
+Raw Full176,PLSDA3,Balanced3,0.1667,0.1944
+Raw Full176,PLSDA3,LOCO,0.2778,0.2083
+Raw Full176,PLSDA6,Balanced3,0.3889,0.2917
+Raw Full176,PLSDA6,LOCO,0.3333,0.3333
+Area Full176,Centroid,Balanced3,0.1111,0.1111
+Area Full176,Centroid,LOCO,0.3333,0.2361
+Area Full176,Centroid,LOGO,0.2222,0.1944
+Area Full176,Linear KRR,Balanced3,0.2778,0.2778
+Area Full176,Linear KRR,LOCO,0.3889,0.3333
+Area Full176,Linear KRR,LOGO,0.0556,0.0833
+Area Full176,RBF KRR,Balanced3,0.0000,0.0833
+Area Full176,RBF KRR,LOCO,0.1667,0.1944
+Area Full176,RBF KRR,LOGO,0.0000,0.0278
+Area Full176,PLSDA3,Balanced3,0.2778,0.2361
+Area Full176,PLSDA3,LOCO,0.2222,0.2778
+Area Full176,PLSDA6,Balanced3,0.4444,0.3194
+Area Full176,PLSDA6,LOCO,0.5000,0.4167
+Baseline Full111,Centroid,Balanced3,0.2222,0.1528
+Baseline Full111,Centroid,LOCO,0.3333,0.2500
+Baseline Full111,Centroid,LOGO,0.2222,0.1667
+Baseline Full111,Linear KRR,Balanced3,0.2222,0.1528
+Baseline Full111,Linear KRR,LOCO,0.2778,0.1944
+Baseline Full111,Linear KRR,LOGO,0.0556,0.0556
+Baseline Full111,RBF KRR,Balanced3,0.0000,0.0000
+Baseline Full111,RBF KRR,LOCO,0.0556,0.1111
+Baseline Full111,RBF KRR,LOGO,0.0000,0.0139
+Baseline Full111,PLSDA3,Balanced3,0.2222,0.1667
+Baseline Full111,PLSDA3,LOCO,0.3333,0.2639
+Baseline Full111,PLSDA6,Balanced3,0.2222,0.2083
+Baseline Full111,PLSDA6,LOCO,0.4444,0.3194
+SG derivative111,Centroid,Balanced3,0.2222,0.1389
+SG derivative111,Centroid,LOCO,0.3333,0.2500
+SG derivative111,Centroid,LOGO,0.1667,0.1111
+SG derivative111,Linear KRR,Balanced3,0.1667,0.2778
+SG derivative111,Linear KRR,LOCO,0.4444,0.3750
+SG derivative111,Linear KRR,LOGO,0.0556,0.0833
+SG derivative111,RBF KRR,Balanced3,0.0000,0.0139
+SG derivative111,RBF KRR,LOCO,0.1667,0.2222
+SG derivative111,RBF KRR,LOGO,0.0000,0.0000
+SG derivative111,PLSDA3,Balanced3,0.2222,0.2639
+SG derivative111,PLSDA3,LOCO,0.5000,0.3611
+SG derivative111,PLSDA6,Balanced3,0.1667,0.2500
+SG derivative111,PLSDA6,LOCO,0.3889,0.3056
+Optical8 no blank,Centroid,Balanced3,0.0000,0.0139
+Optical8 no blank,Centroid,LOCO,0.3333,0.2361
+Optical8 no blank,Centroid,LOGO,0.0556,0.0556
+Optical8 no blank,Linear KRR,Balanced3,0.0000,0.0417
+Optical8 no blank,Linear KRR,LOCO,0.1667,0.1944
+Optical8 no blank,Linear KRR,LOGO,0.0000,0.0278
+Optical8 no blank,RBF KRR,Balanced3,0.0000,0.0000
+Optical8 no blank,RBF KRR,LOCO,0.1111,0.1111
+Optical8 no blank,RBF KRR,LOGO,0.0000,0.0000
+Optical8 no blank,PLSDA3,Balanced3,0.0556,0.1111
+Optical8 no blank,PLSDA3,LOCO,0.2222,0.1806
+Optical8 no blank,PLSDA6,Balanced3,0.0000,0.0278
+Optical8 no blank,PLSDA6,LOCO,0.1111,0.0833
