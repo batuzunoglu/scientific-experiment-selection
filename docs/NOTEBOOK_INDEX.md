@@ -2,7 +2,7 @@
 
 The full [Research Lab Notebook](RESEARCH_LAB_NOTEBOOK.md) remains the append-only source of truth. This navigation guide is intentionally short and is not a replacement for exact methods, approvals or findings.
 
-## Topic map (historical through Entry 080)
+## Topic map (historical through Entry 082)
 | Topic | Notebook entries | Decision / other source |
 | --- | --- | --- |
 | Research goals, two analytical tasks, raw controls, documentation rules | 001–006 | D-008, D-010–013; PROJECT_CHARTER.md |
@@ -49,6 +49,7 @@ The full [Research Lab Notebook](RESEARCH_LAB_NOTEBOOK.md) remains the append-on
 | Exp8 exploratory evaluation and exposure correction | 077 | D-037; exp8_aggregate.csv |
 | Bidirectional feature screen | 078 | COORDINATOR_EXPLORATORY_RESULTS.md; results/coordinator-exploratory-2026-12-09/ |
 | Scientific reassessment, resumption and canonical integration | 079–080 | D-037; HANDOFF 072; controlled archive issue #5 |
+| Bounded matched-level identity and known-identity transfer diagnostic, private merge and canonical closeout | 081–082 | D-038; HANDOFF 073; [private PR #8](https://github.com/batuzunoglu/cears-research-data/pull/8) |
 
 The topic map need not duplicate every later entry. Use the live heading index below to locate newer entries, including any correction or superseding decision. Task owners may add a compact topic row when a new research milestone begins.
 
@@ -79,4 +80,4 @@ awk '/^## Checkpoint / {buf=""; found=1} found {buf=buf $0 ORS} END {printf "%s"
 If a specific ID has multiple matching decision headings, read all matches and any later superseding decisions. Use `rg -n` on relevant terms or exact line ranges as needed; do not assume this navigation summary contains all constraints. Reading on disk is not the same as injecting the complete output into model context. Prefer limited outputs and fetch subsequent ranges if a relevant section is truncated. A full archive read is reserved for a task that genuinely needs it (e.g. manuscript reconstruction or an audit).
 
 ## Records to update, not discard
-Keep notebook entries, decisions, run records and handoffs intact. Every substantive scientific task must append complete, dated, manuscript-ready documentation; scope and evidence should be traceable to the Issue, exact commands, results and PR. Update CURRENT_STATE.md in the same PR if research state changes. No new permission or scientific decision is granted by this guide.
+Keep notebook entries, decisions, run records and handoffs intact. Every substantive scientific task must append complete, dated, manuscript-ready documentation; scope and evidence should be traceable to the Issue, exact commands, results and PR. Synchronize CURRENT_STATE.md, HANDOFF.md, this index and relevant decision/run records at each substantive operation's closeout; record no-change/no-run status when appropriate (D-038). No new permission or scientific decision is granted by this guide.
