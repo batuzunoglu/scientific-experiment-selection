@@ -1,6 +1,6 @@
 # Scientific Experiment Selection
 
-**Project status (2026-12-09).** Phase 1 coequal identity and known-identity concentration baselines have been executed and critically reviewed. See the [current state](docs/CURRENT_STATE.md) and [midpoint review disposition](docs/reviews/ISSUE60_MIDPOINT_REVIEW.md). No validated sensor, selected learner or policy superiority established.
+**Project status (2026-12-10).** Phase 1 coequal baselines and bounded Exp3/Exp5 matched-level identity and known-identity calibration transfer diagnostic have been executed and reviewed; the latter is archived privately. Prospective reference-standard acquisition feasibility remains a proposal. See the [current state](docs/CURRENT_STATE.md) and [midpoint review disposition](docs/reviews/ISSUE60_MIDPOINT_REVIEW.md). No validated sensor, selected learner or policy superiority established.
 
 ## Research objective
 

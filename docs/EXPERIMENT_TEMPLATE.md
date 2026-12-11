@@ -385,3 +385,10 @@ matches and test outcome at review.
   [Methods, commands and aggregate results](EXP3_COEQUAL_BASELINE_RESULTS.md)
 - **Status.** Observed within-Exp3 results at draft PR #59 scientific review.
   Identity is descriptive and known-identity concentration exploratory.
+
+## Run record — Issue #5 bounded Exp3/Exp5 transfer diagnostic (2026-12-10)
+
+- **Authority and design.** Phase 1 under D-037, [private Issue #5](https://github.com/batuzunoglu/cears-research-data/issues/5). Exp3 and Exp5 retained nominal condition means only. Fixed two-direction Raw/Area nearest prototypes at matched levels; known-identity ratio OLS and Area PLS1 versus source mean. Source-only scaling. No new wet lab, simulation or model search.
+- **Runnable record.** Private runner and protocol frozen at 605f4748f43768a3a877a0732a788a799f2c512e. [Pinned private package](https://github.com/batuzunoglu/cears-research-data/tree/813ea1673298428c613eef3d73d012eb2ff04300/phase1/issue-5-batch-transfer-2026-12-10) includes exact commands, versions, input/output digests, nine CSVs, two JSONs, full predictions, focused tests and PNG/PDF figures. The literal paths and input records remain private.
+- **Outcome and review.** All 24 calibration fits completed, 33 focused tests passed as reported by Codex. Coordinator independently recomputed headline metrics and checked frozen runner identity; no refit, full test rerun or independent input rehash. Ratio and PLS beat source mean in both directions, matched-level identity remains limited. Preliminary Exp8 metadata count documented; no Exp8 spectra/outcomes used according to runner and execution record.
+- **Gate.** Private PR #8 merged as archive evidence, D-038 and Entries 081–082 document canonical continuation. Prospective acquisition feasibility is a proposal, not an approved run. This documentation update itself executed no scientific model or experiment.
