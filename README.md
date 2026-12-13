@@ -1,6 +1,6 @@
 # Scientific Experiment Selection
 
-**Project status (2026-12-10).** Phase 1 coequal baselines and bounded Exp3/Exp5 matched-level identity and known-identity calibration transfer diagnostic have been executed and reviewed; the latter is archived privately. Prospective reference-standard acquisition feasibility remains a proposal. See the [current state](docs/CURRENT_STATE.md) and [midpoint review disposition](docs/reviews/ISSUE60_MIDPOINT_REVIEW.md). No validated sensor, selected learner or policy superiority established.
+**Project status (2026-12-12).** Phase 1 coequal baselines and the bounded Exp3/Exp5 transfer diagnostic are archived. The reviewed one-reference replay (Issue #9) is integrated, and the Phase 2 sequential replay (Issue #11) is at draft review. Both replays use historically exposed Exp5 calibration estimates. The proposed prospective plate is deferred. [Current state](docs/CURRENT_STATE.md) · [Merged Issue #9 documentation](https://github.com/batuzunoglu/scientific-experiment-selection/pull/63).
 
 ## Research objective
 
