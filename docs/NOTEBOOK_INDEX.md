@@ -2,7 +2,7 @@
 
 The full [Research Lab Notebook](RESEARCH_LAB_NOTEBOOK.md) remains the append-only source of truth. This navigation guide is intentionally short and is not a replacement for exact methods, approvals or findings.
 
-## Topic map (through Entry 089)
+## Topic map (through Entry 093)
 | Topic | Notebook entries | Decision / other source |
 | --- | --- | --- |
 | Research goals, two analytical tasks, raw controls, documentation rules | 001–006 | D-008, D-010–013; PROJECT_CHARTER.md |
@@ -54,6 +54,9 @@ The full [Research Lab Notebook](RESEARCH_LAB_NOTEBOOK.md) remains the append-on
 | Approved one-reference replay freeze, observed outcomes and canonical draft review | 085–086 | D-039; HANDOFF 074; [private PR #10](https://github.com/batuzunoglu/cears-research-data/pull/10) |
 | Canonical draft publication recovery and description disclosure check | 087–088 | D-039; HANDOFF 075 |
 | Coordinator numerical review and authorized archival integration | 089 | D-039; HANDOFF 076; PR #63 and private PR #10 |
+| Sequential replay proposal and approved protocol freeze | 090–091 | D-040; [private Issue #11](https://github.com/batuzunoglu/cears-research-data/issues/11) |
+| Observed sequential replay, CSV header correction and draft review | 092 | D-040; HANDOFF 077; [private PR #12](https://github.com/batuzunoglu/cears-research-data/pull/12) |
+| Coordinator subset/transition review and authorized archival integration | 093 | D-040; HANDOFF 078; PR #64 and private PR #12 |
 
 The topic map need not duplicate every later entry. Use the live heading index below to locate newer entries, including any correction or superseding decision. Task owners may add a compact topic row when a new research milestone begins.
 
