@@ -1105,3 +1105,5 @@ Codex completed the single researcher-approved saved-output replay and opened [p
 ## Checkpoint 075 — 2026-12-12 — Resume canonical draft publication
 
 The Researcher reaffirmed that the replay and [private draft PR #10](https://github.com/batuzunoglu/cears-research-data/pull/10) were complete at `26db7645b3c48efd2d8a1e941464db01f68f7763` and instructed Codex to use authorized local Git and the GitHub CLI for the canonical draft. Entry 087 records the connector denial and verified CLI recovery. The six documentation files include checked notebook and historical prefixes, the scoped decision, state, index, handoff, and the run record. The Researcher and ChatGPT review both drafts. No replay rerun, additional decision or merge.
+
+Draft description checkpoint, Entry 088. Automatic review declined archive links and findings in the PR description. Use a documentation-only description for the public draft. No additional run or decision.
