@@ -2,7 +2,7 @@
 
 The full [Research Lab Notebook](RESEARCH_LAB_NOTEBOOK.md) remains the append-only source of truth. This navigation guide is intentionally short and is not a replacement for exact methods, approvals or findings.
 
-## Topic map (through Entry 086)
+## Topic map (through Entry 087)
 | Topic | Notebook entries | Decision / other source |
 | --- | --- | --- |
 | Research goals, two analytical tasks, raw controls, documentation rules | 001–006 | D-008, D-010–013; PROJECT_CHARTER.md |
@@ -52,6 +52,7 @@ The full [Research Lab Notebook](RESEARCH_LAB_NOTEBOOK.md) remains the append-on
 | Bounded matched-level identity and known-identity transfer diagnostic, private merge and canonical closeout | 081–082 | D-038; HANDOFF 073; [private PR #8](https://github.com/batuzunoglu/cears-research-data/pull/8) |
 | Prospective reference-standard proposal and existing-data-first correction | 083–084 | [Private Issue #9](https://github.com/batuzunoglu/cears-research-data/issues/9) |
 | Approved one-reference replay freeze, observed outcomes and canonical draft review | 085–086 | D-039; HANDOFF 074; [private PR #10](https://github.com/batuzunoglu/cears-research-data/pull/10) |
+| Canonical draft publication recovery | 087 | D-039; HANDOFF 075 |
 
 The topic map need not duplicate every later entry. Use the live heading index below to locate newer entries, including any correction or superseding decision. Task owners may add a compact topic row when a new research milestone begins.
 
