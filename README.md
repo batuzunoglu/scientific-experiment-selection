@@ -1,6 +1,6 @@
 # Scientific Experiment Selection
 
-**Project status (2026-12-12).** Phase 1 coequal baselines and the bounded Exp3/Exp5 transfer diagnostic are archived. The reviewed one-reference replay (Issue #9) is integrated, and the Phase 2 sequential replay (Issue #11) has been reviewed and its private archive merged; canonical closeout is in PR #64. Both replays use historically exposed Exp5 calibration estimates. The proposed prospective plate is deferred. [Current state](docs/CURRENT_STATE.md) · [Merged Issue #9 documentation](https://github.com/batuzunoglu/scientific-experiment-selection/pull/63).
+**Project status (2026-12-15).** Phase 1 coequal baselines and the bounded Exp3/Exp5 transfer diagnostic are archived. The reviewed one-reference and Phase 2 sequential replays (Issues #9 and #11) are integrated and closed. Both use historically exposed Exp5 calibration estimates. Issue #13's frozen six-policy synthetic calibration benchmark and Issue #14's independent review are archived in merged private PRs #15 and #16; reviewed public-safe code and records are authorized for canonical integration, subject to final checks. The results are synthetic, and further method selection is pending. The prospective plate remains deferred. [Current state](docs/CURRENT_STATE.md) · [Merged Issue #9 documentation](https://github.com/batuzunoglu/scientific-experiment-selection/pull/63) · [Merged Issue #11 documentation](https://github.com/batuzunoglu/scientific-experiment-selection/pull/64).
 
 ## Research objective
 
@@ -83,6 +83,8 @@ Reproduce Issue #45 from the repository root with the same pins. The ablation co
 MPLCONFIGDIR=/tmp/nes-45-mpl .venv/bin/python -m scientific_experiment_selection.ablation_plots \
   --results /tmp/nes-45/results --output-dir /tmp/nes-45/figures
 ```
+
+Issue #13's [synthetic calibration method](docs/SYNTHETIC_CALIBRATION_BENCHMARK.md) and [experiment record](docs/EXPERIMENT_TEMPLATE.md#run-record--synthetic-calibration-benchmark-issue-13) provide the frozen protocol, matched policies and archived evidence. The protocol can be inspected without generating scenario seeds.
 
 ## Project records
 

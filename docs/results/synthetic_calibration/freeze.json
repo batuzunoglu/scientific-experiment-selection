@@ -1,0 +1,28 @@
+{
+  "canonical_base": "b6c5838bec48dd12f8fd92ff79039792bb5b9483",
+  "archive_base": "d891701519075b83c3cda111ad42ceee585032fb",
+  "checked_issues_utc": "2026-12-15T03:45:57Z",
+  "issue_13_comments": 0,
+  "issue_14_comments": 0,
+  "issue_14_review_draft_found": false,
+  "issue_14_status": "Assignment available; no independent findings posted at freeze check",
+  "python": "3.12.14",
+  "numpy": "2.2.6",
+  "preflight": {
+    "focused_command": "python -m unittest discover -s tests -p test_synthetic_calibration.py -v",
+    "focused_passed": 12,
+    "suite_command": "python -m unittest discover -s tests -v",
+    "suite_passed": 235,
+    "note": "On Python 3.12.14 with installed pinned optional dependencies"
+  },
+  "protocol_sha256": "51fcd9a2d3a78d7c869d0e73ea2e76be04234cfcb3bd065c8b9c49a440e14138",
+  "code_hashes": {
+    "scientific_experiment_selection/synthetic_calibration.py": "d25bffeb020d39851cf8f62e2cbb2f043d3dcf02a96c818d75c615f42ee3e6e5",
+    "scientific_experiment_selection/calibration_benchmark.py": "298f90136509c729a6a3d01c729cad815bd4dff36609e6f35d1a805d4c1f6902",
+    "scientific_experiment_selection/calibration_audit.py": "e6015f07624194446ea4f06814fd00d817c17556eb5c33ecc9525f6f64e61271",
+    "scientific_experiment_selection/calibration_plots.py": "7b935da18543b5830ed4959f0a433156d2137dffa45b1268a2d48859fc75e5e1",
+    "scientific_experiment_selection/nes_protocol.py": "267d35af6bead414f0844e8660d5992854e4d8866dcf18a5d0f426367fae7703",
+    "scientific_experiment_selection/selection.py": "d5baef60eaf0287ce5c751053131ca8ec9c0b43ebea1790706de2aac827b2077",
+    "tests/test_synthetic_calibration.py": "432ae215c73833622617e726788ebfb8ec7b3cacdc57ce04310dbd273aabcc2b"
+  }
+}
