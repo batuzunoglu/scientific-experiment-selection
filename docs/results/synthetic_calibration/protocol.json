@@ -1,0 +1,518 @@
+{
+  "study": "Issue 13 synthetic known-identity calibration",
+  "evidence": "simulated residual space, no spectra or fitted source model",
+  "species": [
+    "TFA",
+    "PFPA",
+    "PFBA",
+    "PFHxA",
+    "PFOA",
+    "PFNA"
+  ],
+  "levels_ppm": [
+    5,
+    10,
+    20
+  ],
+  "candidate_draw_order": [
+    "TFA_5",
+    "PFBA_5",
+    "PFHxA_5",
+    "PFNA_5",
+    "PFPA_10",
+    "PFBA_10",
+    "PFOA_10",
+    "PFNA_10",
+    "TFA_20",
+    "PFPA_20",
+    "PFHxA_20",
+    "PFOA_20"
+  ],
+  "candidate_designs": [
+    {
+      "group_id": "candidate:TFA_5",
+      "species": 0,
+      "level": 5
+    },
+    {
+      "group_id": "candidate:PFBA_5",
+      "species": 2,
+      "level": 5
+    },
+    {
+      "group_id": "candidate:PFHxA_5",
+      "species": 3,
+      "level": 5
+    },
+    {
+      "group_id": "candidate:PFNA_5",
+      "species": 5,
+      "level": 5
+    },
+    {
+      "group_id": "candidate:PFPA_10",
+      "species": 1,
+      "level": 10
+    },
+    {
+      "group_id": "candidate:PFBA_10",
+      "species": 2,
+      "level": 10
+    },
+    {
+      "group_id": "candidate:PFOA_10",
+      "species": 4,
+      "level": 10
+    },
+    {
+      "group_id": "candidate:PFNA_10",
+      "species": 5,
+      "level": 10
+    },
+    {
+      "group_id": "candidate:TFA_20",
+      "species": 0,
+      "level": 20
+    },
+    {
+      "group_id": "candidate:PFPA_20",
+      "species": 1,
+      "level": 20
+    },
+    {
+      "group_id": "candidate:PFHxA_20",
+      "species": 3,
+      "level": 20
+    },
+    {
+      "group_id": "candidate:PFOA_20",
+      "species": 4,
+      "level": 20
+    }
+  ],
+  "evaluator_draw_order": [
+    {
+      "group_id": "evaluator:TFA_5:1",
+      "species": 0,
+      "level": 5
+    },
+    {
+      "group_id": "evaluator:TFA_5:2",
+      "species": 0,
+      "level": 5
+    },
+    {
+      "group_id": "evaluator:TFA_10:1",
+      "species": 0,
+      "level": 10
+    },
+    {
+      "group_id": "evaluator:TFA_10:2",
+      "species": 0,
+      "level": 10
+    },
+    {
+      "group_id": "evaluator:TFA_20:1",
+      "species": 0,
+      "level": 20
+    },
+    {
+      "group_id": "evaluator:TFA_20:2",
+      "species": 0,
+      "level": 20
+    },
+    {
+      "group_id": "evaluator:PFPA_5:1",
+      "species": 1,
+      "level": 5
+    },
+    {
+      "group_id": "evaluator:PFPA_5:2",
+      "species": 1,
+      "level": 5
+    },
+    {
+      "group_id": "evaluator:PFPA_10:1",
+      "species": 1,
+      "level": 10
+    },
+    {
+      "group_id": "evaluator:PFPA_10:2",
+      "species": 1,
+      "level": 10
+    },
+    {
+      "group_id": "evaluator:PFPA_20:1",
+      "species": 1,
+      "level": 20
+    },
+    {
+      "group_id": "evaluator:PFPA_20:2",
+      "species": 1,
+      "level": 20
+    },
+    {
+      "group_id": "evaluator:PFBA_5:1",
+      "species": 2,
+      "level": 5
+    },
+    {
+      "group_id": "evaluator:PFBA_5:2",
+      "species": 2,
+      "level": 5
+    },
+    {
+      "group_id": "evaluator:PFBA_10:1",
+      "species": 2,
+      "level": 10
+    },
+    {
+      "group_id": "evaluator:PFBA_10:2",
+      "species": 2,
+      "level": 10
+    },
+    {
+      "group_id": "evaluator:PFBA_20:1",
+      "species": 2,
+      "level": 20
+    },
+    {
+      "group_id": "evaluator:PFBA_20:2",
+      "species": 2,
+      "level": 20
+    },
+    {
+      "group_id": "evaluator:PFHxA_5:1",
+      "species": 3,
+      "level": 5
+    },
+    {
+      "group_id": "evaluator:PFHxA_5:2",
+      "species": 3,
+      "level": 5
+    },
+    {
+      "group_id": "evaluator:PFHxA_10:1",
+      "species": 3,
+      "level": 10
+    },
+    {
+      "group_id": "evaluator:PFHxA_10:2",
+      "species": 3,
+      "level": 10
+    },
+    {
+      "group_id": "evaluator:PFHxA_20:1",
+      "species": 3,
+      "level": 20
+    },
+    {
+      "group_id": "evaluator:PFHxA_20:2",
+      "species": 3,
+      "level": 20
+    },
+    {
+      "group_id": "evaluator:PFOA_5:1",
+      "species": 4,
+      "level": 5
+    },
+    {
+      "group_id": "evaluator:PFOA_5:2",
+      "species": 4,
+      "level": 5
+    },
+    {
+      "group_id": "evaluator:PFOA_10:1",
+      "species": 4,
+      "level": 10
+    },
+    {
+      "group_id": "evaluator:PFOA_10:2",
+      "species": 4,
+      "level": 10
+    },
+    {
+      "group_id": "evaluator:PFOA_20:1",
+      "species": 4,
+      "level": 20
+    },
+    {
+      "group_id": "evaluator:PFOA_20:2",
+      "species": 4,
+      "level": 20
+    },
+    {
+      "group_id": "evaluator:PFNA_5:1",
+      "species": 5,
+      "level": 5
+    },
+    {
+      "group_id": "evaluator:PFNA_5:2",
+      "species": 5,
+      "level": 5
+    },
+    {
+      "group_id": "evaluator:PFNA_10:1",
+      "species": 5,
+      "level": 10
+    },
+    {
+      "group_id": "evaluator:PFNA_10:2",
+      "species": 5,
+      "level": 10
+    },
+    {
+      "group_id": "evaluator:PFNA_20:1",
+      "species": 5,
+      "level": 20
+    },
+    {
+      "group_id": "evaluator:PFNA_20:2",
+      "species": 5,
+      "level": 20
+    }
+  ],
+  "target_grid": "six species by three levels, equal weights 1/18",
+  "x": "(c-10)/10",
+  "source_prediction": "p=c-d",
+  "synthetic_residual": "d=a_s+b_s*x+q_s*x^2+epsilon",
+  "regime_parameter_order": [
+    "common_intercept_sd",
+    "species_intercept_sd",
+    "slope_sd",
+    "quadratic_sd",
+    "noise_sd"
+  ],
+  "regimes": {
+    "control": [
+      0,
+      0,
+      0,
+      0,
+      0.5
+    ],
+    "intercept": [
+      0,
+      2,
+      0,
+      0,
+      0.5
+    ],
+    "slope": [
+      0,
+      0,
+      2,
+      0,
+      0.5
+    ],
+    "matched_linear": [
+      0,
+      2,
+      1,
+      0,
+      0.5
+    ],
+    "common_shift": [
+      2,
+      0.5,
+      0,
+      0,
+      0.5
+    ],
+    "heterogeneous": [
+      0,
+      3,
+      2,
+      0,
+      0.5
+    ],
+    "nonlinear_misspecification": [
+      0,
+      2,
+      1,
+      2,
+      0.5
+    ],
+    "noisy_misspecification": [
+      0,
+      2,
+      1,
+      0,
+      1.5
+    ]
+  },
+  "role_entropy": "[20261214, seed, role] (tie/order adds tie_seed after role 3)",
+  "roles": {
+    "0": "standard normal common, six intercepts, six slopes, six quadratics",
+    "1": "candidate standard normals",
+    "2": "evaluator standard normals",
+    "3": "uniform over sorted eligible candidate IDs via Generator.integers"
+  },
+  "rng": "NumPy Generator(PCG64(SeedSequence)); default SeedSequence pool",
+  "scenario_seeds": [
+    5001,
+    5002,
+    5003,
+    5004,
+    5005,
+    5006,
+    5007,
+    5008,
+    5009,
+    5010,
+    5011,
+    5012,
+    5013,
+    5014,
+    5015,
+    5016,
+    5017,
+    5018,
+    5019,
+    5020
+  ],
+  "tie_seeds": [
+    7,
+    11,
+    19
+  ],
+  "cost": "one proxy unit per candidate, without replacement",
+  "budgets": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "prior_means": [
+    0,
+    0
+  ],
+  "prior_covariance": [
+    [
+      4,
+      0
+    ],
+    [
+      0,
+      1
+    ]
+  ],
+  "likelihood_variance": 0.25,
+  "policies": {
+    "uniform": "uniform remaining",
+    "balanced": "uniform minimum-count species candidates",
+    "higher_level": "minimum-count species, highest remaining level per eligible species",
+    "residual_priority": "balanced through k=6, then maximum first acquired absolute residual",
+    "uncertainty": "maximum latent candidate variance",
+    "bayesian_design": "maximum reduction of integrated latent prediction variance"
+  },
+  "absolute_tie_tolerance": 1e-12,
+  "endpoint_prediction_absolute_tolerance_ppm": 1e-12,
+  "metrics": [
+    "mae",
+    "rmse",
+    "bias",
+    "coverage_95",
+    "working_expected_coverage_95",
+    "generating_expected_coverage_95",
+    "mean_interval_width",
+    "latent_variance",
+    "predictive_variance",
+    "mae_worse_baseline",
+    "mae_worse_previous",
+    "rmse_worse_baseline",
+    "rmse_worse_previous",
+    "species_covered"
+  ],
+  "windows": {
+    "primary_1_11": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "early_1_6": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "late_7_11": [
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "source_0": [
+      0
+    ],
+    "full_12": [
+      12
+    ]
+  },
+  "contrasts": [
+    [
+      "uncertainty",
+      "uniform"
+    ],
+    [
+      "uncertainty",
+      "balanced"
+    ],
+    [
+      "bayesian_design",
+      "uniform"
+    ],
+    [
+      "bayesian_design",
+      "balanced"
+    ],
+    [
+      "bayesian_design",
+      "uncertainty"
+    ],
+    [
+      "residual_priority",
+      "balanced"
+    ]
+  ],
+  "score": "predicted minus nominal error; equal weight per independent generated preparation",
+  "working_interval": {
+    "probability": 0.95,
+    "z": 1.9599639845400536,
+    "variance": "latent plus fixed likelihood variance",
+    "generating_expected_coverage": "score-only Gaussian probability using true simulated latent shift and preparation noise"
+  },
+  "reporting": {
+    "deterioration": "positive MAE or RMSE increase > 1e-12 ppm; previous undefined at k=0",
+    "relative_deterioration": "mean of binary indicators within each budget and window",
+    "pooled": "mean of three orderings within regime/seed, then eight regimes within seed",
+    "monte_carlo": "sample SD and SD/sqrt(n) of complete seed means only",
+    "failed": "retain all slots, mark missing comparisons undefined; no imputation"
+  },
+  "planned": {
+    "scenarios": 160,
+    "trajectories": 2880,
+    "actions": 34560,
+    "checkpoints": 37440
+  }
+}

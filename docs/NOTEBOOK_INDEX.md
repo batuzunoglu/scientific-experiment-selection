@@ -2,7 +2,7 @@
 
 The full [Research Lab Notebook](RESEARCH_LAB_NOTEBOOK.md) remains the append-only source of truth. This navigation guide is intentionally short and is not a replacement for exact methods, approvals or findings.
 
-## Topic map (through Entry 093)
+## Topic map (through Entry 099)
 | Topic | Notebook entries | Decision / other source |
 | --- | --- | --- |
 | Research goals, two analytical tasks, raw controls, documentation rules | 001–006 | D-008, D-010–013; PROJECT_CHARTER.md |
@@ -57,6 +57,9 @@ The full [Research Lab Notebook](RESEARCH_LAB_NOTEBOOK.md) remains the append-on
 | Sequential replay proposal and approved protocol freeze | 090–091 | D-040; [private Issue #11](https://github.com/batuzunoglu/cears-research-data/issues/11) |
 | Observed sequential replay, CSV header correction and draft review | 092 | D-040; HANDOFF 077; [private PR #12](https://github.com/batuzunoglu/cears-research-data/pull/12) |
 | Coordinator subset/transition review and authorized archival integration | 093 | D-040; HANDOFF 078; PR #64 and private PR #12 |
+| Synthetic known-identity calibration benchmark, pre-result freeze and draft execution | 094–096 | Proposed D-041; HANDOFF 079; [methods](SYNTHETIC_CALIBRATION_BENCHMARK.md); [private Issue #13](https://github.com/batuzunoglu/cears-research-data/issues/13) |
+| Independent methods review, private archive integration and proposed next design discussion | 097–098 | D-041; HANDOFF 080; [private PR #16](https://github.com/batuzunoglu/cears-research-data/pull/16); [private PR #15](https://github.com/batuzunoglu/cears-research-data/pull/15) |
+| Public canonical integration authorization | 099 | D-031; D-041; HANDOFF 081 |
 
 The topic map need not duplicate every later entry. Use the live heading index below to locate newer entries, including any correction or superseding decision. Task owners may add a compact topic row when a new research milestone begins.
 

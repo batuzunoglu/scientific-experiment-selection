@@ -410,3 +410,35 @@ matches and test outcome at review.
 - **Outcome and gate.** Both first-pass coverage policies that share a rule agree through six acquisitions. Residual-priority had lower late-window MAE than balanced coverage on the historical evaluator, and all policies had adverse states or transitions. Review [private draft PR #12](https://github.com/batuzunoglu/cears-research-data/pull/12) and the canonical draft before any separate simulator or validation scope. No new decision recorded.
 
 - **Review and archival integration.** Entry 093 records independent subset-score, policy-state, transition and budget-summary checks, the verified header-only runner difference and review limits. Private PR #12 merged at `d891701519075b83c3cda111ad42ceee585032fb`; canonical review and prior hosted checks passed at `be29b7743cdb100d700bd28837fbdfd665cd5971`. Close Issue #11 only after canonical integration and current-head checks. No refit, replay, simulation or new execution approval.
+
+## Run record — Synthetic calibration benchmark (Issue #13)
+
+- **Scope and provenance.** One simulated Phase 2 known-identity concentration run under the [researcher assignment](https://github.com/batuzunoglu/cears-research-data/issues/13), with [equations, role scheme and exact analysis](SYNTHETIC_CALIBRATION_BENCHMARK.md). Review state recorded in Entries 094–096 and D-041. No measured inputs or new physical measurements. One proxy unit per preparation.
+- **Run identifiers.** Canonical freeze `1ce4d4e0e7a93d4607a6d3a361fa5aabf45ddcd4`, archive freeze `e693f67a391daf0ca7275f2081621e6c841660a1`, and [pinned results package](https://github.com/batuzunoglu/cears-research-data/tree/2795cb08d871bb8411d339f638a70823f3efb708/phase2/issue-13-synthetic-calibration). [Protocol](results/synthetic_calibration/protocol.json) SHA-256 `51fcd9a2d3a78d7c869d0e73ea2e76be04234cfcb3bd065c8b9c49a440e14138` and [freeze manifest](results/synthetic_calibration/freeze.json) SHA-256 `01ff2f2b03b7a573d915374470d264364bc37be4360a236c5c33e8ebef82d6d2`. Python 3.12.14, NumPy 2.2.6 and Matplotlib 3.10.7 on Linux x86_64. Plot audit with Poppler 26.01.0. Seeds 5001–5020, order streams 7/11/19, generator namespace 20261214.
+- **Files changed.** New implementation in `scientific_experiment_selection/synthetic_calibration.py`, `calibration_benchmark.py`, `calibration_audit.py` and `calibration_plots.py` under the same package. New fixture coverage in `tests/test_synthetic_calibration.py`. Frozen protocol and manifest are under `docs/results/synthetic_calibration/`. The methods, append-only notebook, decision register, experiment record, handoff, current-state snapshot, notebook index and README capture the canonical continuation. Historical code, protocols and figures were preserved.
+- **Observed.** 2,880 trajectories, 34,560 actions and 37,440 checkpoints complete, zero failures. Primary MAE over 1–11 was lower on average for goal-oriented Bayesian design than the three predeclared alternatives. Adverse outcomes included acquisition harm under no systematic shift and severe predictive undercoverage with high noise. Exact tables, audit of complete outputs, five figure pairs and package hashes are in the pinned evidence above. No follow-up experiment, redesign or method adoption.
+
+Run from the repository root with the pinned dependencies. The two test commands passed before the freeze (12 and 235 tests). The benchmark command was executed once into a fresh private evidence directory. Set `package` to the absolute path to the private archive package. The audit and plotting read saved output without running any policy. Figure reproduction uses the package's documented layout patch applied to a disposable plotting copy.
+
+```bash
+python -m unittest discover -s tests -p test_synthetic_calibration.py -v
+python -m unittest discover -s tests -v
+python -m scientific_experiment_selection.calibration_benchmark --protocol
+python -m scientific_experiment_selection.calibration_benchmark \
+  --freeze docs/results/synthetic_calibration/freeze.json --output-dir "$package/evidence"
+python -m scientific_experiment_selection.calibration_audit --results "$package/evidence"
+MPLCONFIGDIR=/tmp/cears-issue-13-mpl python -m scientific_experiment_selection.calibration_plots \
+  --results "$package/evidence" --output-dir "$package/figures"
+```
+
+The test interpreter was the existing pinned project venv. The archived evidence includes the actual run argv, platform, elapsed time and output hashes. The evaluator consists of independent synthetic preparation draws under a shared batch function. The fixed likelihood is misspecified in some regimes. Costs and simulation magnitudes have no measured physical calibration. Researcher and ChatGPT review before disclosure or merge.
+
+**Issue #13 review / reproduction erratum (2026-12-14).** Issue #14 reports independent saved-output checks and fabricated tests, not a benchmark rerun. Coordinator did not rerun tests or render figures. To reproduce the final figure layout, run the following on a disposable copy of the frozen plotting source before the plotting command above (do not alter the frozen source or rerun the benchmark):
+
+```bash
+git apply --unidiff-zero "$package/reporting/legend-layout.patch"
+```
+
+See Entries 097–098 and [independent review](https://github.com/batuzunoglu/cears-research-data/tree/80df91fa0fb7efb01e3f1b226f0b228c3aa6b6c1/literature/issue-13-methods-review). No new experiment executed; archive merges verified. Pooled plots must retain regime-specific no-shift, nonlinear and high-noise caveats.
+
+Canonical integration (2026-12-15): Entry 099 records public-safe disclosure authorization and final checks gate. No new benchmark execution; prior frozen artifacts retained.
